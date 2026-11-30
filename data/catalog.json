@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T09:32:47.199119",
-  "total_sessions": 1562,
+  "generated_at": "2026-11-30T09:06:20.984887",
+  "total_sessions": 1564,
   "sessions": [
     {
       "id": "n4ZYeqjEBfQ",
@@ -10671,6 +10671,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "Zi-bLSb2pd0",
+      "title": "Sesión No. 068-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-02-09T00:00:00Z",
+      "duration": 13464.53,
+      "url": "https://www.youtube.com/watch?v=Zi-bLSb2pd0",
+      "file_path": "data/sessions/Zi-bLSb2pd0.json",
+      "video_type": "full_session",
+      "speaker_count": 11,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "TxQjg2Dt-yY",
       "title": "Votación de la moción de la asambleísta Annabella Azín - Sesión 066",
       "date": "2026-02-05T00:00:00Z",
@@ -10693,6 +10707,20 @@
       "file_path": "data/sessions/9PKfn9MmsJk.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "ywi6ek8xvPs",
+      "title": "Sesión No. 066-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-02-05T00:00:00Z",
+      "duration": 11797.36,
+      "url": "https://www.youtube.com/watch?v=ywi6ek8xvPs",
+      "file_path": "data/sessions/ywi6ek8xvPs.json",
+      "video_type": "full_session",
+      "speaker_count": 13,
       "topics": [],
       "keywords": [],
       "summary": "",
