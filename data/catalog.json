@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T09:06:20.984887",
-  "total_sessions": 1564,
+  "generated_at": "2026-12-01T09:30:26.972115",
+  "total_sessions": 1565,
   "sessions": [
     {
       "id": "n4ZYeqjEBfQ",
@@ -11645,6 +11645,20 @@
       "file_path": "data/sessions/B8o-nMstiSM.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "dB9o3nCQEes",
+      "title": "Sesión No. 065-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-01-27T00:00:00Z",
+      "duration": 13299.53,
+      "url": "https://www.youtube.com/watch?v=dB9o3nCQEes",
+      "file_path": "data/sessions/dB9o3nCQEes.json",
+      "video_type": "full_session",
+      "speaker_count": 17,
       "topics": [],
       "keywords": [],
       "summary": "",
