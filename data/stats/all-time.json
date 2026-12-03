@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T09:30:23.381758",
-  "total_sessions": 1565,
+  "generated_at": "2026-12-03T07:38:15.371154",
+  "total_sessions": 1567,
   "speaker_stats": [
     {
       "id": "AN-DEL-CISNE-ROGEL-ESPERANZA",
@@ -9,9 +9,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Zamora Chinchipe",
-      "total_time": 62182.029999999984,
-      "total_interventions": 1113,
-      "sessions_attended": 86,
+      "total_time": 62585.62999999998,
+      "total_interventions": 1135,
+      "sessions_attended": 88,
       "topics_discussed": 0
     },
     {
@@ -165,9 +165,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Galápagos",
-      "total_time": 21712.57,
-      "total_interventions": 123,
-      "sessions_attended": 47,
+      "total_time": 22043.31,
+      "total_interventions": 129,
+      "sessions_attended": 48,
       "topics_discussed": 0
     },
     {
@@ -297,9 +297,9 @@
       "role": "Asambleísta",
       "party": "PSP",
       "province": "Morona Santiago",
-      "total_time": 13222.990000000002,
-      "total_interventions": 65,
-      "sessions_attended": 34,
+      "total_time": 13449.87,
+      "total_interventions": 67,
+      "sessions_attended": 35,
       "topics_discussed": 0
     },
     {
@@ -435,6 +435,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-ROSA-ALEGRIA-TORRES-CADENA",
+      "name": "Rosa Alegría Torres Cadena",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Los Ríos",
+      "total_time": 9759.04,
+      "total_interventions": 41,
+      "sessions_attended": 16,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-MARCELO-ANDRES-GUSCHMER-TAMARIZ",
       "name": "Marcelo Andrés Guschmer Tamariz",
       "type": "asambleísta",
@@ -456,18 +468,6 @@
       "total_time": 9480.9,
       "total_interventions": 41,
       "sessions_attended": 16,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-ROSA-ALEGRIA-TORRES-CADENA",
-      "name": "Rosa Alegría Torres Cadena",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Los Ríos",
-      "total_time": 9347.84,
-      "total_interventions": 39,
-      "sessions_attended": 15,
       "topics_discussed": 0
     },
     {
@@ -597,9 +597,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Cotopaxi",
-      "total_time": 8241.18,
-      "total_interventions": 58,
-      "sessions_attended": 22,
+      "total_time": 8417.54,
+      "total_interventions": 67,
+      "sessions_attended": 23,
       "topics_discussed": 3
     },
     {
@@ -609,9 +609,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Chimborazo",
-      "total_time": 8107.160000000001,
-      "total_interventions": 862,
-      "sessions_attended": 49,
+      "total_time": 8179.590000000001,
+      "total_interventions": 876,
+      "sessions_attended": 51,
       "topics_discussed": 0
     },
     {
@@ -1215,6 +1215,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-ANTHONY-SEBASTIAN-BECERRA-CONTRERAS",
+      "name": "Anthony Sebastián Becerra Contreras",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Azuay",
+      "total_time": 3213.5200000000004,
+      "total_interventions": 54,
+      "sessions_attended": 16,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-SEGUNDO-EUSTAQUIO-TUALA-MUNTZA",
       "name": "Segundo Eustaquio Tuala Muntza",
       "type": "asambleísta",
@@ -1275,15 +1287,15 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-ANTHONY-SEBASTIAN-BECERRA-CONTRERAS",
-      "name": "Anthony Sebastián Becerra Contreras",
+      "id": "AN-VICTORIA-TATIANA-DESINTONIO-MALAVE",
+      "name": "Victoria Tatiana Desintonio Malave",
       "type": "asambleísta",
       "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Azuay",
-      "total_time": 2926.7999999999997,
-      "total_interventions": 52,
-      "sessions_attended": 15,
+      "party": "RC",
+      "province": "Guayas",
+      "total_time": 2935.5600000000004,
+      "total_interventions": 17,
+      "sessions_attended": 7,
       "topics_discussed": 0
     },
     {
@@ -1308,18 +1320,6 @@
       "total_time": 2727.83,
       "total_interventions": 1,
       "sessions_attended": 1,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-VICTORIA-TATIANA-DESINTONIO-MALAVE",
-      "name": "Victoria Tatiana Desintonio Malave",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Guayas",
-      "total_time": 2714.1800000000003,
-      "total_interventions": 16,
-      "sessions_attended": 6,
       "topics_discussed": 0
     },
     {
@@ -3046,6 +3046,13 @@
       "sessions_count": 5,
       "total_duration": 50996.72,
       "unique_speakers": 28,
+      "unique_topics": 0
+    },
+    {
+      "month": "2026-12",
+      "sessions_count": 2,
+      "total_duration": 5553.75,
+      "unique_speakers": 7,
       "unique_topics": 0
     }
   ]

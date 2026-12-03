@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-01T09:30:26.972115",
-  "total_sessions": 1565,
+  "generated_at": "2026-12-03T07:38:20.311651",
+  "total_sessions": 1567,
   "sessions": [
+    {
+      "id": "JDu486VN_Xo",
+      "title": "Continuación de la Sesión No. 128-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-12-03T00:00:00Z",
+      "duration": 2696.12,
+      "url": "https://www.youtube.com/watch?v=JDu486VN_Xo",
+      "file_path": "data/sessions/JDu486VN_Xo.json",
+      "video_type": "full_session",
+      "speaker_count": 5,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "RgXs11zU35E",
+      "title": "Continuación de la Sesión No. 089-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-12-03T00:00:00Z",
+      "duration": 2857.63,
+      "url": "https://www.youtube.com/watch?v=RgXs11zU35E",
+      "file_path": "data/sessions/RgXs11zU35E.json",
+      "video_type": "full_session",
+      "speaker_count": 5,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
     {
       "id": "n4ZYeqjEBfQ",
       "title": "Sesión Extraordinaria del pleno de la Asamblea Nacional",
