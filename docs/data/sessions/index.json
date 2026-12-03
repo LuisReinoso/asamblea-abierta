@@ -1,6 +1,28 @@
 {
   "sessions": [
     {
+      "video_id": "RgXs11zU35E",
+      "title": "Continuación de la Sesión No. 089-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "description": "",
+      "published_at": "2026-12-03T00:00:00Z",
+      "channel_title": "Asamblea Nacional del Ecuador",
+      "duration": 2858.0,
+      "url": "https://www.youtube.com/watch?v=RgXs11zU35E",
+      "discovered_at": "2026-12-03T04:20:14.402825",
+      "video_type": "full_session"
+    },
+    {
+      "video_id": "JDu486VN_Xo",
+      "title": "Continuación de la Sesión No. 128-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "description": "",
+      "published_at": "2026-12-03T00:00:00Z",
+      "channel_title": "Asamblea Nacional del Ecuador",
+      "duration": 2696.0,
+      "url": "https://www.youtube.com/watch?v=JDu486VN_Xo",
+      "discovered_at": "2026-12-03T04:20:18.281292",
+      "video_type": "full_session"
+    },
+    {
       "video_id": "n4ZYeqjEBfQ",
       "title": "Sesión Extraordinaria del pleno de la Asamblea Nacional",
       "description": "",
@@ -21022,5 +21044,5 @@
       "discovered_at": "2026-07-09T22:44:01.692663"
     }
   ],
-  "last_updated": "2026-11-24T04:20:12.845666Z"
+  "last_updated": "2026-12-03T04:20:18.281882Z"
 }
