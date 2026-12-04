@@ -1,6 +1,17 @@
 {
   "sessions": [
     {
+      "video_id": "2S6HcBG-KIs",
+      "title": "Sesión Solemne del Pleno de la Asamblea Nacional",
+      "description": "",
+      "published_at": "2026-12-04T00:00:00Z",
+      "channel_title": "Asamblea Nacional del Ecuador",
+      "duration": 5891.0,
+      "url": "https://www.youtube.com/watch?v=2S6HcBG-KIs",
+      "discovered_at": "2026-12-04T04:20:14.224101",
+      "video_type": "full_session"
+    },
+    {
       "video_id": "RgXs11zU35E",
       "title": "Continuación de la Sesión No. 089-AN-2025-2029 del pleno de la Asamblea Nacional",
       "description": "",
@@ -21044,5 +21055,5 @@
       "discovered_at": "2026-07-09T22:44:01.692663"
     }
   ],
-  "last_updated": "2026-12-03T04:20:18.281882Z"
+  "last_updated": "2026-12-04T04:20:14.225164Z"
 }

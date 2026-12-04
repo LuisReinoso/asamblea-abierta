@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T07:38:15.371154",
-  "total_sessions": 1567,
+  "generated_at": "2026-12-04T08:34:35.664124",
+  "total_sessions": 1568,
   "speaker_stats": [
     {
       "id": "AN-DEL-CISNE-ROGEL-ESPERANZA",
@@ -9,9 +9,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Zamora Chinchipe",
-      "total_time": 62585.62999999998,
-      "total_interventions": 1135,
-      "sessions_attended": 88,
+      "total_time": 62959.859999999986,
+      "total_interventions": 1164,
+      "sessions_attended": 89,
       "topics_discussed": 0
     },
     {
@@ -117,9 +117,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Pichincha Quito Rural",
-      "total_time": 23974.420000000006,
-      "total_interventions": 288,
-      "sessions_attended": 69,
+      "total_time": 24104.670000000006,
+      "total_interventions": 295,
+      "sessions_attended": 70,
       "topics_discussed": 0
     },
     {
@@ -225,9 +225,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "América Latina, Caribe y África",
-      "total_time": 17013.3,
-      "total_interventions": 126,
-      "sessions_attended": 38,
+      "total_time": 17091.75,
+      "total_interventions": 132,
+      "sessions_attended": 39,
       "topics_discussed": 0
     },
     {
@@ -237,9 +237,9 @@
       "role": "Asambleísta",
       "party": "Ind.",
       "province": "Pichincha Centro-Sur",
-      "total_time": 16317.629999999997,
-      "total_interventions": 57,
-      "sessions_attended": 31,
+      "total_time": 16386.129999999997,
+      "total_interventions": 61,
+      "sessions_attended": 32,
       "topics_discussed": 0
     },
     {
@@ -579,6 +579,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-MISHEL-ANDREA-MANCHENO-DAVILA",
+      "name": "Mishel Andrea Mancheno Dávila",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Chimborazo",
+      "total_time": 8592.580000000002,
+      "total_interventions": 882,
+      "sessions_attended": 52,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-SILVIA-PATRICIA-NUNEZ-RAMOS",
       "name": "Silvia Patricia Nuñez Ramos",
       "type": "asambleísta",
@@ -601,18 +613,6 @@
       "total_interventions": 67,
       "sessions_attended": 23,
       "topics_discussed": 3
-    },
-    {
-      "id": "AN-MISHEL-ANDREA-MANCHENO-DAVILA",
-      "name": "Mishel Andrea Mancheno Dávila",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Chimborazo",
-      "total_time": 8179.590000000001,
-      "total_interventions": 876,
-      "sessions_attended": 51,
-      "topics_discussed": 0
     },
     {
       "id": "AN-DIEGO-ENRIQUE-SALAS-BARRIGA",
@@ -3050,9 +3050,9 @@
     },
     {
       "month": "2026-12",
-      "sessions_count": 2,
-      "total_duration": 5553.75,
-      "unique_speakers": 7,
+      "sessions_count": 3,
+      "total_duration": 11444.91,
+      "unique_speakers": 10,
       "unique_topics": 0
     }
   ]

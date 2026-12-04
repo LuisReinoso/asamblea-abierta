@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-03T07:38:20.311651",
-  "total_sessions": 1567,
+  "generated_at": "2026-12-04T08:34:40.054304",
+  "total_sessions": 1568,
   "sessions": [
+    {
+      "id": "2S6HcBG-KIs",
+      "title": "Sesión Solemne del Pleno de la Asamblea Nacional",
+      "date": "2026-12-04T00:00:00Z",
+      "duration": 5891.16,
+      "url": "https://www.youtube.com/watch?v=2S6HcBG-KIs",
+      "file_path": "data/sessions/2S6HcBG-KIs.json",
+      "video_type": "full_session",
+      "speaker_count": 5,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
     {
       "id": "JDu486VN_Xo",
       "title": "Continuación de la Sesión No. 128-AN-2025-2029 del pleno de la Asamblea Nacional",
