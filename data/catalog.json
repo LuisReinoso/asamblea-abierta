@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T08:34:40.054304",
-  "total_sessions": 1568,
+  "generated_at": "2026-12-06T07:09:33.178985",
+  "total_sessions": 1572,
   "sessions": [
     {
       "id": "2S6HcBG-KIs",
@@ -10321,6 +10321,34 @@
       "bills_mentioned": 0
     },
     {
+      "id": "LtNezH4nDYM",
+      "title": "Sesión No. 070-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-02-15T00:00:00Z",
+      "duration": 10939.08,
+      "url": "https://www.youtube.com/watch?v=LtNezH4nDYM",
+      "file_path": "data/sessions/LtNezH4nDYM.json",
+      "video_type": "full_session",
+      "speaker_count": 18,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "QwIA83ZH2Zg",
+      "title": "Sesión Solemne de la Asamblea Nacional en la provincia de Tungurahua",
+      "date": "2026-02-12T00:00:00Z",
+      "duration": 6715.26,
+      "url": "https://www.youtube.com/watch?v=QwIA83ZH2Zg",
+      "file_path": "data/sessions/QwIA83ZH2Zg.json",
+      "video_type": "full_session",
+      "speaker_count": 3,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "GyoYBMdKROY",
       "title": "Asambleísta Jhajaira Urresta - Sesión 069",
       "date": "2026-02-10T00:00:00Z",
@@ -11189,6 +11217,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "dcHATssm0lg",
+      "title": "Continuación de la Sesión No. 064-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-01-28T00:00:00Z",
+      "duration": 9888.68,
+      "url": "https://www.youtube.com/watch?v=dcHATssm0lg",
+      "file_path": "data/sessions/dcHATssm0lg.json",
+      "video_type": "full_session",
+      "speaker_count": 20,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "9GZzgwsY7Yc",
       "title": "Asambleísta Luis Molina - Sesión 064",
       "date": "2026-01-28T00:00:00Z",
@@ -11855,6 +11897,20 @@
       "file_path": "data/sessions/5OHFXck_yZE.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "PAaLeokIrjw",
+      "title": "Sesión No. 064-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-01-22T00:00:00Z",
+      "duration": 16110.03,
+      "url": "https://www.youtube.com/watch?v=PAaLeokIrjw",
+      "file_path": "data/sessions/PAaLeokIrjw.json",
+      "video_type": "full_session",
+      "speaker_count": 26,
       "topics": [],
       "keywords": [],
       "summary": "",
