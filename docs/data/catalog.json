@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T07:09:33.178985",
-  "total_sessions": 1572,
+  "generated_at": "2026-12-07T07:33:08.717334",
+  "total_sessions": 1576,
   "sessions": [
     {
       "id": "2S6HcBG-KIs",
@@ -12393,6 +12393,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "CoosntpXzfo",
+      "title": "Sesión No. 063-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-01-20T00:00:00Z",
+      "duration": 14606.19,
+      "url": "https://www.youtube.com/watch?v=CoosntpXzfo",
+      "file_path": "data/sessions/CoosntpXzfo.json",
+      "video_type": "full_session",
+      "speaker_count": 19,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "pGxVViFikAA",
       "title": "Asambleísta Xavier Ordoñez - Sesión 063 - Cambio del orden del día",
       "date": "2026-01-20T00:00:00Z",
@@ -12575,6 +12589,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "wdj9ZuU2EzY",
+      "title": "Sesión No. 062-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-01-17T00:00:00Z",
+      "duration": 6655.33,
+      "url": "https://www.youtube.com/watch?v=wdj9ZuU2EzY",
+      "file_path": "data/sessions/wdj9ZuU2EzY.json",
+      "video_type": "full_session",
+      "speaker_count": 4,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "4Dmy-5aAqbM",
       "title": "Contralor General del Estado Mauricio Torres - Sesión 062 - Comisión General",
       "date": "2026-01-16T00:00:00Z",
@@ -12667,6 +12695,20 @@
       "file_path": "data/sessions/Ep9mYsY4XbY.json",
       "video_type": "clip",
       "speaker_count": 2,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "Wz8lbPIZB88",
+      "title": "Sesión No. 061-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-01-15T00:00:00Z",
+      "duration": 14699.6,
+      "url": "https://www.youtube.com/watch?v=Wz8lbPIZB88",
+      "file_path": "data/sessions/Wz8lbPIZB88.json",
+      "video_type": "full_session",
+      "speaker_count": 5,
       "topics": [],
       "keywords": [],
       "summary": "",
@@ -13619,6 +13661,20 @@
       "file_path": "data/sessions/w_t3WjTgLqE.json",
       "video_type": "clip",
       "speaker_count": 2,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "A49fOiXg2mg",
+      "title": "Continuación de la Sesión No. 058-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-01-07T00:00:00Z",
+      "duration": 14637.49,
+      "url": "https://www.youtube.com/watch?v=A49fOiXg2mg",
+      "file_path": "data/sessions/A49fOiXg2mg.json",
+      "video_type": "full_session",
+      "speaker_count": 26,
       "topics": [],
       "keywords": [],
       "summary": "",
