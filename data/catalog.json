@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-08T07:13:55.199159",
-  "total_sessions": 1580,
+  "generated_at": "2026-12-09T07:07:29.238905",
+  "total_sessions": 1584,
   "sessions": [
+    {
+      "id": "-tv20svsAaE",
+      "title": "Sesión No. 140-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-12-09T00:00:00Z",
+      "duration": 5816.85,
+      "url": "https://www.youtube.com/watch?v=-tv20svsAaE",
+      "file_path": "data/sessions/-tv20svsAaE.json",
+      "video_type": "full_session",
+      "speaker_count": 8,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
     {
       "id": "2S6HcBG-KIs",
       "title": "Sesión Solemne del Pleno de la Asamblea Nacional",
@@ -15040,6 +15054,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "PuX5Nf6ZLmE",
+      "title": "Sesión No. 056-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-12-03T00:00:00Z",
+      "duration": 12842.49,
+      "url": "https://www.youtube.com/watch?v=PuX5Nf6ZLmE",
+      "file_path": "data/sessions/PuX5Nf6ZLmE.json",
+      "video_type": "full_session",
+      "speaker_count": 17,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "J4sIKnWMoPQ",
       "title": "Asambleísta Patricio Chávez - Sesión 056",
       "date": "2025-12-03T00:00:00Z",
@@ -15048,6 +15076,20 @@
       "file_path": "data/sessions/J4sIKnWMoPQ.json",
       "video_type": "clip",
       "speaker_count": 2,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "BEeZSBNJweI",
+      "title": "Sesión No. 044-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-12-02T00:00:00Z",
+      "duration": 8411.36,
+      "url": "https://www.youtube.com/watch?v=BEeZSBNJweI",
+      "file_path": "data/sessions/BEeZSBNJweI.json",
+      "video_type": "full_session",
+      "speaker_count": 15,
       "topics": [],
       "keywords": [],
       "summary": "",
@@ -15160,6 +15202,20 @@
       "file_path": "data/sessions/RY_RUTazK6U.json",
       "video_type": "clip",
       "speaker_count": 3,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "DRIqZf2PuT4",
+      "title": "Sesión No. 055-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-11-29T00:00:00Z",
+      "duration": 11780.71,
+      "url": "https://www.youtube.com/watch?v=DRIqZf2PuT4",
+      "file_path": "data/sessions/DRIqZf2PuT4.json",
+      "video_type": "full_session",
+      "speaker_count": 13,
       "topics": [],
       "keywords": [],
       "summary": "",

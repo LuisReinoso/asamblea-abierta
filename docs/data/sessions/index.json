@@ -1,6 +1,17 @@
 {
   "sessions": [
     {
+      "video_id": "-tv20svsAaE",
+      "title": "Sesión No. 140-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "description": "",
+      "published_at": "2026-12-09T00:00:00Z",
+      "channel_title": "Asamblea Nacional del Ecuador",
+      "duration": 5817.0,
+      "url": "https://www.youtube.com/watch?v=-tv20svsAaE",
+      "discovered_at": "2026-12-09T04:20:12.070077",
+      "video_type": "full_session"
+    },
+    {
       "video_id": "2S6HcBG-KIs",
       "title": "Sesión Solemne del Pleno de la Asamblea Nacional",
       "description": "",
@@ -21055,5 +21066,5 @@
       "discovered_at": "2026-07-09T22:44:01.692663"
     }
   ],
-  "last_updated": "2026-12-04T04:20:14.225164Z"
+  "last_updated": "2026-12-09T04:20:12.070260Z"
 }
