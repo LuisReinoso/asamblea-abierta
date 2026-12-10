@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T07:07:27.090626",
-  "total_sessions": 1584,
+  "generated_at": "2026-12-10T06:02:47.167234",
+  "total_sessions": 1585,
   "speaker_stats": [
     {
       "id": "AN-DEL-CISNE-ROGEL-ESPERANZA",
@@ -3050,8 +3050,8 @@
     },
     {
       "month": "2026-12",
-      "sessions_count": 4,
-      "total_duration": 17261.760000000002,
+      "sessions_count": 5,
+      "total_duration": 34439.98,
       "unique_speakers": 13,
       "unique_topics": 0
     }
