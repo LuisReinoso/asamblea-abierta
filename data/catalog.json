@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-09T07:07:29.238905",
-  "total_sessions": 1584,
+  "generated_at": "2026-12-10T06:02:49.349830",
+  "total_sessions": 1585,
   "sessions": [
+    {
+      "id": "C0RSpJZIfgE",
+      "title": "ASAMBLEA HOY Emisión Estelar 08 de diciembre de 2026",
+      "date": "2026-12-09T00:00:00Z",
+      "duration": 17178.22,
+      "url": "https://www.youtube.com/watch?v=C0RSpJZIfgE",
+      "file_path": "data/sessions/C0RSpJZIfgE.json",
+      "video_type": "full_session",
+      "speaker_count": 0,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
     {
       "id": "-tv20svsAaE",
       "title": "Sesión No. 140-AN-2025-2029 del pleno de la Asamblea Nacional",

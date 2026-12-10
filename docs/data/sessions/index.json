@@ -12,6 +12,17 @@
       "video_type": "full_session"
     },
     {
+      "video_id": "C0RSpJZIfgE",
+      "title": "ASAMBLEA HOY Emisión Estelar 08 de diciembre de 2026",
+      "description": "",
+      "published_at": "2026-12-09T00:00:00Z",
+      "channel_title": "Asamblea Nacional del Ecuador",
+      "duration": 17178.0,
+      "url": "https://www.youtube.com/watch?v=C0RSpJZIfgE",
+      "discovered_at": "2026-12-10T04:20:11.679162",
+      "video_type": "full_session"
+    },
+    {
       "video_id": "2S6HcBG-KIs",
       "title": "Sesión Solemne del Pleno de la Asamblea Nacional",
       "description": "",
@@ -21066,5 +21077,5 @@
       "discovered_at": "2026-07-09T22:44:01.692663"
     }
   ],
-  "last_updated": "2026-12-09T04:20:12.070260Z"
+  "last_updated": "2026-12-10T04:20:11.679342Z"
 }
