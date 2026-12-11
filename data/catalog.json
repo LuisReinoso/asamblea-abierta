@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-10T06:02:49.349830",
-  "total_sessions": 1585,
+  "generated_at": "2026-12-11T06:35:19.779514",
+  "total_sessions": 1588,
   "sessions": [
+    {
+      "id": "RbHR4V7qqE0",
+      "title": "Sesión No. 141-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-12-11T00:00:00Z",
+      "duration": 5592.85,
+      "url": "https://www.youtube.com/watch?v=RbHR4V7qqE0",
+      "file_path": "data/sessions/RbHR4V7qqE0.json",
+      "video_type": "full_session",
+      "speaker_count": 9,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "sHDnsOvE93c",
+      "title": "Sesión del Consejo de Administración Legislativa Nro. 107-2026",
+      "date": "2026-12-10T00:00:00Z",
+      "duration": 7401.08,
+      "url": "https://www.youtube.com/watch?v=sHDnsOvE93c",
+      "file_path": "data/sessions/sHDnsOvE93c.json",
+      "video_type": "full_session",
+      "speaker_count": 5,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
     {
       "id": "C0RSpJZIfgE",
       "title": "ASAMBLEA HOY Emisión Estelar 08 de diciembre de 2026",
@@ -15342,6 +15370,20 @@
       "file_path": "data/sessions/gSVQTMzJxsk.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "zaAkBeD0XiU",
+      "title": "Sesión No. 054-AN-2025-2029 del Pleno de la Asamblea Nacional",
+      "date": "2025-11-27T00:00:00Z",
+      "duration": 6923.03,
+      "url": "https://www.youtube.com/watch?v=zaAkBeD0XiU",
+      "file_path": "data/sessions/zaAkBeD0XiU.json",
+      "video_type": "full_session",
+      "speaker_count": 12,
       "topics": [],
       "keywords": [],
       "summary": "",
