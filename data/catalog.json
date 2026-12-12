@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:35:19.779514",
-  "total_sessions": 1588,
+  "generated_at": "2026-12-12T07:30:48.704711",
+  "total_sessions": 1592,
   "sessions": [
     {
       "id": "RbHR4V7qqE0",
@@ -15572,6 +15572,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "6ZHAjNRGbs4",
+      "title": "Sesión No. 044-AN-2025-2029 del Pleno de la Asamblea Nacional",
+      "date": "2025-11-20T00:00:00Z",
+      "duration": 12397.3,
+      "url": "https://www.youtube.com/watch?v=6ZHAjNRGbs4",
+      "file_path": "data/sessions/6ZHAjNRGbs4.json",
+      "video_type": "full_session",
+      "speaker_count": 17,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "f_gyK3wAoFE",
       "title": "Asambleísta Marco Olmedo - Sesión 044",
       "date": "2025-11-20T00:00:00Z",
@@ -15614,6 +15628,34 @@
       "bills_mentioned": 0
     },
     {
+      "id": "Hyedb5QPBwA",
+      "title": "Sesión No. 053-AN-2025-2029 del Pleno de la Asamblea Nacional",
+      "date": "2025-11-19T00:00:00Z",
+      "duration": 10044.6,
+      "url": "https://www.youtube.com/watch?v=Hyedb5QPBwA",
+      "file_path": "data/sessions/Hyedb5QPBwA.json",
+      "video_type": "full_session",
+      "speaker_count": 7,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "thnUtsuwAcY",
+      "title": "Sesión No. 052-AN-2025-2029 del Pleno de la Asamblea Nacional",
+      "date": "2025-11-18T00:00:00Z",
+      "duration": 11526.04,
+      "url": "https://www.youtube.com/watch?v=thnUtsuwAcY",
+      "file_path": "data/sessions/thnUtsuwAcY.json",
+      "video_type": "full_session",
+      "speaker_count": 19,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "j-I1Fg889hI",
       "title": "Asambleísta Nuvia Vega - Sesión 052",
       "date": "2025-11-18T00:00:00Z",
@@ -15622,6 +15664,20 @@
       "file_path": "data/sessions/j-I1Fg889hI.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "EraFokFJNUQ",
+      "title": "Sesión No. 051-AN-2025-2029 del Pleno de la Asamblea Nacional",
+      "date": "2025-11-07T00:00:00Z",
+      "duration": 4674.06,
+      "url": "https://www.youtube.com/watch?v=EraFokFJNUQ",
+      "file_path": "data/sessions/EraFokFJNUQ.json",
+      "video_type": "full_session",
+      "speaker_count": 8,
       "topics": [],
       "keywords": [],
       "summary": "",
