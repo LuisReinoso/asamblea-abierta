@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T07:30:48.704711",
-  "total_sessions": 1592,
+  "generated_at": "2026-12-13T08:10:34.367591",
+  "total_sessions": 1596,
   "sessions": [
     {
       "id": "RbHR4V7qqE0",
@@ -15698,6 +15698,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "VqtiGEAdk9Q",
+      "title": "Continuación de la Sesión No. 050-AN-2025-2029 del Pleno de la Asamblea Nacional",
+      "date": "2025-10-28T00:00:00Z",
+      "duration": 12982.23,
+      "url": "https://www.youtube.com/watch?v=VqtiGEAdk9Q",
+      "file_path": "data/sessions/VqtiGEAdk9Q.json",
+      "video_type": "full_session",
+      "speaker_count": 16,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "72LJ8MAse7Y",
       "title": "Asambleísta Jadira Bayas - Sesión 050",
       "date": "2025-10-28T00:00:00Z",
@@ -15768,6 +15782,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "Y7LJb7znMWc",
+      "title": "Sesión No. 050-AN-2025-2029 del Pleno de la Asamblea Nacional",
+      "date": "2025-10-23T00:00:00Z",
+      "duration": 16910.35,
+      "url": "https://www.youtube.com/watch?v=Y7LJb7znMWc",
+      "file_path": "data/sessions/Y7LJb7znMWc.json",
+      "video_type": "full_session",
+      "speaker_count": 28,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "era74_irIEg",
       "title": "Asambleísta María Molina - Sesión 049",
       "date": "2025-10-23T00:00:00Z",
@@ -15824,6 +15852,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "m01CdZyRI6c",
+      "title": "Sesión No. 049-AN-2025-2029 del Pleno de la Asamblea Nacional",
+      "date": "2025-10-22T00:00:00Z",
+      "duration": 15220.26,
+      "url": "https://www.youtube.com/watch?v=m01CdZyRI6c",
+      "file_path": "data/sessions/m01CdZyRI6c.json",
+      "video_type": "full_session",
+      "speaker_count": 22,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "r0kB9B-oLlI",
       "title": "Asambleísta Juan Pablo Molina - Sesión 048",
       "date": "2025-10-14T00:00:00Z",
@@ -15846,6 +15888,20 @@
       "file_path": "data/sessions/w8rJZeRw_Tk.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "Uh4RKIEbxnA",
+      "title": "Sesión No. 048-AN-2025-2029 del Pleno de la Asamblea Nacional",
+      "date": "2025-10-14T00:00:00Z",
+      "duration": 15681.16,
+      "url": "https://www.youtube.com/watch?v=Uh4RKIEbxnA",
+      "file_path": "data/sessions/Uh4RKIEbxnA.json",
+      "video_type": "full_session",
+      "speaker_count": 26,
       "topics": [],
       "keywords": [],
       "summary": "",
