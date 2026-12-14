@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T08:10:34.367591",
-  "total_sessions": 1596,
+  "generated_at": "2026-12-14T06:37:58.587343",
+  "total_sessions": 1600,
   "sessions": [
     {
       "id": "RbHR4V7qqE0",
@@ -15908,6 +15908,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "OcQooRUX4Wg",
+      "title": "Continuación de la Sesión No. 046-AN-2025-2029",
+      "date": "2025-10-13T00:00:00Z",
+      "duration": 5621.62,
+      "url": "https://www.youtube.com/watch?v=OcQooRUX4Wg",
+      "file_path": "data/sessions/OcQooRUX4Wg.json",
+      "video_type": "full_session",
+      "speaker_count": 11,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "XUrYtzBykuk",
       "title": "Asambleísta José Vallejo - Sesión 046",
       "date": "2025-10-13T00:00:00Z",
@@ -15916,6 +15930,48 @@
       "file_path": "data/sessions/XUrYtzBykuk.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "G8s_eR7V5cM",
+      "title": "Continuación de la Sesión No. 046-AN-2025-2029",
+      "date": "2025-10-13T00:00:00Z",
+      "duration": 9045.68,
+      "url": "https://www.youtube.com/watch?v=G8s_eR7V5cM",
+      "file_path": "data/sessions/G8s_eR7V5cM.json",
+      "video_type": "full_session",
+      "speaker_count": 13,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "hUXz7OGfnSk",
+      "title": "Continuación de la Sesión No. 046-AN-2025-2029",
+      "date": "2025-10-09T00:00:00Z",
+      "duration": 5554.89,
+      "url": "https://www.youtube.com/watch?v=hUXz7OGfnSk",
+      "file_path": "data/sessions/hUXz7OGfnSk.json",
+      "video_type": "full_session",
+      "speaker_count": 6,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "CySNQ8GncRg",
+      "title": "#SesiónSolemne en conmemoración  #IndependenciaDeGuayaquil",
+      "date": "2025-10-09T00:00:00Z",
+      "duration": 6283.78,
+      "url": "https://www.youtube.com/watch?v=CySNQ8GncRg",
+      "file_path": "data/sessions/CySNQ8GncRg.json",
+      "video_type": "full_session",
+      "speaker_count": 5,
       "topics": [],
       "keywords": [],
       "summary": "",
