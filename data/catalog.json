@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T06:37:58.587343",
-  "total_sessions": 1600,
+  "generated_at": "2026-12-15T09:22:58.566103",
+  "total_sessions": 1603,
   "sessions": [
     {
       "id": "RbHR4V7qqE0",
@@ -16020,6 +16020,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "A__hke6xh8I",
+      "title": "Sesión No. 047-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-10-07T00:00:00Z",
+      "duration": 16828.99,
+      "url": "https://www.youtube.com/watch?v=A__hke6xh8I",
+      "file_path": "data/sessions/A__hke6xh8I.json",
+      "video_type": "full_session",
+      "speaker_count": 26,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "vwJ-4A2-D0E",
       "title": "Asambleísta José Vallejo - Sesión 046",
       "date": "2025-10-02T00:00:00Z",
@@ -16034,6 +16048,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "jR2LiHN7RXQ",
+      "title": "Sesión No. 045-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-10-02T00:00:00Z",
+      "duration": 15042.7,
+      "url": "https://www.youtube.com/watch?v=jR2LiHN7RXQ",
+      "file_path": "data/sessions/jR2LiHN7RXQ.json",
+      "video_type": "full_session",
+      "speaker_count": 16,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "aQxFNCRqxFQ",
       "title": "Asambleísta Gustavo Mateus - Sesión 045 - Cambio del orden del día",
       "date": "2025-10-01T00:00:00Z",
@@ -16042,6 +16070,20 @@
       "file_path": "data/sessions/aQxFNCRqxFQ.json",
       "video_type": "clip",
       "speaker_count": 4,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "cxy0IKmV8Bs",
+      "title": "Sesión No. 026-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-30T00:00:00Z",
+      "duration": 6015.52,
+      "url": "https://www.youtube.com/watch?v=cxy0IKmV8Bs",
+      "file_path": "data/sessions/cxy0IKmV8Bs.json",
+      "video_type": "full_session",
+      "speaker_count": 9,
       "topics": [],
       "keywords": [],
       "summary": "",
