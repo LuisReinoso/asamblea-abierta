@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-15T09:22:58.566103",
-  "total_sessions": 1603,
+  "generated_at": "2026-12-16T08:46:21.369751",
+  "total_sessions": 1606,
   "sessions": [
+    {
+      "id": "GBFTiWdWYcU",
+      "title": "Sesión No. 142-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-12-15T00:00:00Z",
+      "duration": 16173.09,
+      "url": "https://www.youtube.com/watch?v=GBFTiWdWYcU",
+      "file_path": "data/sessions/GBFTiWdWYcU.json",
+      "video_type": "full_session",
+      "speaker_count": 21,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
     {
       "id": "RbHR4V7qqE0",
       "title": "Sesión No. 141-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -16118,6 +16132,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "Rv4jMZEyqRY",
+      "title": "Sesión No. 042-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-26T00:00:00Z",
+      "duration": 13356.93,
+      "url": "https://www.youtube.com/watch?v=Rv4jMZEyqRY",
+      "file_path": "data/sessions/Rv4jMZEyqRY.json",
+      "video_type": "full_session",
+      "speaker_count": 22,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "oaRZ3HNcZ4c",
       "title": "Sesión No. 043-AN-2025-2029 del pleno de la Asamblea Nacional",
       "date": "2025-09-26T00:00:00Z",
@@ -16126,6 +16154,20 @@
       "file_path": "data/sessions/oaRZ3HNcZ4c.json",
       "video_type": "clip",
       "speaker_count": 6,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "ctX1sI2LSIU",
+      "title": "Sesión No. 041-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-24T00:00:00Z",
+      "duration": 4029.36,
+      "url": "https://www.youtube.com/watch?v=ctX1sI2LSIU",
+      "file_path": "data/sessions/ctX1sI2LSIU.json",
+      "video_type": "full_session",
+      "speaker_count": 4,
       "topics": [],
       "keywords": [],
       "summary": "",

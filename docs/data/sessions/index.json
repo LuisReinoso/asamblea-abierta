@@ -1,6 +1,17 @@
 {
   "sessions": [
     {
+      "video_id": "GBFTiWdWYcU",
+      "title": "Sesión No. 142-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "description": "",
+      "published_at": "2026-12-15T00:00:00Z",
+      "channel_title": "Asamblea Nacional del Ecuador",
+      "duration": 16173.0,
+      "url": "https://www.youtube.com/watch?v=GBFTiWdWYcU",
+      "discovered_at": "2026-12-16T04:20:12.066096",
+      "video_type": "full_session"
+    },
+    {
       "video_id": "RbHR4V7qqE0",
       "title": "Sesión No. 141-AN-2025-2029 del pleno de la Asamblea Nacional",
       "description": "",
@@ -21099,5 +21110,5 @@
       "discovered_at": "2026-07-09T22:44:01.692663"
     }
   ],
-  "last_updated": "2026-12-11T04:20:15.459034Z"
+  "last_updated": "2026-12-16T04:20:12.066273Z"
 }
