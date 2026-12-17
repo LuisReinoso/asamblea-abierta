@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-16T08:46:21.369751",
-  "total_sessions": 1606,
+  "generated_at": "2026-12-17T09:01:49.417426",
+  "total_sessions": 1608,
   "sessions": [
+    {
+      "id": "BX-Xv7G7jsU",
+      "title": "Sesión No. 143-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-12-17T00:00:00Z",
+      "duration": 4103.34,
+      "url": "https://www.youtube.com/watch?v=BX-Xv7G7jsU",
+      "file_path": "data/sessions/BX-Xv7G7jsU.json",
+      "video_type": "full_session",
+      "speaker_count": 6,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "_nSAqI4eTEI",
+      "title": "Sesión No. 143-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-12-16T00:00:00Z",
+      "duration": 10220.05,
+      "url": "https://www.youtube.com/watch?v=_nSAqI4eTEI",
+      "file_path": "data/sessions/_nSAqI4eTEI.json",
+      "video_type": "full_session",
+      "speaker_count": 16,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
     {
       "id": "GBFTiWdWYcU",
       "title": "Sesión No. 142-AN-2025-2029 del pleno de la Asamblea Nacional",

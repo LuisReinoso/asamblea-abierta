@@ -1,6 +1,28 @@
 {
   "sessions": [
     {
+      "video_id": "BX-Xv7G7jsU",
+      "title": "Sesión No. 143-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "description": "",
+      "published_at": "2026-12-17T00:00:00Z",
+      "channel_title": "Asamblea Nacional del Ecuador",
+      "duration": 4103.0,
+      "url": "https://www.youtube.com/watch?v=BX-Xv7G7jsU",
+      "discovered_at": "2026-12-17T04:20:15.647138",
+      "video_type": "full_session"
+    },
+    {
+      "video_id": "_nSAqI4eTEI",
+      "title": "Sesión No. 143-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "description": "",
+      "published_at": "2026-12-16T00:00:00Z",
+      "channel_title": "Asamblea Nacional del Ecuador",
+      "duration": 10220.0,
+      "url": "https://www.youtube.com/watch?v=_nSAqI4eTEI",
+      "discovered_at": "2026-12-17T04:20:12.423536",
+      "video_type": "full_session"
+    },
+    {
       "video_id": "GBFTiWdWYcU",
       "title": "Sesión No. 142-AN-2025-2029 del pleno de la Asamblea Nacional",
       "description": "",
@@ -21110,5 +21132,5 @@
       "discovered_at": "2026-07-09T22:44:01.692663"
     }
   ],
-  "last_updated": "2026-12-16T04:20:12.066273Z"
+  "last_updated": "2026-12-17T04:20:15.647326Z"
 }
