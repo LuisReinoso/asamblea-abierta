@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-17T09:01:49.417426",
-  "total_sessions": 1608,
+  "generated_at": "2026-12-18T09:56:09.604031",
+  "total_sessions": 1610,
   "sessions": [
+    {
+      "id": "ZanKdKZxfOw",
+      "title": "Sesión No. 144-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-12-17T00:00:00Z",
+      "duration": 13472.52,
+      "url": "https://www.youtube.com/watch?v=ZanKdKZxfOw",
+      "file_path": "data/sessions/ZanKdKZxfOw.json",
+      "video_type": "full_session",
+      "speaker_count": 16,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
     {
       "id": "BX-Xv7G7jsU",
       "title": "Sesión No. 143-AN-2025-2029 del pleno de la Asamblea Nacional",
@@ -16252,6 +16266,20 @@
       "file_path": "data/sessions/2rn2kYPsEAg.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "2AYs8n5z7jw",
+      "title": "Sesión No. 039-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-19T00:00:00Z",
+      "duration": 9906.58,
+      "url": "https://www.youtube.com/watch?v=2AYs8n5z7jw",
+      "file_path": "data/sessions/2AYs8n5z7jw.json",
+      "video_type": "full_session",
+      "speaker_count": 18,
       "topics": [],
       "keywords": [],
       "summary": "",
