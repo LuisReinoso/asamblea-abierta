@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T09:56:09.604031",
-  "total_sessions": 1610,
+  "generated_at": "2026-12-19T09:41:01.703608",
+  "total_sessions": 1611,
   "sessions": [
     {
       "id": "ZanKdKZxfOw",
@@ -16280,6 +16280,20 @@
       "file_path": "data/sessions/2AYs8n5z7jw.json",
       "video_type": "full_session",
       "speaker_count": 18,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "N-zkJDN_vTk",
+      "title": "Sesión No. 038-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-17T00:00:00Z",
+      "duration": 11430.6,
+      "url": "https://www.youtube.com/watch?v=N-zkJDN_vTk",
+      "file_path": "data/sessions/N-zkJDN_vTk.json",
+      "video_type": "full_session",
+      "speaker_count": 19,
       "topics": [],
       "keywords": [],
       "summary": "",

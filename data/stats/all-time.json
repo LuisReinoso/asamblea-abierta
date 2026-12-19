@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T09:56:05.799208",
-  "total_sessions": 1610,
+  "generated_at": "2026-12-19T09:40:56.062963",
+  "total_sessions": 1611,
   "speaker_stats": [
     {
       "id": "AN-DEL-CISNE-ROGEL-ESPERANZA",
@@ -9,9 +9,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Zamora Chinchipe",
-      "total_time": 68071.31999999999,
-      "total_interventions": 1330,
-      "sessions_attended": 101,
+      "total_time": 68541.83,
+      "total_interventions": 1338,
+      "sessions_attended": 102,
       "topics_discussed": 0
     },
     {
@@ -33,9 +33,9 @@
       "role": "Asambleísta",
       "party": "PSC",
       "province": "Nacional",
-      "total_time": 38199.07,
-      "total_interventions": 139,
-      "sessions_attended": 73,
+      "total_time": 38488.72,
+      "total_interventions": 140,
+      "sessions_attended": 74,
       "topics_discussed": 0
     },
     {
@@ -93,9 +93,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Azuay",
-      "total_time": 29028.479999999996,
-      "total_interventions": 195,
-      "sessions_attended": 77,
+      "total_time": 29407.239999999994,
+      "total_interventions": 196,
+      "sessions_attended": 78,
       "topics_discussed": 3
     },
     {
@@ -105,9 +105,21 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Nacional",
-      "total_time": 28686.539999999986,
-      "total_interventions": 276,
-      "sessions_attended": 97,
+      "total_time": 29139.42999999999,
+      "total_interventions": 277,
+      "sessions_attended": 98,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-PABLO-ANIBAL-JURADO-MORENO",
+      "name": "Pablo Aníbal Jurado Moreno",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "Ind.",
+      "province": "Imbabura",
+      "total_time": 28671.350000000002,
+      "total_interventions": 121,
+      "sessions_attended": 61,
       "topics_discussed": 0
     },
     {
@@ -123,27 +135,15 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-PABLO-ANIBAL-JURADO-MORENO",
-      "name": "Pablo Aníbal Jurado Moreno",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "Ind.",
-      "province": "Imbabura",
-      "total_time": 27897.41,
-      "total_interventions": 120,
-      "sessions_attended": 60,
-      "topics_discussed": 0
-    },
-    {
       "id": "AN-JUAN-MARCO-GONZAGA-SALAZAR",
       "name": "Juan Marco Gonzaga Salazar",
       "type": "asambleísta",
       "role": "Asambleísta",
       "party": "AC",
       "province": "Sucumbíos",
-      "total_time": 27106.549999999996,
-      "total_interventions": 76,
-      "sessions_attended": 44,
+      "total_time": 27718.799999999996,
+      "total_interventions": 77,
+      "sessions_attended": 45,
       "topics_discussed": 0
     },
     {
@@ -189,9 +189,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "América Latina, Caribe y África",
-      "total_time": 23814.38,
-      "total_interventions": 172,
-      "sessions_attended": 50,
+      "total_time": 23877.33,
+      "total_interventions": 174,
+      "sessions_attended": 51,
       "topics_discussed": 0
     },
     {
@@ -225,9 +225,9 @@
       "role": "Asambleísta",
       "party": "MUPP",
       "province": "Bolívar",
-      "total_time": 21718.66,
-      "total_interventions": 58,
-      "sessions_attended": 39,
+      "total_time": 22293.31,
+      "total_interventions": 60,
+      "sessions_attended": 40,
       "topics_discussed": 0
     },
     {
@@ -417,9 +417,9 @@
       "role": "Asambleísta",
       "party": "RC",
       "province": "El Oro",
-      "total_time": 12385.760000000002,
-      "total_interventions": 54,
-      "sessions_attended": 25,
+      "total_time": 12459.160000000002,
+      "total_interventions": 56,
+      "sessions_attended": 26,
       "topics_discussed": 0
     },
     {
@@ -441,9 +441,9 @@
       "role": "Asambleísta",
       "party": "RC",
       "province": "Guayas",
-      "total_time": 11847.78,
-      "total_interventions": 34,
-      "sessions_attended": 30,
+      "total_time": 12186.999999999998,
+      "total_interventions": 35,
+      "sessions_attended": 31,
       "topics_discussed": 0
     },
     {
@@ -525,9 +525,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Chimborazo",
-      "total_time": 10755.720000000003,
-      "total_interventions": 1021,
-      "sessions_attended": 63,
+      "total_time": 10775.550000000005,
+      "total_interventions": 1023,
+      "sessions_attended": 64,
       "topics_discussed": 0
     },
     {
@@ -615,6 +615,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-LENIN-ALEJANDRO-LARA-PEREZ",
+      "name": "Lenin Alejandro Lara Pérez",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Tungurahua",
+      "total_time": 9845.48,
+      "total_interventions": 74,
+      "sessions_attended": 24,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-GEMA-KAROLINA-DUENAS-PALMA",
       "name": "Gema Karolina Dueñas Palma",
       "type": "asambleísta",
@@ -651,15 +663,15 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-LENIN-ALEJANDRO-LARA-PEREZ",
-      "name": "Lenin Alejandro Lara Pérez",
+      "id": "AN-ANNABELLA-EMMA-AZIN-ARCE",
+      "name": "Annabella Emma Azín Arce",
       "type": "asambleísta",
       "role": "Asambleísta",
       "party": "ADN",
-      "province": "Tungurahua",
-      "total_time": 9475.429999999998,
-      "total_interventions": 71,
-      "sessions_attended": 23,
+      "province": "Nacional",
+      "total_time": 9184.72,
+      "total_interventions": 36,
+      "sessions_attended": 17,
       "topics_discussed": 0
     },
     {
@@ -723,6 +735,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-NIELS-ANTHONEZ-OLSEN-PEET",
+      "name": "Niels Anthonez Olsen Peet",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Nacional",
+      "total_time": 8469.449999999999,
+      "total_interventions": 640,
+      "sessions_attended": 36,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-JUAN-ANDRES-GONZALEZ-ALVEAR",
       "name": "Juan Andrés González Alvear",
       "type": "asambleísta",
@@ -735,27 +759,15 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-NIELS-ANTHONEZ-OLSEN-PEET",
-      "name": "Niels Anthonez Olsen Peet",
+      "id": "AN-COMPS-PASCACIO-CORDOVA-DIAZ",
+      "name": "Comps Pascacio Córdova Díaz",
       "type": "asambleísta",
       "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Nacional",
-      "total_time": 8348.720000000001,
-      "total_interventions": 620,
-      "sessions_attended": 35,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-ANNABELLA-EMMA-AZIN-ARCE",
-      "name": "Annabella Emma Azín Arce",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Nacional",
-      "total_time": 8337.210000000001,
-      "total_interventions": 32,
-      "sessions_attended": 16,
+      "party": "RC",
+      "province": "Sucumbíos",
+      "total_time": 8363.239999999998,
+      "total_interventions": 56,
+      "sessions_attended": 17,
       "topics_discussed": 0
     },
     {
@@ -780,18 +792,6 @@
       "total_time": 7919.98,
       "total_interventions": 35,
       "sessions_attended": 17,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-COMPS-PASCACIO-CORDOVA-DIAZ",
-      "name": "Comps Pascacio Córdova Díaz",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Sucumbíos",
-      "total_time": 7724.28,
-      "total_interventions": 54,
-      "sessions_attended": 16,
       "topics_discussed": 0
     },
     {
@@ -849,9 +849,21 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "El Oro",
-      "total_time": 6804.830000000002,
-      "total_interventions": 66,
-      "sessions_attended": 18,
+      "total_time": 7178.220000000001,
+      "total_interventions": 67,
+      "sessions_attended": 19,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-MILENA-CRISTINA-JACOME-BENITEZ",
+      "name": "Milena Cristina Jácome Benítez",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Guayas",
+      "total_time": 7076.859999999999,
+      "total_interventions": 49,
+      "sessions_attended": 22,
       "topics_discussed": 0
     },
     {
@@ -876,18 +888,6 @@
       "total_time": 6622.44,
       "total_interventions": 32,
       "sessions_attended": 15,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-MILENA-CRISTINA-JACOME-BENITEZ",
-      "name": "Milena Cristina Jácome Benítez",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Guayas",
-      "total_time": 6485.260000000001,
-      "total_interventions": 46,
-      "sessions_attended": 21,
       "topics_discussed": 0
     },
     {
@@ -1179,6 +1179,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-ANNIE-CHRISTINA-MUNOZ-AROCA",
+      "name": "Annie Christina Muñoz Aroca",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "Ind.",
+      "province": "Nacional",
+      "total_time": 4251.790000000001,
+      "total_interventions": 15,
+      "sessions_attended": 9,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-ANELISSE-JOSEBETH-JARAMILLO-RODRIGUEZ",
       "name": "Anelisse Josebeth Jaramillo Rodríguez",
       "type": "asambleísta",
@@ -1248,18 +1260,6 @@
       "total_time": 3849.9700000000003,
       "total_interventions": 15,
       "sessions_attended": 9,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-ANNIE-CHRISTINA-MUNOZ-AROCA",
-      "name": "Annie Christina Muñoz Aroca",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "Ind.",
-      "province": "Nacional",
-      "total_time": 3844.98,
-      "total_interventions": 14,
-      "sessions_attended": 8,
       "topics_discussed": 0
     },
     {
@@ -1419,6 +1419,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-DIANA-PATRICIA-BLACIO-CARRION",
+      "name": "Diana Patricia Blacio Carrión",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Nacional",
+      "total_time": 2443.5,
+      "total_interventions": 20,
+      "sessions_attended": 9,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-JORGE-LUIS-GUEVARA-BENAVIDEZ",
       "name": "Jorge Luis Guevara Benavidez",
       "type": "asambleísta",
@@ -1536,18 +1548,6 @@
       "total_time": 2039.29,
       "total_interventions": 49,
       "sessions_attended": 11,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-DIANA-PATRICIA-BLACIO-CARRION",
-      "name": "Diana Patricia Blacio Carrión",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Nacional",
-      "total_time": 2007.9599999999998,
-      "total_interventions": 17,
-      "sessions_attended": 8,
       "topics_discussed": 0
     },
     {
@@ -2945,9 +2945,9 @@
     },
     {
       "month": "2025-09",
-      "sessions_count": 24,
-      "total_duration": 42573.149999999994,
-      "unique_speakers": 31,
+      "sessions_count": 25,
+      "total_duration": 54003.74999999999,
+      "unique_speakers": 32,
       "unique_topics": 0
     },
     {
