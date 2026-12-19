@@ -12,9 +12,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7178,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "José Fernando Nantipia Chumpi",
-        "confidence": 0.522,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5669,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -51,9 +51,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "José Fernando Nantipia Chumpi",
-        "confidence": 0.522,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -76,9 +76,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7178,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -89,9 +89,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "José Fernando Nantipia Chumpi",
-        "confidence": 0.522,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -102,9 +102,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7178,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -127,9 +127,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7178,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -164,9 +164,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5669,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -177,9 +177,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7178,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -190,9 +190,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5669,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -256,40 +256,13 @@
   "source_url": "https://www.youtube.com/watch?v=wHHm5ftWAM8",
   "speaker_stats": [
     {
-      "id": "speaker_4",
-      "name": "Juan José Reyes Baquerizo",
-      "party": null,
-      "province": null,
-      "total_time": 723.01,
-      "interventions": 5,
-      "word_count": 904
-    },
-    {
-      "id": "speaker_3",
-      "name": "José Fernando Nantipia Chumpi",
-      "party": null,
-      "province": null,
-      "total_time": 324.32,
-      "interventions": 3,
-      "word_count": 452
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 9.03,
-      "interventions": 4,
-      "word_count": 10
-    },
-    {
-      "id": "speaker_1",
-      "name": "Nathaly Estefanía Farinango Delgado",
-      "party": null,
-      "province": null,
-      "total_time": 6.29,
-      "interventions": 3,
-      "word_count": 16
+      "total_time": 1062.65,
+      "interventions": 15,
+      "word_count": 1382
     }
   ]
 }

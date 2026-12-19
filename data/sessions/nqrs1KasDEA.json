@@ -12,9 +12,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.6152,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.6152,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -86,9 +86,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Carmen Yolanda Tiupul Urquizo",
-        "confidence": 0.5365,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -162,27 +162,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 8.91,
-      "interventions": 1,
-      "word_count": 4
-    },
-    {
-      "id": "speaker_2",
-      "name": "Brígida Lucía Pozo Moreta",
-      "party": null,
-      "province": null,
-      "total_time": 8.64,
-      "interventions": 2,
-      "word_count": 19
-    },
-    {
-      "id": "speaker_0",
-      "name": "Carmen Yolanda Tiupul Urquizo",
-      "party": null,
-      "province": null,
-      "total_time": 5.53,
-      "interventions": 1,
-      "word_count": 17
+      "total_time": 23.08,
+      "interventions": 4,
+      "word_count": 40
     }
   ]
 }

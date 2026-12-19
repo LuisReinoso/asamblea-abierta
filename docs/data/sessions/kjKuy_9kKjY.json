@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5421,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -97,9 +97,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -158,9 +158,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -183,9 +183,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -208,9 +208,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -233,9 +233,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -258,9 +258,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -283,9 +283,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -308,9 +308,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -333,9 +333,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -358,9 +358,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -383,9 +383,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -408,9 +408,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5707,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -445,9 +445,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5421,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -544,22 +544,13 @@
       "word_count": 2955
     },
     {
-      "id": "speaker_4",
-      "name": "Christopher Manuel Jaramillo Gómez",
-      "party": null,
-      "province": null,
-      "total_time": 348.58,
-      "interventions": 12,
-      "word_count": 889
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 64.31,
-      "interventions": 12,
-      "word_count": 115
+      "total_time": 425.71,
+      "interventions": 26,
+      "word_count": 1040
     },
     {
       "id": "speaker_2",
@@ -569,15 +560,6 @@
       "total_time": 58.59,
       "interventions": 5,
       "word_count": 135
-    },
-    {
-      "id": "speaker_0",
-      "name": "Brígida Lucía Pozo Moreta",
-      "party": null,
-      "province": null,
-      "total_time": 12.82,
-      "interventions": 2,
-      "word_count": 36
     }
   ]
 }

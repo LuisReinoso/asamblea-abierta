@@ -12,9 +12,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Arisdely Paola Parrales Yagual",
-        "confidence": 0.5543,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Luis Esteban Torres Cobo",
-        "confidence": 0.6558,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -50,9 +50,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Keevin Fernando Gallardo Ruiz",
-        "confidence": 0.633,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -63,9 +63,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Otto Santiago Vera Palacios",
-        "confidence": 0.577,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -76,9 +76,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Keevin Fernando Gallardo Ruiz",
-        "confidence": 0.633,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -89,9 +89,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.6244,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -102,9 +102,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Keevin Fernando Gallardo Ruiz",
-        "confidence": 0.633,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -127,9 +127,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Luis Esteban Torres Cobo",
-        "confidence": 0.6558,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -152,9 +152,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Arisdely Paola Parrales Yagual",
-        "confidence": 0.5543,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -165,9 +165,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.6244,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -178,9 +178,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Arisdely Paola Parrales Yagual",
-        "confidence": 0.5543,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -191,9 +191,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.6244,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -216,9 +216,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Arisdely Paola Parrales Yagual",
-        "confidence": 0.5543,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -229,9 +229,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.6244,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -345,13 +345,13 @@
   "source_url": "https://www.youtube.com/watch?v=_P3DyfnnGsc",
   "speaker_stats": [
     {
-      "id": "speaker_1",
-      "name": "Nathaly Estefanía Farinango Delgado",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 176.77,
-      "interventions": 4,
-      "word_count": 546
+      "total_time": 442.69,
+      "interventions": 17,
+      "word_count": 1269
     },
     {
       "id": "speaker_5",
@@ -361,51 +361,6 @@
       "total_time": 173.97,
       "interventions": 2,
       "word_count": 468
-    },
-    {
-      "id": "speaker_2",
-      "name": "Arisdely Paola Parrales Yagual",
-      "party": null,
-      "province": null,
-      "total_time": 172.72,
-      "interventions": 4,
-      "word_count": 465
-    },
-    {
-      "id": "speaker_3",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 43.47,
-      "interventions": 3,
-      "word_count": 109
-    },
-    {
-      "id": "speaker_6",
-      "name": "Keevin Fernando Gallardo Ruiz",
-      "party": null,
-      "province": null,
-      "total_time": 34.29,
-      "interventions": 3,
-      "word_count": 102
-    },
-    {
-      "id": "speaker_4",
-      "name": "Otto Santiago Vera Palacios",
-      "party": null,
-      "province": null,
-      "total_time": 10.41,
-      "interventions": 1,
-      "word_count": 30
-    },
-    {
-      "id": "speaker_0",
-      "name": "Luis Esteban Torres Cobo",
-      "party": null,
-      "province": null,
-      "total_time": 5.03,
-      "interventions": 2,
-      "word_count": 17
     }
   ]
 }

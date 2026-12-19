@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Janeth Paola Cabezas Castillo",
-        "confidence": 0.5424,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -39,8 +39,8 @@
   "source_url": "https://www.youtube.com/watch?v=95FFvCVl4LE",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Janeth Paola Cabezas Castillo",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 449.7,

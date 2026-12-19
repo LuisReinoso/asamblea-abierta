@@ -73,9 +73,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.5194,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -98,9 +98,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.5194,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -123,9 +123,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.5194,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -148,9 +148,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.5194,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -173,9 +173,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.5194,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -198,9 +198,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.5194,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -223,9 +223,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.5194,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -298,9 +298,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.5194,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -323,9 +323,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.5194,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -348,9 +348,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.5194,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -373,9 +373,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.5194,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -626,13 +626,13 @@
       "word_count": 578
     },
     {
-      "id": "speaker_6",
-      "name": "Milton Javier Aguas Flores",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 135.44,
-      "interventions": 11,
-      "word_count": 431
+      "total_time": 144.81,
+      "interventions": 14,
+      "word_count": 449
     },
     {
       "id": "speaker_3",
@@ -651,15 +651,6 @@
       "total_time": 44.64,
       "interventions": 3,
       "word_count": 100
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 9.37,
-      "interventions": 3,
-      "word_count": 18
     }
   ]
 }

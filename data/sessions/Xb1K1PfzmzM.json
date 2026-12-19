@@ -12,9 +12,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5456,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5456,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -50,9 +50,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Doménica Carolina Escobar Galarza",
-        "confidence": 0.5328,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -75,9 +75,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5456,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -147,31 +147,13 @@
   "source_url": "https://www.youtube.com/watch?v=Xb1K1PfzmzM",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Camila León Cueva",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 163.82,
-      "interventions": 3,
-      "word_count": 400
-    },
-    {
-      "id": "speaker_2",
-      "name": "Nathaly Estefanía Farinango Delgado",
-      "party": null,
-      "province": null,
-      "total_time": 115.89,
-      "interventions": 3,
-      "word_count": 345
-    },
-    {
-      "id": "speaker_1",
-      "name": "Doménica Carolina Escobar Galarza",
-      "party": null,
-      "province": null,
-      "total_time": 59.82,
-      "interventions": 1,
-      "word_count": 151
+      "total_time": 339.53,
+      "interventions": 7,
+      "word_count": 896
     }
   ]
 }

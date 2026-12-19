@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5481,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5481,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -169,9 +169,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 276.13,
-      "interventions": 5,
-      "word_count": 251
+      "total_time": 296.32,
+      "interventions": 7,
+      "word_count": 282
     },
     {
       "id": "speaker_2",
@@ -181,15 +181,6 @@
       "total_time": 39.24,
       "interventions": 2,
       "word_count": 80
-    },
-    {
-      "id": "speaker_0",
-      "name": "Milena Cristina Jácome Benítez",
-      "party": null,
-      "province": null,
-      "total_time": 20.19,
-      "interventions": 2,
-      "word_count": 31
     }
   ]
 }

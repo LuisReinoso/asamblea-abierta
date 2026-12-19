@@ -24,9 +24,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5436,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -49,9 +49,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5436,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -74,9 +74,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5436,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -99,9 +99,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5436,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -124,9 +124,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5436,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -245,9 +245,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5436,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -270,9 +270,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5436,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -367,9 +367,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5436,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -458,13 +458,13 @@
   "source_url": "https://www.youtube.com/watch?v=KdrKg6O9DsI",
   "speaker_stats": [
     {
-      "id": "speaker_4",
-      "name": "Brígida Lucía Pozo Moreta",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 347.85,
-      "interventions": 8,
-      "word_count": 943
+      "total_time": 354.89,
+      "interventions": 9,
+      "word_count": 955
     },
     {
       "id": "speaker_5",
@@ -501,15 +501,6 @@
       "total_time": 125.53,
       "interventions": 3,
       "word_count": 399
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 7.04,
-      "interventions": 1,
-      "word_count": 12
     }
   ]
 }

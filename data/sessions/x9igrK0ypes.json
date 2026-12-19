@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6065,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.7088,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6065,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -105,22 +105,13 @@
       "word_count": 527
     },
     {
-      "id": "speaker_1",
-      "name": "José Luis Nango Cuji",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 118.57,
-      "interventions": 1,
-      "word_count": 297
-    },
-    {
-      "id": "speaker_0",
-      "name": "Guillermo Vicente Báez Mera",
-      "party": null,
-      "province": null,
-      "total_time": 6.4,
-      "interventions": 2,
-      "word_count": 24
+      "total_time": 124.97,
+      "interventions": 3,
+      "word_count": 321
     }
   ]
 }

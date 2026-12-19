@@ -12,9 +12,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Maritza Flores",
-        "confidence": 0.6238,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Christian Alberto Hernández Yunda",
-        "confidence": 0.5645,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -51,9 +51,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Maritza Flores",
-        "confidence": 0.6238,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -64,9 +64,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Doménica Carolina Escobar Galarza",
-        "confidence": 0.5761,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -77,9 +77,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Maritza Flores",
-        "confidence": 0.6238,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -90,9 +90,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Doménica Carolina Escobar Galarza",
-        "confidence": 0.5761,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -103,9 +103,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Christian Alberto Hernández Yunda",
-        "confidence": 0.5645,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -116,9 +116,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Kleber Aranda",
-        "confidence": 0.5444,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -141,9 +141,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Kleber Aranda",
-        "confidence": 0.5444,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -154,9 +154,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Doménica Carolina Escobar Galarza",
-        "confidence": 0.5761,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -167,9 +167,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Christian Alberto Hernández Yunda",
-        "confidence": 0.5645,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -193,9 +193,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Doménica Carolina Escobar Galarza",
-        "confidence": 0.5761,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -206,9 +206,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Maritza Flores",
-        "confidence": 0.6238,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -219,9 +219,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Doménica Carolina Escobar Galarza",
-        "confidence": 0.5761,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -232,9 +232,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Christian Alberto Hernández Yunda",
-        "confidence": 0.5645,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -258,9 +258,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Doménica Carolina Escobar Galarza",
-        "confidence": 0.5761,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -271,9 +271,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Christian Alberto Hernández Yunda",
-        "confidence": 0.5645,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -284,9 +284,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Kleber Aranda",
-        "confidence": 0.5444,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -297,9 +297,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Christian Alberto Hernández Yunda",
-        "confidence": 0.5645,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -310,9 +310,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Maritza Flores",
-        "confidence": 0.6238,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -323,9 +323,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Doménica Carolina Escobar Galarza",
-        "confidence": 0.5761,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -391,31 +391,13 @@
   "source_url": "https://www.youtube.com/watch?v=AF2uIDNvtag",
   "speaker_stats": [
     {
-      "id": "speaker_6",
-      "name": "Maritza Flores",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 247.95,
-      "interventions": 5,
-      "word_count": 626
-    },
-    {
-      "id": "speaker_4",
-      "name": "Doménica Carolina Escobar Galarza",
-      "party": null,
-      "province": null,
-      "total_time": 127.69,
-      "interventions": 7,
-      "word_count": 347
-    },
-    {
-      "id": "speaker_2",
-      "name": "Christian Alberto Hernández Yunda",
-      "party": null,
-      "province": null,
-      "total_time": 87.7,
-      "interventions": 6,
-      "word_count": 159
+      "total_time": 488.81,
+      "interventions": 22,
+      "word_count": 1182
     },
     {
       "id": "speaker_5",
@@ -425,24 +407,6 @@
       "total_time": 22.75,
       "interventions": 3,
       "word_count": 55
-    },
-    {
-      "id": "speaker_1",
-      "name": "Kleber Aranda",
-      "party": null,
-      "province": null,
-      "total_time": 21.83,
-      "interventions": 3,
-      "word_count": 42
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 3.64,
-      "interventions": 1,
-      "word_count": 8
     }
   ]
 }

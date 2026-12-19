@@ -12,9 +12,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5312,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -87,9 +87,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5415,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -113,9 +113,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5415,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -139,9 +139,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5415,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -177,9 +177,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5415,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -248,13 +248,13 @@
       "word_count": 1672
     },
     {
-      "id": "speaker_3",
-      "name": "Nathaly Estefanía Farinango Delgado",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 65.63,
-      "interventions": 4,
-      "word_count": 219
+      "total_time": 77.58,
+      "interventions": 5,
+      "word_count": 253
     },
     {
       "id": "speaker_0",
@@ -264,15 +264,6 @@
       "total_time": 23.13,
       "interventions": 5,
       "word_count": 78
-    },
-    {
-      "id": "speaker_2",
-      "name": "Brígida Lucía Pozo Moreta",
-      "party": null,
-      "province": null,
-      "total_time": 11.95,
-      "interventions": 1,
-      "word_count": 34
     }
   ]
 }

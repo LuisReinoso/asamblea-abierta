@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Paola Michael Jaramillo Zurita",
-        "confidence": 0.5081,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -80,22 +80,13 @@
   "source_url": "https://www.youtube.com/watch?v=zIDRdftHetI",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Paola Michael Jaramillo Zurita",
-      "party": null,
-      "province": null,
-      "total_time": 211.64,
-      "interventions": 1,
-      "word_count": 506
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 18.88,
-      "interventions": 2,
-      "word_count": 59
+      "total_time": 230.52,
+      "interventions": 3,
+      "word_count": 565
     }
   ]
 }

@@ -12,9 +12,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5115,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Isaac Vladimir Solano Calle",
-        "confidence": 0.5925,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5115,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -51,9 +51,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5653,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -64,9 +64,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5115,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -77,9 +77,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5653,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -90,9 +90,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5115,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -103,9 +103,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5653,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -116,9 +116,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5115,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -166,31 +166,13 @@
   "source_url": "https://www.youtube.com/watch?v=oj788_NUT7Y",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "del Cisne Rogel Esperanza",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 44.54,
-      "interventions": 3,
-      "word_count": 104
-    },
-    {
-      "id": "speaker_2",
-      "name": "Nathaly Estefanía Farinango Delgado",
-      "party": null,
-      "province": null,
-      "total_time": 10.79,
-      "interventions": 5,
-      "word_count": 29
-    },
-    {
-      "id": "speaker_1",
-      "name": "Isaac Vladimir Solano Calle",
-      "party": null,
-      "province": null,
-      "total_time": 6.18,
-      "interventions": 1,
-      "word_count": 13
+      "total_time": 61.51,
+      "interventions": 9,
+      "word_count": 146
     }
   ]
 }

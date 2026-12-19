@@ -24,9 +24,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Lenin Alejandro Lara Pérez",
-        "confidence": 0.5276,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -99,9 +99,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Lenin Alejandro Lara Pérez",
-        "confidence": 0.5276,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -112,9 +112,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Lenin Alejandro Lara Pérez",
-        "confidence": 0.5276,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -163,9 +163,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Lenin Alejandro Lara Pérez",
-        "confidence": 0.5276,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -188,9 +188,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Lenin Alejandro Lara Pérez",
-        "confidence": 0.5276,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -226,9 +226,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Lenin Alejandro Lara Pérez",
-        "confidence": 0.5276,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -251,9 +251,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Lenin Alejandro Lara Pérez",
-        "confidence": 0.5276,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -326,9 +326,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Lenin Alejandro Lara Pérez",
-        "confidence": 0.5276,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -422,22 +422,13 @@
   "source_url": "https://www.youtube.com/watch?v=n4ZYeqjEBfQ",
   "speaker_stats": [
     {
-      "id": "speaker_5",
-      "name": "Lenin Alejandro Lara Pérez",
-      "party": null,
-      "province": null,
-      "total_time": 624.13,
-      "interventions": 8,
-      "word_count": 1732
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 268.47,
-      "interventions": 11,
-      "word_count": 632
+      "total_time": 892.6,
+      "interventions": 19,
+      "word_count": 2364
     },
     {
       "id": "speaker_1",

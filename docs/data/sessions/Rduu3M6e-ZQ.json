@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Adrián Ernesto Castro Piedra",
-        "confidence": 0.7031,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -39,8 +39,8 @@
   "source_url": "https://www.youtube.com/watch?v=Rduu3M6e-ZQ",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Adrián Ernesto Castro Piedra",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 356.45,

@@ -328,9 +328,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Johnny Alfredo Lavayen Tamayo",
-        "confidence": 0.514,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -377,9 +377,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Johnny Alfredo Lavayen Tamayo",
-        "confidence": 0.514,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -428,9 +428,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Johnny Alfredo Lavayen Tamayo",
-        "confidence": 0.514,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -466,9 +466,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Johnny Alfredo Lavayen Tamayo",
-        "confidence": 0.514,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -541,9 +541,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Johnny Alfredo Lavayen Tamayo",
-        "confidence": 0.514,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -567,9 +567,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Johnny Alfredo Lavayen Tamayo",
-        "confidence": 0.514,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -721,6 +721,15 @@
       "word_count": 430
     },
     {
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
+      "party": null,
+      "province": null,
+      "total_time": 141.0,
+      "interventions": 12,
+      "word_count": 382
+    },
+    {
       "id": "speaker_8",
       "name": "Rolando Allauca",
       "party": null,
@@ -728,24 +737,6 @@
       "total_time": 125.0,
       "interventions": 8,
       "word_count": 364
-    },
-    {
-      "id": "speaker_1",
-      "name": "Johnny Alfredo Lavayen Tamayo",
-      "party": null,
-      "province": null,
-      "total_time": 91.39,
-      "interventions": 6,
-      "word_count": 255
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 49.61,
-      "interventions": 6,
-      "word_count": 127
     }
   ]
 }

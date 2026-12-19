@@ -12,9 +12,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Edwin Estuardo Jarrín Rivadeneira",
-        "confidence": 0.5759,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -153,22 +153,13 @@
       "word_count": 100
     },
     {
-      "id": "speaker_1",
-      "name": "Edwin Estuardo Jarrín Rivadeneira",
-      "party": null,
-      "province": null,
-      "total_time": 21.09,
-      "interventions": 1,
-      "word_count": 41
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 10.7,
-      "interventions": 4,
-      "word_count": 34
+      "total_time": 31.79,
+      "interventions": 5,
+      "word_count": 75
     }
   ]
 }

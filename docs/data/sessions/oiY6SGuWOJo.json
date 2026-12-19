@@ -12,9 +12,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.5581,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -121,27 +121,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 741.07,
-      "interventions": 3,
-      "word_count": 1548
-    },
-    {
-      "id": "speaker_1",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 10.47,
-      "interventions": 1,
-      "word_count": 27
-    },
-    {
-      "id": "speaker_4",
-      "name": "Mireya Katerine Pazmiño Arregui",
-      "party": null,
-      "province": null,
-      "total_time": 8.41,
-      "interventions": 1,
-      "word_count": 23
+      "total_time": 759.95,
+      "interventions": 5,
+      "word_count": 1598
     }
   ],
   "video_type": "clip"

@@ -373,7 +373,7 @@ def render(sesion: dict, roster: dict[str, dict], relacionadas: dict) -> str:
         <div class="container">
             <p>
                 Asamblea Abierta · datos abiertos de la Asamblea Nacional del Ecuador<br>
-                Datos de dominio público bajo licencia <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a>
+                Datos de dominio público bajo licencia <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a> · <a href="../privacidad.html">Privacidad</a>
             </p>
         </div>
     </footer>

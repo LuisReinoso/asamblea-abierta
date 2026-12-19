@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mishel Andrea Mancheno Dávila",
-        "confidence": 0.7168,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.7328,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mishel Andrea Mancheno Dávila",
-        "confidence": 0.7168,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -51,9 +51,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.7328,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -64,9 +64,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mishel Andrea Mancheno Dávila",
-        "confidence": 0.7168,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -77,9 +77,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.7328,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -90,9 +90,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mishel Andrea Mancheno Dávila",
-        "confidence": 0.7168,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -103,9 +103,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.7328,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -116,9 +116,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mishel Andrea Mancheno Dávila",
-        "confidence": 0.7168,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -129,9 +129,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.7328,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -165,22 +165,13 @@
   "source_url": "https://www.youtube.com/watch?v=btORk8Vw5sM",
   "speaker_stats": [
     {
-      "id": "speaker_1",
-      "name": "del Cisne Rogel Esperanza",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 153.76,
-      "interventions": 5,
-      "word_count": 377
-    },
-    {
-      "id": "speaker_0",
-      "name": "Mishel Andrea Mancheno Dávila",
-      "party": null,
-      "province": null,
-      "total_time": 40.1,
-      "interventions": 5,
-      "word_count": 61
+      "total_time": 193.86,
+      "interventions": 10,
+      "word_count": 438
     }
   ]
 }

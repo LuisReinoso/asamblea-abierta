@@ -24,9 +24,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Inés Margarita Alarcón Bueno",
-        "confidence": 0.5759,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -49,9 +49,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.6691,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -93,31 +93,13 @@
   "source_url": "https://www.youtube.com/watch?v=yM-5EVGnieo",
   "speaker_stats": [
     {
-      "id": "speaker_2",
-      "name": "Mireya Katerine Pazmiño Arregui",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 196.4,
-      "interventions": 1,
-      "word_count": 389
-    },
-    {
-      "id": "speaker_1",
-      "name": "Inés Margarita Alarcón Bueno",
-      "party": null,
-      "province": null,
-      "total_time": 34.83,
-      "interventions": 1,
-      "word_count": 78
-    },
-    {
-      "id": "speaker_0",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 10.87,
-      "interventions": 2,
-      "word_count": 22
+      "total_time": 242.1,
+      "interventions": 4,
+      "word_count": 489
     }
   ],
   "video_type": "clip"

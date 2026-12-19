@@ -48,9 +48,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Pablo Aníbal Jurado Moreno",
-        "confidence": 0.609,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -185,31 +185,13 @@
   "source_url": "https://www.youtube.com/watch?v=k4nPlu5HXl0",
   "speaker_stats": [
     {
-      "id": "speaker_2",
-      "name": "Pablo Aníbal Jurado Moreno",
-      "party": null,
-      "province": null,
-      "total_time": 247.81,
-      "interventions": 1,
-      "word_count": 555
-    },
-    {
-      "id": "speaker_1",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 107.82,
-      "interventions": 4,
-      "word_count": 289
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 21.0,
-      "interventions": 6,
-      "word_count": 64
+      "total_time": 376.63,
+      "interventions": 11,
+      "word_count": 908
     }
   ],
   "video_type": "clip"

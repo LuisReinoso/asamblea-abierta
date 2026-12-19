@@ -12,9 +12,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6722,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.7285,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6722,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -63,9 +63,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6722,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -76,9 +76,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.7285,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -89,9 +89,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6722,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -102,9 +102,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.7285,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -115,9 +115,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6722,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -128,9 +128,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.7285,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -183,22 +183,13 @@
       "word_count": 382
     },
     {
-      "id": "speaker_2",
-      "name": "José Luis Nango Cuji",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 125.5,
-      "interventions": 4,
-      "word_count": 323
-    },
-    {
-      "id": "speaker_1",
-      "name": "Guillermo Vicente Báez Mera",
-      "party": null,
-      "province": null,
-      "total_time": 14.23,
-      "interventions": 5,
-      "word_count": 42
+      "total_time": 139.73,
+      "interventions": 9,
+      "word_count": 365
     }
   ]
 }

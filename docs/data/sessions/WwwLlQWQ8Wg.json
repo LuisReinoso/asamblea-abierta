@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mario Amado Zambrano Vera",
-        "confidence": 0.5641,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mario Amado Zambrano Vera",
-        "confidence": 0.5641,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -86,9 +86,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mario Amado Zambrano Vera",
-        "confidence": 0.5641,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -111,9 +111,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mario Amado Zambrano Vera",
-        "confidence": 0.5641,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -177,22 +177,13 @@
   "source_url": "https://www.youtube.com/watch?v=WwwLlQWQ8Wg",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Mario Amado Zambrano Vera",
-      "party": null,
-      "province": null,
-      "total_time": 553.51,
-      "interventions": 4,
-      "word_count": 938
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 242.65,
-      "interventions": 6,
-      "word_count": 227
+      "total_time": 796.16,
+      "interventions": 10,
+      "word_count": 1165
     }
   ]
 }

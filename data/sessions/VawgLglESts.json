@@ -24,9 +24,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Lizardo Manuel Casanova Montesino",
-        "confidence": 0.5174,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -62,9 +62,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Ana Belén Yela Duarte",
-        "confidence": 0.5895,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -88,9 +88,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Ana Belén Yela Duarte",
-        "confidence": 0.5895,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -114,9 +114,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Ana Belén Yela Duarte",
-        "confidence": 0.5895,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -140,9 +140,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Ana Belén Yela Duarte",
-        "confidence": 0.5895,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -166,9 +166,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Ana Belén Yela Duarte",
-        "confidence": 0.5895,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -275,13 +275,13 @@
   "source_url": "https://www.youtube.com/watch?v=VawgLglESts",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Ana Belén Yela Duarte",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 140.98,
-      "interventions": 5,
-      "word_count": 419
+      "total_time": 180.05,
+      "interventions": 6,
+      "word_count": 519
     },
     {
       "id": "speaker_2",
@@ -300,15 +300,6 @@
       "total_time": 117.35,
       "interventions": 2,
       "word_count": 278
-    },
-    {
-      "id": "speaker_4",
-      "name": "Lizardo Manuel Casanova Montesino",
-      "party": null,
-      "province": null,
-      "total_time": 39.07,
-      "interventions": 1,
-      "word_count": 100
     },
     {
       "id": "speaker_3",

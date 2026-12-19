@@ -12,9 +12,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.6071,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Carmen Yolanda Tiupul Urquizo",
-        "confidence": 0.5845,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.6071,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -51,9 +51,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Carmen Yolanda Tiupul Urquizo",
-        "confidence": 0.5845,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -64,9 +64,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Carmen Yolanda Tiupul Urquizo",
-        "confidence": 0.5845,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -77,9 +77,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.6071,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -112,22 +112,13 @@
   "source_url": "https://www.youtube.com/watch?v=QxyqnErbsNU",
   "speaker_stats": [
     {
-      "id": "speaker_1",
-      "name": "del Cisne Rogel Esperanza",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 378.02,
-      "interventions": 3,
-      "word_count": 551
-    },
-    {
-      "id": "speaker_0",
-      "name": "Carmen Yolanda Tiupul Urquizo",
-      "party": null,
-      "province": null,
-      "total_time": 65.19,
-      "interventions": 3,
-      "word_count": 126
+      "total_time": 443.21,
+      "interventions": 6,
+      "word_count": 677
     }
   ]
 }

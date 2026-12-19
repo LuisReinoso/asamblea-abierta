@@ -12,9 +12,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5374,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Luis Esteban Torres Cobo",
-        "confidence": 0.7092,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5374,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -108,22 +108,13 @@
       "word_count": 481
     },
     {
-      "id": "speaker_2",
-      "name": "Brígida Lucía Pozo Moreta",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 11.42,
-      "interventions": 2,
-      "word_count": 36
-    },
-    {
-      "id": "speaker_0",
-      "name": "Luis Esteban Torres Cobo",
-      "party": null,
-      "province": null,
-      "total_time": 5.23,
-      "interventions": 1,
-      "word_count": 20
+      "total_time": 16.65,
+      "interventions": 3,
+      "word_count": 56
     }
   ]
 }

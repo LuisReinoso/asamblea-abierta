@@ -12,9 +12,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "María Cristina Acuña Vaca",
-        "confidence": 0.5575,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "María Cristina Acuña Vaca",
-        "confidence": 0.5575,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -62,9 +62,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "María Cristina Acuña Vaca",
-        "confidence": 0.5575,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -87,9 +87,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "María Cristina Acuña Vaca",
-        "confidence": 0.5575,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -122,22 +122,13 @@
   "source_url": "https://www.youtube.com/watch?v=kS3jRzKe21A",
   "speaker_stats": [
     {
-      "id": "speaker_1",
-      "name": "María Cristina Acuña Vaca",
-      "party": null,
-      "province": null,
-      "total_time": 52.74,
-      "interventions": 4,
-      "word_count": 124
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 8.78,
-      "interventions": 3,
-      "word_count": 24
+      "total_time": 61.52,
+      "interventions": 7,
+      "word_count": 148
     }
   ]
 }

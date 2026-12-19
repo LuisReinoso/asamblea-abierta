@@ -156,9 +156,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Roberto Fernando Jaramillo Martínez",
-        "confidence": 0.5986,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -283,22 +283,13 @@
       "word_count": 1607
     },
     {
-      "id": "speaker_1",
-      "name": "Roberto Fernando Jaramillo Martínez",
-      "party": null,
-      "province": null,
-      "total_time": 49.36,
-      "interventions": 1,
-      "word_count": 126
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 29.17,
-      "interventions": 2,
-      "word_count": 82
+      "total_time": 78.53,
+      "interventions": 3,
+      "word_count": 208
     },
     {
       "id": "speaker_2",

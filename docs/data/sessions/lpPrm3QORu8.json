@@ -24,9 +24,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5801,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -49,9 +49,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5465,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -74,9 +74,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5801,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -87,9 +87,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Carmen Yolanda Tiupul Urquizo",
-        "confidence": 0.6556,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -100,9 +100,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5465,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -113,9 +113,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Carmen Yolanda Tiupul Urquizo",
-        "confidence": 0.6556,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -126,9 +126,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5465,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -139,9 +139,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Carmen Yolanda Tiupul Urquizo",
-        "confidence": 0.6556,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -152,9 +152,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5465,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -165,9 +165,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Carmen Yolanda Tiupul Urquizo",
-        "confidence": 0.6556,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -178,9 +178,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5465,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -191,9 +191,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Carmen Yolanda Tiupul Urquizo",
-        "confidence": 0.6556,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -272,40 +272,13 @@
   "source_url": "https://www.youtube.com/watch?v=lpPrm3QORu8",
   "speaker_stats": [
     {
-      "id": "speaker_3",
-      "name": "Carmen Yolanda Tiupul Urquizo",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 277.97,
-      "interventions": 5,
-      "word_count": 447
-    },
-    {
-      "id": "speaker_2",
-      "name": "Nathaly Estefanía Farinango Delgado",
-      "party": null,
-      "province": null,
-      "total_time": 108.55,
-      "interventions": 2,
-      "word_count": 307
-    },
-    {
-      "id": "speaker_1",
-      "name": "Brígida Lucía Pozo Moreta",
-      "party": null,
-      "province": null,
-      "total_time": 57.32,
-      "interventions": 5,
-      "word_count": 161
-    },
-    {
-      "id": "speaker_0",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 34.51,
-      "interventions": 3,
-      "word_count": 87
+      "total_time": 478.35,
+      "interventions": 15,
+      "word_count": 1002
     }
   ]
 }

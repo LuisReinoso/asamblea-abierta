@@ -12,9 +12,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Mishel Andrea Mancheno Dávila",
-        "confidence": 0.6695,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Mishel Andrea Mancheno Dávila",
-        "confidence": 0.6695,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -63,9 +63,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Mishel Andrea Mancheno Dávila",
-        "confidence": 0.6695,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -89,9 +89,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Mishel Andrea Mancheno Dávila",
-        "confidence": 0.6695,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -155,22 +155,13 @@
       "word_count": 107
     },
     {
-      "id": "speaker_1",
-      "name": "Mishel Andrea Mancheno Dávila",
-      "party": null,
-      "province": null,
-      "total_time": 7.9,
-      "interventions": 4,
-      "word_count": 19
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 7.37,
-      "interventions": 1,
-      "word_count": 18
+      "total_time": 15.27,
+      "interventions": 5,
+      "word_count": 37
     }
   ]
 }

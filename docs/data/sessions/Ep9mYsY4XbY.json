@@ -24,9 +24,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.7146,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -49,9 +49,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.7146,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -74,9 +74,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Milton Javier Aguas Flores",
-        "confidence": 0.7146,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -137,13 +137,13 @@
   "source_url": "https://www.youtube.com/watch?v=Ep9mYsY4XbY",
   "speaker_stats": [
     {
-      "id": "speaker_2",
-      "name": "Milton Javier Aguas Flores",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 3941.7,
-      "interventions": 3,
-      "word_count": 5480
+      "total_time": 3952.67,
+      "interventions": 4,
+      "word_count": 5486
     },
     {
       "id": "speaker_1",
@@ -153,15 +153,6 @@
       "total_time": 23.99,
       "interventions": 3,
       "word_count": 56
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 10.97,
-      "interventions": 1,
-      "word_count": 6
     }
   ]
 }

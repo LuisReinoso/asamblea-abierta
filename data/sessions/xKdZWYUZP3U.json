@@ -24,9 +24,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5185,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5463,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -50,9 +50,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5185,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -63,9 +63,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5463,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -88,9 +88,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5185,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -101,9 +101,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5463,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -126,9 +126,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5463,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -210,31 +210,13 @@
   "source_url": "https://www.youtube.com/watch?v=xKdZWYUZP3U",
   "speaker_stats": [
     {
-      "id": "speaker_2",
-      "name": "Brígida Lucía Pozo Moreta",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 190.33,
-      "interventions": 3,
-      "word_count": 576
-    },
-    {
-      "id": "speaker_1",
-      "name": "Nathaly Estefanía Farinango Delgado",
-      "party": null,
-      "province": null,
-      "total_time": 88.85,
-      "interventions": 4,
-      "word_count": 275
-    },
-    {
-      "id": "speaker_0",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 39.66,
-      "interventions": 4,
-      "word_count": 102
+      "total_time": 318.84,
+      "interventions": 11,
+      "word_count": 953
     }
   ]
 }

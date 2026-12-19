@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "María Besibell Mendoza Ibarra",
-        "confidence": 0.5251,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Jahiren Elizabeth Noriega Donoso",
-        "confidence": 0.5087,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -50,9 +50,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "María Besibell Mendoza Ibarra",
-        "confidence": 0.5251,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -179,13 +179,13 @@
   "source_url": "https://www.youtube.com/watch?v=ittqRwT5QJU",
   "speaker_stats": [
     {
-      "id": "speaker_1",
-      "name": "Jahiren Elizabeth Noriega Donoso",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 163.51,
-      "interventions": 1,
-      "word_count": 341
+      "total_time": 221.75,
+      "interventions": 6,
+      "word_count": 451
     },
     {
       "id": "speaker_2",
@@ -195,24 +195,6 @@
       "total_time": 160.54,
       "interventions": 4,
       "word_count": 408
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 52.44,
-      "interventions": 3,
-      "word_count": 93
-    },
-    {
-      "id": "speaker_0",
-      "name": "María Besibell Mendoza Ibarra",
-      "party": null,
-      "province": null,
-      "total_time": 5.8,
-      "interventions": 2,
-      "word_count": 17
     }
   ]
 }

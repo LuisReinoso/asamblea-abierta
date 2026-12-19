@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.5082,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -39,8 +39,8 @@
   "source_url": "https://www.youtube.com/watch?v=EqhTq6dz4_A",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "José Luis Nango Cuji",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 591.94,

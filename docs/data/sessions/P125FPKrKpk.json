@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.6024,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.6024,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -63,9 +63,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.6024,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -88,9 +88,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Lenin Alejandro Lara Pérez",
-        "confidence": 0.5416,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -180,13 +180,13 @@
   "source_url": "https://www.youtube.com/watch?v=P125FPKrKpk",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Nathaly Estefanía Farinango Delgado",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 102.67,
-      "interventions": 3,
-      "word_count": 287
+      "total_time": 120.08,
+      "interventions": 5,
+      "word_count": 336
     },
     {
       "id": "speaker_2",
@@ -205,24 +205,6 @@
       "total_time": 43.83,
       "interventions": 1,
       "word_count": 100
-    },
-    {
-      "id": "speaker_4",
-      "name": "Lenin Alejandro Lara Pérez",
-      "party": null,
-      "province": null,
-      "total_time": 14.84,
-      "interventions": 1,
-      "word_count": 45
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 2.57,
-      "interventions": 1,
-      "word_count": 4
     }
   ]
 }

@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Torre de la Torre Fernando de la",
-        "confidence": 0.612,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Torre de la Torre Fernando de la",
-        "confidence": 0.612,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -78,18 +78,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 281.62,
-      "interventions": 1,
-      "word_count": 762
-    },
-    {
-      "id": "speaker_0",
-      "name": "Torre de la Torre Fernando de la",
-      "party": null,
-      "province": null,
-      "total_time": 10.02,
-      "interventions": 2,
-      "word_count": 13
+      "total_time": 291.64,
+      "interventions": 3,
+      "word_count": 775
     }
   ],
   "video_type": "clip"

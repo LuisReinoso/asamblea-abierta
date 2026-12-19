@@ -24,9 +24,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Eliana Katherine Correa González",
-        "confidence": 0.5021,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -49,9 +49,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5297,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -62,9 +62,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Eliana Katherine Correa González",
-        "confidence": 0.5021,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -75,9 +75,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5297,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -148,9 +148,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Eliana Katherine Correa González",
-        "confidence": 0.5021,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -161,9 +161,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5297,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -249,31 +249,13 @@
       "word_count": 451
     },
     {
-      "id": "speaker_2",
-      "name": "Eliana Katherine Correa González",
-      "party": null,
-      "province": null,
-      "total_time": 108.01,
-      "interventions": 3,
-      "word_count": 317
-    },
-    {
-      "id": "speaker_3",
-      "name": "Brígida Lucía Pozo Moreta",
-      "party": null,
-      "province": null,
-      "total_time": 89.93,
-      "interventions": 3,
-      "word_count": 235
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 70.02,
-      "interventions": 4,
-      "word_count": 142
+      "total_time": 267.96,
+      "interventions": 10,
+      "word_count": 694
     }
   ]
 }

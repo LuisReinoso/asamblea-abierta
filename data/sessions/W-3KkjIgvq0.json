@@ -24,9 +24,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5105,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -49,9 +49,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5105,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -122,9 +122,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5105,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -171,9 +171,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.5105,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -280,22 +280,13 @@
       "word_count": 323
     },
     {
-      "id": "speaker_1",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 66.83,
-      "interventions": 4,
-      "word_count": 152
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 50.56,
-      "interventions": 3,
-      "word_count": 130
+      "total_time": 143.29,
+      "interventions": 11,
+      "word_count": 362
     },
     {
       "id": "speaker_4",
@@ -305,15 +296,6 @@
       "total_time": 36.94,
       "interventions": 3,
       "word_count": 94
-    },
-    {
-      "id": "speaker_3",
-      "name": "Nathaly Estefanía Farinango Delgado",
-      "party": null,
-      "province": null,
-      "total_time": 25.9,
-      "interventions": 4,
-      "word_count": 80
     }
   ]
 }

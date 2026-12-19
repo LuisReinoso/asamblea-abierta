@@ -12,9 +12,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Valentina Centeno Arteaga",
-        "confidence": 0.6276,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7027,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -70,22 +70,13 @@
   "source_url": "https://www.youtube.com/watch?v=7vRc-RgkPXI",
   "speaker_stats": [
     {
-      "id": "speaker_1",
-      "name": "Valentina Centeno Arteaga",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 270.44,
-      "interventions": 1,
-      "word_count": 618
-    },
-    {
-      "id": "speaker_0",
-      "name": "Juan José Reyes Baquerizo",
-      "party": null,
-      "province": null,
-      "total_time": 16.25,
-      "interventions": 1,
-      "word_count": 20
+      "total_time": 286.69,
+      "interventions": 2,
+      "word_count": 638
     }
   ]
 }
