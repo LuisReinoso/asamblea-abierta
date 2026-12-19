@@ -1,0 +1,8 @@
+# Revisión de datos personales antes de publicar: https://github.com/LuisReinoso/cuidadatos
+# Asamblea Abierta identifica oradores de forma automática (voz, rótulo, título).
+decisiones_automatizadas = true
+
+# Las transcripciones son literales: "ilegal" o "delincuente" lo dijo un orador
+# en una sesión pública, no el proyecto.
+[excluir_por_regla]
+CD006 = ["docs/sessions/**", "docs/data/**", "data/**"]

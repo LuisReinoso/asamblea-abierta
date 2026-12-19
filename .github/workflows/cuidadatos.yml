@@ -1,0 +1,20 @@
+# Revisa datos personales en cada push (https://github.com/LuisReinoso/cuidadatos).
+# El sitio se publica directo desde docs/ en main, así que esto no bloquea la
+# publicación: si falla, GitHub avisa por correo y hay que corregir enseguida.
+name: Datos personales
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cuidadatos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: LuisReinoso/cuidadatos@v0.1.0
+        with:
+          argumentos: --historial
