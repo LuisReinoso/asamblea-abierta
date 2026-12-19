@@ -36,9 +36,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Cristian Benavides Fuentes",
-        "confidence": 0.5768,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -73,9 +73,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Segundo Eustaquio Tuala Muntza",
-        "confidence": 0.5422,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -86,9 +86,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Cristian Benavides Fuentes",
-        "confidence": 0.5768,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -123,9 +123,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Segundo Eustaquio Tuala Muntza",
-        "confidence": 0.5422,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -136,9 +136,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Cristian Benavides Fuentes",
-        "confidence": 0.5768,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -247,13 +247,13 @@
   "source_url": "https://www.youtube.com/watch?v=mjvhOfRHh60",
   "speaker_stats": [
     {
-      "id": "speaker_5",
-      "name": "Cristian Benavides Fuentes",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 493.93,
-      "interventions": 3,
-      "word_count": 1170
+      "total_time": 539.42,
+      "interventions": 5,
+      "word_count": 1288
     },
     {
       "id": "speaker_0",
@@ -272,15 +272,6 @@
       "total_time": 62.69,
       "interventions": 4,
       "word_count": 192
-    },
-    {
-      "id": "speaker_2",
-      "name": "Segundo Eustaquio Tuala Muntza",
-      "party": null,
-      "province": null,
-      "total_time": 45.49,
-      "interventions": 2,
-      "word_count": 118
     },
     {
       "id": "speaker_3",

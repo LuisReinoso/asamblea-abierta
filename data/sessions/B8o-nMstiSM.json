@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.7237,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -49,9 +49,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.7237,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -74,9 +74,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.7237,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -99,9 +99,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.7237,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -135,22 +135,13 @@
   "source_url": "https://www.youtube.com/watch?v=B8o-nMstiSM",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "José Luis Nango Cuji",
-      "party": null,
-      "province": null,
-      "total_time": 131.75,
-      "interventions": 4,
-      "word_count": 298
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 13.07,
-      "interventions": 4,
-      "word_count": 32
+      "total_time": 144.82,
+      "interventions": 8,
+      "word_count": 330
     }
   ]
 }

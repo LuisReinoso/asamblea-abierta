@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Lenin Alejandro Lara Pérez",
-        "confidence": 0.7232,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -49,9 +49,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7171,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -74,9 +74,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7171,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -99,9 +99,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7171,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -145,31 +145,13 @@
   "source_url": "https://www.youtube.com/watch?v=sCRp0uBtxcE",
   "speaker_stats": [
     {
-      "id": "speaker_1",
-      "name": "Juan José Reyes Baquerizo",
-      "party": null,
-      "province": null,
-      "total_time": 40.51,
-      "interventions": 3,
-      "word_count": 105
-    },
-    {
-      "id": "speaker_0",
-      "name": "Lenin Alejandro Lara Pérez",
-      "party": null,
-      "province": null,
-      "total_time": 8.58,
-      "interventions": 1,
-      "word_count": 30
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 8.19,
-      "interventions": 4,
-      "word_count": 20
+      "total_time": 57.28,
+      "interventions": 8,
+      "word_count": 155
     }
   ]
 }

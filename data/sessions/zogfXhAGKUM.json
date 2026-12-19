@@ -25,9 +25,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Luis Esteban Torres Cobo",
-        "confidence": 0.5491,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -51,9 +51,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Luis Esteban Torres Cobo",
-        "confidence": 0.5491,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -77,9 +77,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Luis Esteban Torres Cobo",
-        "confidence": 0.5491,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -135,8 +135,8 @@
       "word_count": 313
     },
     {
-      "id": "speaker_1",
-      "name": "Luis Esteban Torres Cobo",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 11.11,

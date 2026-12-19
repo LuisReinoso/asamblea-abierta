@@ -12,9 +12,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Eliana Katherine Correa González",
-        "confidence": 0.5813,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -92,22 +92,13 @@
       "word_count": 1299
     },
     {
-      "id": "speaker_1",
-      "name": "Eliana Katherine Correa González",
-      "party": null,
-      "province": null,
-      "total_time": 21.85,
-      "interventions": 1,
-      "word_count": 76
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 3.34,
-      "interventions": 1,
-      "word_count": 9
+      "total_time": 25.19,
+      "interventions": 2,
+      "word_count": 85
     }
   ]
 }

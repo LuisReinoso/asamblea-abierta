@@ -12,9 +12,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5443,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7155,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5443,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -63,9 +63,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5443,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -76,9 +76,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7155,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -101,9 +101,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5443,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -114,9 +114,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7155,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -127,9 +127,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5443,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -140,9 +140,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7155,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -153,9 +153,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5443,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -166,9 +166,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.7155,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -235,31 +235,13 @@
       "word_count": 372
     },
     {
-      "id": "speaker_2",
-      "name": "Juan José Reyes Baquerizo",
-      "party": null,
-      "province": null,
-      "total_time": 145.73,
-      "interventions": 5,
-      "word_count": 344
-    },
-    {
-      "id": "speaker_1",
-      "name": "Milena Cristina Jácome Benítez",
-      "party": null,
-      "province": null,
-      "total_time": 21.15,
-      "interventions": 6,
-      "word_count": 59
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 1.57,
-      "interventions": 1,
-      "word_count": 5
+      "total_time": 168.45,
+      "interventions": 12,
+      "word_count": 408
     }
   ]
 }

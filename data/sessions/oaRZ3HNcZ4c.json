@@ -64,9 +64,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.5905,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -103,9 +103,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.5905,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -129,9 +129,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.5905,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -155,9 +155,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.5905,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -181,9 +181,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.5905,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -206,9 +206,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.5905,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -258,9 +258,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.5905,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -297,9 +297,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.5905,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -323,9 +323,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.5905,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -734,6 +734,15 @@
       "word_count": 464
     },
     {
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
+      "party": null,
+      "province": null,
+      "total_time": 60.2,
+      "interventions": 11,
+      "word_count": 106
+    },
+    {
       "id": "speaker_2",
       "name": "Mishel Andrea Mancheno Dávila",
       "party": null,
@@ -741,24 +750,6 @@
       "total_time": 48.62,
       "interventions": 6,
       "word_count": 115
-    },
-    {
-      "id": "speaker_3",
-      "name": "Guillermo Vicente Báez Mera",
-      "party": null,
-      "province": null,
-      "total_time": 38.66,
-      "interventions": 9,
-      "word_count": 101
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 21.54,
-      "interventions": 2,
-      "word_count": 5
     }
   ]
 }

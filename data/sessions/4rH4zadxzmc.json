@@ -12,9 +12,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.6397,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.6397,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -62,9 +62,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.6397,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -87,9 +87,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.6397,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -112,9 +112,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "José Luis Nango Cuji",
-        "confidence": 0.6397,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -158,13 +158,13 @@
   "source_url": "https://www.youtube.com/watch?v=4rH4zadxzmc",
   "speaker_stats": [
     {
-      "id": "speaker_2",
-      "name": "José Luis Nango Cuji",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 655.8,
-      "interventions": 5,
-      "word_count": 1195
+      "total_time": 657.64,
+      "interventions": 6,
+      "word_count": 1200
     },
     {
       "id": "speaker_1",
@@ -174,15 +174,6 @@
       "total_time": 19.99,
       "interventions": 3,
       "word_count": 30
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 1.84,
-      "interventions": 1,
-      "word_count": 5
     }
   ]
 }

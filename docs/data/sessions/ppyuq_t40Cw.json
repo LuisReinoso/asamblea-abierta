@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Anthony Sebastián Becerra Contreras",
-        "confidence": 0.5217,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6494,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Anthony Sebastián Becerra Contreras",
-        "confidence": 0.5217,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -51,9 +51,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6494,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -76,9 +76,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6494,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -101,9 +101,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6494,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -145,31 +145,13 @@
   "source_url": "https://www.youtube.com/watch?v=ppyuq_t40Cw",
   "speaker_stats": [
     {
-      "id": "speaker_1",
-      "name": "Juan José Reyes Baquerizo",
-      "party": null,
-      "province": null,
-      "total_time": 210.61,
-      "interventions": 4,
-      "word_count": 522
-    },
-    {
-      "id": "speaker_0",
-      "name": "Anthony Sebastián Becerra Contreras",
-      "party": null,
-      "province": null,
-      "total_time": 11.87,
-      "interventions": 2,
-      "word_count": 35
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 4.43,
-      "interventions": 2,
-      "word_count": 11
+      "total_time": 226.91,
+      "interventions": 8,
+      "word_count": 568
     }
   ]
 }

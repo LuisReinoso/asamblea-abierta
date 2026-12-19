@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Nuria Susana Butiñá Martínez",
-        "confidence": 0.6058,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5763,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Nuria Susana Butiñá Martínez",
-        "confidence": 0.6058,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -51,9 +51,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5763,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -76,9 +76,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5763,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -101,9 +101,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5763,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -114,9 +114,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Nuria Susana Butiñá Martínez",
-        "confidence": 0.6058,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -127,9 +127,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5763,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -152,9 +152,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5763,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -165,9 +165,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Nuria Susana Butiñá Martínez",
-        "confidence": 0.6058,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -190,9 +190,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Nuria Susana Butiñá Martínez",
-        "confidence": 0.6058,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -203,9 +203,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5763,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -228,9 +228,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5763,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -253,9 +253,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Nuria Susana Butiñá Martínez",
-        "confidence": 0.6058,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -309,22 +309,13 @@
   "source_url": "https://www.youtube.com/watch?v=kGN59nTWXoA",
   "speaker_stats": [
     {
-      "id": "speaker_3",
-      "name": "Christopher Manuel Jaramillo Gómez",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 458.45,
-      "interventions": 8,
-      "word_count": 1357
-    },
-    {
-      "id": "speaker_0",
-      "name": "Nuria Susana Butiñá Martínez",
-      "party": null,
-      "province": null,
-      "total_time": 160.85,
-      "interventions": 6,
-      "word_count": 431
+      "total_time": 634.1,
+      "interventions": 15,
+      "word_count": 1789
     },
     {
       "id": "speaker_2",
@@ -334,15 +325,6 @@
       "total_time": 59.63,
       "interventions": 5,
       "word_count": 144
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 14.8,
-      "interventions": 1,
-      "word_count": 1
     }
   ]
 }

@@ -12,9 +12,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5297,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5297,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -62,9 +62,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5297,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -115,18 +115,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 491.88,
-      "interventions": 3,
-      "word_count": 21
-    },
-    {
-      "id": "speaker_1",
-      "name": "del Cisne Rogel Esperanza",
-      "party": null,
-      "province": null,
-      "total_time": 214.99,
-      "interventions": 3,
-      "word_count": 523
+      "total_time": 706.87,
+      "interventions": 6,
+      "word_count": 544
     }
   ]
 }

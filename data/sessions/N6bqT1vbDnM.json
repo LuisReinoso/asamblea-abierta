@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6976,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -49,9 +49,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6976,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -85,22 +85,13 @@
   "source_url": "https://www.youtube.com/watch?v=N6bqT1vbDnM",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Juan José Reyes Baquerizo",
-      "party": null,
-      "province": null,
-      "total_time": 32.67,
-      "interventions": 2,
-      "word_count": 81
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 4.07,
-      "interventions": 2,
-      "word_count": 8
+      "total_time": 36.74,
+      "interventions": 4,
+      "word_count": 89
     }
   ]
 }

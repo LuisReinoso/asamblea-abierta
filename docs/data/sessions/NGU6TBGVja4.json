@@ -24,9 +24,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6645,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -277,9 +277,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6645,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -302,9 +302,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6645,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -327,9 +327,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6645,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -426,13 +426,13 @@
       "word_count": 490
     },
     {
-      "id": "speaker_1",
-      "name": "Juan José Reyes Baquerizo",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 134.18,
-      "interventions": 4,
-      "word_count": 347
+      "total_time": 137.46,
+      "interventions": 6,
+      "word_count": 362
     },
     {
       "id": "speaker_4",
@@ -442,15 +442,6 @@
       "total_time": 25.97,
       "interventions": 4,
       "word_count": 27
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 3.28,
-      "interventions": 2,
-      "word_count": 15
     }
   ]
 }

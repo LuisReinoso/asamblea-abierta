@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Carmen Yolanda Tiupul Urquizo",
-        "confidence": 0.5323,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -85,9 +85,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Carmen Yolanda Tiupul Urquizo",
-        "confidence": 0.5323,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -159,18 +159,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 192.7,
-      "interventions": 2,
-      "word_count": 8
-    },
-    {
-      "id": "speaker_0",
-      "name": "Carmen Yolanda Tiupul Urquizo",
-      "party": null,
-      "province": null,
-      "total_time": 12.32,
-      "interventions": 2,
-      "word_count": 26
+      "total_time": 205.02,
+      "interventions": 4,
+      "word_count": 34
     }
   ]
 }

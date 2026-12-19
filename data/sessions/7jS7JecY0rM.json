@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Janeth Paola Cabezas Castillo",
-        "confidence": 0.5786,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Janeth Paola Cabezas Castillo",
-        "confidence": 0.5786,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -95,8 +95,8 @@
       "word_count": 449
     },
     {
-      "id": "speaker_0",
-      "name": "Janeth Paola Cabezas Castillo",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 12.02,

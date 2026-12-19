@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.5946,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.5946,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -62,9 +62,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.5946,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -111,9 +111,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.5946,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -165,31 +165,13 @@
   "source_url": "https://www.youtube.com/watch?v=ncS7qTT4t4A",
   "speaker_stats": [
     {
-      "id": "speaker_2",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 235.48,
-      "interventions": 5,
-      "word_count": 484
-    },
-    {
-      "id": "speaker_0",
-      "name": "Mireya Katerine Pazmiño Arregui",
-      "party": null,
-      "province": null,
-      "total_time": 17.9,
-      "interventions": 4,
-      "word_count": 43
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 3.2,
-      "interventions": 1,
-      "word_count": 1
+      "total_time": 256.58,
+      "interventions": 10,
+      "word_count": 528
     }
   ],
   "video_type": "clip"

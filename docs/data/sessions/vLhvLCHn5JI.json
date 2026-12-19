@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Keevin Fernando Gallardo Ruiz",
-        "confidence": 0.5253,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -43,8 +43,8 @@
   "source_url": "https://www.youtube.com/watch?v=vLhvLCHn5JI",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Keevin Fernando Gallardo Ruiz",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 157.68,

@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5342,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -86,8 +86,8 @@
       "word_count": 584
     },
     {
-      "id": "speaker_0",
-      "name": "Brígida Lucía Pozo Moreta",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 8.35,

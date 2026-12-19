@@ -24,9 +24,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Arisdely Paola Parrales Yagual",
-        "confidence": 0.5046,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.5461,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -50,9 +50,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Arisdely Paola Parrales Yagual",
-        "confidence": 0.5046,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -75,9 +75,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.5461,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -151,31 +151,13 @@
   "source_url": "https://www.youtube.com/watch?v=ypFcP4Ay9k4",
   "speaker_stats": [
     {
-      "id": "speaker_2",
-      "name": "Arisdely Paola Parrales Yagual",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 116.23,
-      "interventions": 2,
-      "word_count": 328
-    },
-    {
-      "id": "speaker_1",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 106.91,
-      "interventions": 3,
-      "word_count": 287
-    },
-    {
-      "id": "speaker_0",
-      "name": "Mireya Katerine Pazmiño Arregui",
-      "party": null,
-      "province": null,
-      "total_time": 105.78,
-      "interventions": 2,
-      "word_count": 326
+      "total_time": 328.92,
+      "interventions": 7,
+      "word_count": 941
     }
   ]
 }

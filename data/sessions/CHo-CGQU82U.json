@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6856,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -40,8 +40,8 @@
   "source_url": "https://www.youtube.com/watch?v=CHo-CGQU82U",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Juan José Reyes Baquerizo",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 103.78,

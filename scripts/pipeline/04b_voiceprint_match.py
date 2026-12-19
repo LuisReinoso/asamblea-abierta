@@ -60,6 +60,10 @@ TITLE_ENROLL_MIN_SHARE = 0.8
 # against the host's "el asambleísta X dijo…" recaps: matches at 0.78+ were
 # 12/12 right, and every one at 0.52-0.68 was the wrong person.
 VOICE_ONLY_THRESHOLD = 0.75
+# Clips used 0.50 until 2026-12-19. 1.179 published segments sat between 0.50
+# and 0.75, the band where the plenary check above found only wrong people:
+# naming the wrong asambleísta puts words in their mouth. Same bar everywhere.
+CLIP_THRESHOLD = 0.75
 ROSTER_FILE = PROJECT_ROOT / "data" / "speakers" / "asambleistas.json"
 
 
@@ -189,12 +193,12 @@ def main() -> int:
     parser.add_argument("--db-path", default=str(DEFAULT_DB_PATH))
     parser.add_argument("--threshold", type=float, default=None,
                         help=f"Min cosine similarity to accept a voiceprint match "
-                             f"(default 0.50, or {VOICE_ONLY_THRESHOLD} with --voice-only)")
+                             f"(default {CLIP_THRESHOLD}, or {VOICE_ONLY_THRESHOLD} with --voice-only)")
     parser.add_argument("--voice-only", action="store_true",
                         help="Full sessions: ignore OCR names, identify every cluster by voice, enroll nothing")
     args = parser.parse_args()
     if args.threshold is None:
-        args.threshold = VOICE_ONLY_THRESHOLD if args.voice_only else 0.50
+        args.threshold = VOICE_ONLY_THRESHOLD if args.voice_only else CLIP_THRESHOLD
 
     if not (VOICE_CLI and VOICE_MODEL and VOICE_CLI.exists() and VOICE_MODEL.exists()):
         print(f"  ! voice-detect.cpp CLI or model not found, skipping voiceprint stage", file=sys.stderr)

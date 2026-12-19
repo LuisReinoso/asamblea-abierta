@@ -96,9 +96,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Christopher Manuel Jaramillo Gómez",
-        "confidence": 0.5556,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -300,9 +300,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 139.48,
-      "interventions": 5,
-      "word_count": 357
+      "total_time": 150.59,
+      "interventions": 6,
+      "word_count": 387
     },
     {
       "id": "speaker_1",
@@ -321,15 +321,6 @@
       "total_time": 17.22,
       "interventions": 2,
       "word_count": 46
-    },
-    {
-      "id": "speaker_5",
-      "name": "Christopher Manuel Jaramillo Gómez",
-      "party": null,
-      "province": null,
-      "total_time": 11.11,
-      "interventions": 1,
-      "word_count": 30
     }
   ]
 }

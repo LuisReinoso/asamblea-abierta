@@ -12,9 +12,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5782,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5782,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -62,9 +62,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5782,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -99,9 +99,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5782,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -192,22 +192,13 @@
   "source_url": "https://www.youtube.com/watch?v=7N7JjUx5rjc",
   "speaker_stats": [
     {
-      "id": "speaker_3",
-      "name": "Brígida Lucía Pozo Moreta",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 163.15,
-      "interventions": 4,
-      "word_count": 414
-    },
-    {
-      "id": "speaker_1",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 47.63,
-      "interventions": 4,
-      "word_count": 110
+      "total_time": 240.31,
+      "interventions": 9,
+      "word_count": 591
     },
     {
       "id": "speaker_2",
@@ -217,15 +208,6 @@
       "total_time": 42.87,
       "interventions": 2,
       "word_count": 92
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 29.53,
-      "interventions": 1,
-      "word_count": 67
     }
   ],
   "video_type": "clip"

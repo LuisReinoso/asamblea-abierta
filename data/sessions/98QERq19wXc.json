@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Arisdely Paola Parrales Yagual",
-        "confidence": 0.5006,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -85,8 +85,8 @@
       "word_count": 986
     },
     {
-      "id": "speaker_0",
-      "name": "Arisdely Paola Parrales Yagual",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 7.52,

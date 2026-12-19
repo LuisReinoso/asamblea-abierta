@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5043,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Pablo Aníbal Jurado Moreno",
-        "confidence": 0.5274,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -50,9 +50,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5043,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -75,9 +75,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5043,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -100,9 +100,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5043,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -168,22 +168,13 @@
       "word_count": 303
     },
     {
-      "id": "speaker_2",
-      "name": "Pablo Aníbal Jurado Moreno",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 89.95,
-      "interventions": 1,
-      "word_count": 275
-    },
-    {
-      "id": "speaker_0",
-      "name": "Milena Cristina Jácome Benítez",
-      "party": null,
-      "province": null,
-      "total_time": 10.19,
-      "interventions": 4,
-      "word_count": 29
+      "total_time": 100.14,
+      "interventions": 5,
+      "word_count": 304
     }
   ],
   "video_type": "clip"

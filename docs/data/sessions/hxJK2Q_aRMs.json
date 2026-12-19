@@ -60,9 +60,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "María Besibell Mendoza Ibarra",
-        "confidence": 0.6248,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -85,9 +85,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "María Besibell Mendoza Ibarra",
-        "confidence": 0.6248,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -110,9 +110,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "María Besibell Mendoza Ibarra",
-        "confidence": 0.6248,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -171,9 +171,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Rosa Alegría Torres Cadena",
-        "confidence": 0.6325,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -296,18 +296,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 183.9,
-      "interventions": 5,
-      "word_count": 430
-    },
-    {
-      "id": "speaker_0",
-      "name": "Rosa Alegría Torres Cadena",
-      "party": null,
-      "province": null,
-      "total_time": 46.59,
-      "interventions": 1,
-      "word_count": 118
+      "total_time": 266.44,
+      "interventions": 9,
+      "word_count": 627
     },
     {
       "id": "speaker_5",
@@ -317,15 +308,6 @@
       "total_time": 43.36,
       "interventions": 1,
       "word_count": 89
-    },
-    {
-      "id": "speaker_1",
-      "name": "María Besibell Mendoza Ibarra",
-      "party": null,
-      "province": null,
-      "total_time": 35.95,
-      "interventions": 3,
-      "word_count": 79
     },
     {
       "id": "speaker_7",

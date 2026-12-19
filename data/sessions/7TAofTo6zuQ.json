@@ -24,9 +24,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Blasco Remigio Luna Arévalo",
-        "confidence": 0.5102,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -241,9 +241,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Blasco Remigio Luna Arévalo",
-        "confidence": 0.5102,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -288,18 +288,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 277.72,
-      "interventions": 18,
-      "word_count": 508
-    },
-    {
-      "id": "speaker_2",
-      "name": "Blasco Remigio Luna Arévalo",
-      "party": null,
-      "province": null,
-      "total_time": 223.71,
-      "interventions": 2,
-      "word_count": 194
+      "total_time": 501.43,
+      "interventions": 20,
+      "word_count": 702
     }
   ]
 }

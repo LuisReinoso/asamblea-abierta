@@ -24,9 +24,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6389,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -109,9 +109,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6389,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -134,9 +134,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6389,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -159,9 +159,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Juan José Reyes Baquerizo",
-        "confidence": 0.6389,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -238,22 +238,13 @@
       "word_count": 24
     },
     {
-      "id": "speaker_2",
-      "name": "Juan José Reyes Baquerizo",
-      "party": null,
-      "province": null,
-      "total_time": 125.16,
-      "interventions": 4,
-      "word_count": 333
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 10.57,
-      "interventions": 4,
-      "word_count": 35
+      "total_time": 135.73,
+      "interventions": 8,
+      "word_count": 368
     }
   ]
 }

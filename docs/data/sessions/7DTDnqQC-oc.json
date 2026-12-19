@@ -72,9 +72,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Andrés Felipe Castillo Maldonado",
-        "confidence": 0.5158,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -176,8 +176,8 @@
       "word_count": 2853
     },
     {
-      "id": "speaker_3",
-      "name": "Andrés Felipe Castillo Maldonado",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 57.48,

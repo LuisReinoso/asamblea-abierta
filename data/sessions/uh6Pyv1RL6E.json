@@ -12,9 +12,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Diego Martín Franco Hanze",
-        "confidence": 0.5554,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -73,9 +73,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Diego Martín Franco Hanze",
-        "confidence": 0.5554,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -110,9 +110,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Diego Martín Franco Hanze",
-        "confidence": 0.5554,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -123,9 +123,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Franklin Omar Samaniego Maigua",
-        "confidence": 0.522,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -217,40 +217,13 @@
   "source_url": "https://www.youtube.com/watch?v=uh6Pyv1RL6E",
   "speaker_stats": [
     {
-      "id": "speaker_1",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 399.26,
-      "interventions": 2,
-      "word_count": 150
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 242.39,
-      "interventions": 6,
-      "word_count": 400
-    },
-    {
-      "id": "speaker_4",
-      "name": "Diego Martín Franco Hanze",
-      "party": null,
-      "province": null,
-      "total_time": 59.38,
-      "interventions": 3,
-      "word_count": 46
-    },
-    {
-      "id": "speaker_2",
-      "name": "Franklin Omar Samaniego Maigua",
-      "party": null,
-      "province": null,
-      "total_time": 8.05,
-      "interventions": 1,
-      "word_count": 12
+      "total_time": 709.08,
+      "interventions": 12,
+      "word_count": 608
     }
   ]
 }

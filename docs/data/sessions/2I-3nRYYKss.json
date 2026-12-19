@@ -12,9 +12,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Luigi Edu Garcia Velasquez",
-        "confidence": 0.5129,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Diana Angélica Jácome Silva",
-        "confidence": 0.5216,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -50,9 +50,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Luigi Edu Garcia Velasquez",
-        "confidence": 0.5129,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -75,9 +75,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Diana Angélica Jácome Silva",
-        "confidence": 0.5216,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -100,9 +100,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Luigi Edu Garcia Velasquez",
-        "confidence": 0.5129,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -113,9 +113,9 @@
       "speaker_id": "speaker_3",
       "speaker": {
         "id": "speaker_3",
-        "name": "Diana Angélica Jácome Silva",
-        "confidence": 0.5216,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -164,31 +164,13 @@
   "source_url": "https://www.youtube.com/watch?v=2I-3nRYYKss",
   "speaker_stats": [
     {
-      "id": "speaker_1",
-      "name": "Luigi Edu Garcia Velasquez",
-      "party": null,
-      "province": null,
-      "total_time": 568.82,
-      "interventions": 3,
-      "word_count": 1224
-    },
-    {
-      "id": "speaker_3",
-      "name": "Diana Angélica Jácome Silva",
-      "party": null,
-      "province": null,
-      "total_time": 19.17,
-      "interventions": 3,
-      "word_count": 49
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 18.73,
-      "interventions": 3,
-      "word_count": 39
+      "total_time": 606.72,
+      "interventions": 9,
+      "word_count": 1312
     }
   ]
 }

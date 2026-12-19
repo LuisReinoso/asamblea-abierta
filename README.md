@@ -262,12 +262,15 @@ Each session in `data/sessions/<video_id>.json`:
 
 ## ⚖️ Legal Framework
 
-This project is **legally sound** according to:
+The project works only with official, public material and rests on:
 
-- ✅ **LOTAIP 2023**: Law on Transparency and Access to Public Information
-- ✅ **Constitution Art. 18**: Right of access to public information
-- ✅ **Public Domain**: Legislative documents excluded from copyright
-- ✅ **LOPDP**: Data of public officials is exempt from personal data protection in the exercise of their functions
+- **Constitution Art. 18 and LOTAIP 2023**: right of access to public information.
+- **Public Domain**: legislative documents are excluded from copyright.
+- **LOPDP (personal data)**: the law still applies to this project. Art. 2 makes public servants' names, positions, work contact details, asset declarations and salary public when tied to their office. Everything else follows the general rules.
+  - Speakers are named only from the official video (on-screen caption or title) or by voice.
+  - Voice identification uses voiceprints, which are biometric data (LOPDP Art. 4). They are stored only on the maintainer's machine (`internal/`, ignored by git) and are never published.
+  - A name is assigned by voice only when similarity is 0.75 or higher (since 2026-12-19). Below that, the segment stays "No identificado".
+  - Identification is automatic and can be wrong. Anyone can ask for a correction or for their name to be removed through the [private channel](https://github.com/LuisReinoso/asamblea-abierta/security/advisories/new). Details on the site's [privacy page](https://luisreinoso.dev/asamblea-abierta/privacidad.html).
 
 ## 🤝 Contributing
 

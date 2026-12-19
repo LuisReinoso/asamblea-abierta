@@ -12,9 +12,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.6067,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.6067,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -50,9 +50,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Bertha Betsabe Vélez Vélez",
-        "confidence": 0.66,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -63,9 +63,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.6067,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -88,9 +88,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.6067,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -113,9 +113,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.6067,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -138,9 +138,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.6067,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -206,22 +206,13 @@
       "word_count": 355
     },
     {
-      "id": "speaker_1",
-      "name": "Bertha Betsabe Vélez Vélez",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 297.84,
-      "interventions": 1,
-      "word_count": 573
-    },
-    {
-      "id": "speaker_2",
-      "name": "Mireya Katerine Pazmiño Arregui",
-      "party": null,
-      "province": null,
-      "total_time": 10.54,
-      "interventions": 6,
-      "word_count": 30
+      "total_time": 308.38,
+      "interventions": 7,
+      "word_count": 603
     }
   ],
   "video_type": "clip"

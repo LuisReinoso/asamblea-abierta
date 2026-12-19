@@ -12,9 +12,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5546,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Samuel Elías Celleri Gómez",
-        "confidence": 0.5408,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5546,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -51,9 +51,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Brígida Lucía Pozo Moreta",
-        "confidence": 0.5546,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -64,9 +64,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Samuel Elías Celleri Gómez",
-        "confidence": 0.5408,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -115,9 +115,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Samuel Elías Celleri Gómez",
-        "confidence": 0.5408,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -166,9 +166,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Samuel Elías Celleri Gómez",
-        "confidence": 0.5408,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -205,9 +205,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Samuel Elías Celleri Gómez",
-        "confidence": 0.5408,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -231,9 +231,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Samuel Elías Celleri Gómez",
-        "confidence": 0.5408,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -257,9 +257,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Samuel Elías Celleri Gómez",
-        "confidence": 0.5408,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -365,6 +365,15 @@
       "word_count": 946
     },
     {
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
+      "party": null,
+      "province": null,
+      "total_time": 354.4,
+      "interventions": 11,
+      "word_count": 610
+    },
+    {
       "id": "speaker_2",
       "name": "Maritza Flores",
       "party": null,
@@ -374,15 +383,6 @@
       "word_count": 722
     },
     {
-      "id": "speaker_4",
-      "name": "Brígida Lucía Pozo Moreta",
-      "party": null,
-      "province": null,
-      "total_time": 291.02,
-      "interventions": 3,
-      "word_count": 477
-    },
-    {
       "id": "speaker_3",
       "name": "Marcela Holguín",
       "party": null,
@@ -390,24 +390,6 @@
       "total_time": 245.13,
       "interventions": 1,
       "word_count": 505
-    },
-    {
-      "id": "speaker_1",
-      "name": "Samuel Elías Celleri Gómez",
-      "party": null,
-      "province": null,
-      "total_time": 57.49,
-      "interventions": 7,
-      "word_count": 130
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 5.89,
-      "interventions": 1,
-      "word_count": 3
     }
   ]
 }

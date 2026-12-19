@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.601,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -133,9 +133,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Nathaly Estefanía Farinango Delgado",
-        "confidence": 0.601,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -230,8 +230,8 @@
       "word_count": 27
     },
     {
-      "id": "speaker_0",
-      "name": "Nathaly Estefanía Farinango Delgado",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 5.85,

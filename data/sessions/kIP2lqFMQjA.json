@@ -12,9 +12,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Inés Margarita Alarcón Bueno",
-        "confidence": 0.5651,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -49,9 +49,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Inés Margarita Alarcón Bueno",
-        "confidence": 0.5651,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -115,22 +115,13 @@
       "word_count": 287
     },
     {
-      "id": "speaker_2",
-      "name": "Inés Margarita Alarcón Bueno",
-      "party": null,
-      "province": null,
-      "total_time": 17.89,
-      "interventions": 2,
-      "word_count": 53
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 7.36,
-      "interventions": 1,
-      "word_count": 25
+      "total_time": 25.25,
+      "interventions": 3,
+      "word_count": 78
     }
   ],
   "video_type": "clip"

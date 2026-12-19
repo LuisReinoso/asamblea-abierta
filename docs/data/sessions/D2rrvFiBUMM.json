@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Saadin Alfredo Serrano Valladares",
-        "confidence": 0.6615,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.55,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Saadin Alfredo Serrano Valladares",
-        "confidence": 0.6615,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -51,9 +51,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.55,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -64,9 +64,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Saadin Alfredo Serrano Valladares",
-        "confidence": 0.6615,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -100,22 +100,13 @@
   "source_url": "https://www.youtube.com/watch?v=D2rrvFiBUMM",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Saadin Alfredo Serrano Valladares",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 586.64,
-      "interventions": 3,
-      "word_count": 1161
-    },
-    {
-      "id": "speaker_1",
-      "name": "del Cisne Rogel Esperanza",
-      "party": null,
-      "province": null,
-      "total_time": 43.91,
-      "interventions": 2,
-      "word_count": 78
+      "total_time": 630.55,
+      "interventions": 5,
+      "word_count": 1239
     }
   ]
 }

@@ -12,9 +12,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5438,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5737,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5438,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -63,9 +63,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5438,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -76,9 +76,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5737,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -101,9 +101,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5438,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -114,9 +114,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5737,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -127,9 +127,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5438,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -140,9 +140,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5737,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -153,9 +153,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5438,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -209,13 +209,13 @@
   "source_url": "https://www.youtube.com/watch?v=jywMlF-JjRU",
   "speaker_stats": [
     {
-      "id": "speaker_2",
-      "name": "del Cisne Rogel Esperanza",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 159.25,
-      "interventions": 4,
-      "word_count": 435
+      "total_time": 207.46,
+      "interventions": 11,
+      "word_count": 475
     },
     {
       "id": "speaker_0",
@@ -225,24 +225,6 @@
       "total_time": 131.34,
       "interventions": 1,
       "word_count": 301
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 34.27,
-      "interventions": 1,
-      "word_count": 1
-    },
-    {
-      "id": "speaker_1",
-      "name": "Milena Cristina Jácome Benítez",
-      "party": null,
-      "province": null,
-      "total_time": 13.94,
-      "interventions": 6,
-      "word_count": 39
     }
   ]
 }

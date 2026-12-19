@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Steven Leonardo Ordóñez Bravo",
-        "confidence": 0.5259,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Steven Leonardo Ordóñez Bravo",
-        "confidence": 0.5259,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -62,9 +62,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Steven Leonardo Ordóñez Bravo",
-        "confidence": 0.5259,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -88,9 +88,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Steven Leonardo Ordóñez Bravo",
-        "confidence": 0.5259,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -126,9 +126,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Steven Leonardo Ordóñez Bravo",
-        "confidence": 0.5259,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -164,9 +164,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Steven Leonardo Ordóñez Bravo",
-        "confidence": 0.5259,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -190,9 +190,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Steven Leonardo Ordóñez Bravo",
-        "confidence": 0.5259,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -215,9 +215,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Steven Leonardo Ordóñez Bravo",
-        "confidence": 0.5259,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -241,9 +241,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Steven Leonardo Ordóñez Bravo",
-        "confidence": 0.5259,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -279,9 +279,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Steven Leonardo Ordóñez Bravo",
-        "confidence": 0.5259,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -336,13 +336,13 @@
   "source_url": "https://www.youtube.com/watch?v=cYSI4jnqq2k",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Steven Leonardo Ordóñez Bravo",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 1131.91,
-      "interventions": 10,
-      "word_count": 3598
+      "total_time": 1195.28,
+      "interventions": 16,
+      "word_count": 3740
     },
     {
       "id": "speaker_2",
@@ -352,15 +352,6 @@
       "total_time": 159.66,
       "interventions": 7,
       "word_count": 501
-    },
-    {
-      "id": "UNIDENTIFIED",
-      "name": "No identificado",
-      "party": null,
-      "province": null,
-      "total_time": 63.37,
-      "interventions": 6,
-      "word_count": 142
     }
   ]
 }

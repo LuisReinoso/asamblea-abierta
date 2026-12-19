@@ -180,9 +180,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Rebeca Viviana Veloz Ramírez",
-        "confidence": 0.5267,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -229,9 +229,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Rebeca Viviana Veloz Ramírez",
-        "confidence": 0.5267,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -302,9 +302,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Rebeca Viviana Veloz Ramírez",
-        "confidence": 0.5267,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -327,9 +327,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Rebeca Viviana Veloz Ramírez",
-        "confidence": 0.5267,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -352,9 +352,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Rebeca Viviana Veloz Ramírez",
-        "confidence": 0.5267,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -377,9 +377,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Rebeca Viviana Veloz Ramírez",
-        "confidence": 0.5267,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -402,9 +402,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Rebeca Viviana Veloz Ramírez",
-        "confidence": 0.5267,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -427,9 +427,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Rebeca Viviana Veloz Ramírez",
-        "confidence": 0.5267,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -452,9 +452,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Rebeca Viviana Veloz Ramírez",
-        "confidence": 0.5267,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -477,9 +477,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Rebeca Viviana Veloz Ramírez",
-        "confidence": 0.5267,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -490,9 +490,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Rebeca Viviana Veloz Ramírez",
-        "confidence": 0.5267,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -1081,8 +1081,8 @@
       "word_count": 408
     },
     {
-      "id": "speaker_5",
-      "name": "Rebeca Viviana Veloz Ramírez",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 64.94,

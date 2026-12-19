@@ -99,9 +99,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Continuación Sesión",
-        "confidence": 0.6099,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -112,9 +112,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Saadin Alfredo Serrano Valladares",
-        "confidence": 0.5018,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -174,9 +174,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Diego Martín Franco Hanze",
-        "confidence": 0.5844,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -199,9 +199,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Diego Martín Franco Hanze",
-        "confidence": 0.5844,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -224,9 +224,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Diego Martín Franco Hanze",
-        "confidence": 0.5844,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -318,9 +318,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 19.81,
-      "interventions": 1,
-      "word_count": 50
+      "total_time": 50.78,
+      "interventions": 6,
+      "word_count": 116
     },
     {
       "id": "speaker_4",
@@ -330,33 +330,6 @@
       "total_time": 13.93,
       "interventions": 5,
       "word_count": 52
-    },
-    {
-      "id": "speaker_5",
-      "name": "Diego Martín Franco Hanze",
-      "party": null,
-      "province": null,
-      "total_time": 11.56,
-      "interventions": 3,
-      "word_count": 31
-    },
-    {
-      "id": "speaker_0",
-      "name": "Continuación Sesión",
-      "party": null,
-      "province": null,
-      "total_time": 10.85,
-      "interventions": 1,
-      "word_count": 21
-    },
-    {
-      "id": "speaker_2",
-      "name": "Saadin Alfredo Serrano Valladares",
-      "party": null,
-      "province": null,
-      "total_time": 8.56,
-      "interventions": 1,
-      "word_count": 14
     }
   ]
 }

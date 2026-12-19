@@ -61,9 +61,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "César Gustavo Palacios Alejandro",
-        "confidence": 0.5095,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -147,9 +147,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 169.58,
-      "interventions": 1,
-      "word_count": 452
+      "total_time": 226.3,
+      "interventions": 2,
+      "word_count": 581
     },
     {
       "id": "speaker_3",
@@ -168,15 +168,6 @@
       "total_time": 59.87,
       "interventions": 2,
       "word_count": 186
-    },
-    {
-      "id": "speaker_2",
-      "name": "César Gustavo Palacios Alejandro",
-      "party": null,
-      "province": null,
-      "total_time": 56.72,
-      "interventions": 1,
-      "word_count": 129
     }
   ]
 }

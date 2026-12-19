@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6373,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6373,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -62,9 +62,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6373,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -87,9 +87,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6373,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -112,9 +112,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Guillermo Vicente Báez Mera",
-        "confidence": 0.6373,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -201,22 +201,13 @@
       "word_count": 293
     },
     {
-      "id": "speaker_3",
-      "name": "Camila León Cueva",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 25.31,
-      "interventions": 1,
-      "word_count": 46
-    },
-    {
-      "id": "speaker_0",
-      "name": "Guillermo Vicente Báez Mera",
-      "party": null,
-      "province": null,
-      "total_time": 12.1,
-      "interventions": 5,
-      "word_count": 38
+      "total_time": 37.41,
+      "interventions": 6,
+      "word_count": 84
     }
   ]
 }

@@ -24,9 +24,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.547,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -154,22 +154,13 @@
       "word_count": 260
     },
     {
-      "id": "speaker_0",
-      "name": "Mireya Katerine Pazmiño Arregui",
-      "party": null,
-      "province": null,
-      "total_time": 8.19,
-      "interventions": 1,
-      "word_count": 16
-    },
-    {
       "id": "UNIDENTIFIED",
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 7.66,
-      "interventions": 3,
-      "word_count": 23
+      "total_time": 15.85,
+      "interventions": 4,
+      "word_count": 39
     }
   ]
 }

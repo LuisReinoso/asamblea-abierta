@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Bertha Betsabe Vélez Vélez",
-        "confidence": 0.543,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -40,8 +40,8 @@
   "source_url": "https://www.youtube.com/watch?v=VJVooRrXtv4",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "Bertha Betsabe Vélez Vélez",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 541.14,

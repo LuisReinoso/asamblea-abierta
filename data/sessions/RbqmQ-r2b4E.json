@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.6711,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -41,8 +41,8 @@
   "source_url": "https://www.youtube.com/watch?v=RbqmQ-r2b4E",
   "speaker_stats": [
     {
-      "id": "speaker_0",
-      "name": "del Cisne Rogel Esperanza",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 208.56,

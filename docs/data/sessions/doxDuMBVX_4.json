@@ -12,9 +12,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Arisdely Paola Parrales Yagual",
-        "confidence": 0.5223,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -37,9 +37,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Arisdely Paola Parrales Yagual",
-        "confidence": 0.5223,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -87,8 +87,8 @@
       "word_count": 1512
     },
     {
-      "id": "speaker_0",
-      "name": "Arisdely Paola Parrales Yagual",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
       "total_time": 12.81,

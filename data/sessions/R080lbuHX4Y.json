@@ -12,9 +12,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5231,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -25,9 +25,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5806,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -38,9 +38,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5231,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -63,9 +63,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5231,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -76,9 +76,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5806,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -101,9 +101,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5231,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -114,9 +114,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5806,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -127,9 +127,9 @@
       "speaker_id": "speaker_2",
       "speaker": {
         "id": "speaker_2",
-        "name": "Milena Cristina Jácome Benítez",
-        "confidence": 0.5231,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -140,9 +140,9 @@
       "speaker_id": "speaker_1",
       "speaker": {
         "id": "speaker_1",
-        "name": "del Cisne Rogel Esperanza",
-        "confidence": 0.5806,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     }
   ],
@@ -200,9 +200,9 @@
       "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 251.15,
-      "interventions": 1,
-      "word_count": 1
+      "total_time": 383.64,
+      "interventions": 10,
+      "word_count": 341
     },
     {
       "id": "speaker_3",
@@ -212,24 +212,6 @@
       "total_time": 147.43,
       "interventions": 1,
       "word_count": 336
-    },
-    {
-      "id": "speaker_1",
-      "name": "del Cisne Rogel Esperanza",
-      "party": null,
-      "province": null,
-      "total_time": 116.34,
-      "interventions": 4,
-      "word_count": 299
-    },
-    {
-      "id": "speaker_2",
-      "name": "Milena Cristina Jácome Benítez",
-      "party": null,
-      "province": null,
-      "total_time": 16.15,
-      "interventions": 5,
-      "word_count": 41
     }
   ]
 }

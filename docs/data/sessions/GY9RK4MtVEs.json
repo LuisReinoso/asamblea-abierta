@@ -36,9 +36,9 @@
       "speaker_id": "speaker_5",
       "speaker": {
         "id": "speaker_5",
-        "name": "Mario Amado Zambrano Vera",
-        "confidence": 0.6831,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -49,9 +49,9 @@
       "speaker_id": "speaker_0",
       "speaker": {
         "id": "speaker_0",
-        "name": "Mireya Katerine Pazmiño Arregui",
-        "confidence": 0.568,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -62,9 +62,9 @@
       "speaker_id": "speaker_6",
       "speaker": {
         "id": "speaker_6",
-        "name": "Héctor Eduardo Rodríguez Chávez",
-        "confidence": 0.5414,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -75,9 +75,9 @@
       "speaker_id": "speaker_4",
       "speaker": {
         "id": "speaker_4",
-        "name": "Héctor Eduardo Rodríguez Chávez",
-        "confidence": 0.6221,
-        "source": "voiceprint"
+        "name": "No identificado",
+        "confidence": 0.0,
+        "source": null
       }
     },
     {
@@ -272,40 +272,13 @@
       "word_count": 1197
     },
     {
-      "id": "speaker_4",
-      "name": "Héctor Eduardo Rodríguez Chávez",
+      "id": "UNIDENTIFIED",
+      "name": "No identificado",
       "party": null,
       "province": null,
-      "total_time": 61.97,
-      "interventions": 1,
-      "word_count": 142
-    },
-    {
-      "id": "speaker_6",
-      "name": "Héctor Eduardo Rodríguez Chávez",
-      "party": null,
-      "province": null,
-      "total_time": 50.82,
-      "interventions": 1,
-      "word_count": 138
-    },
-    {
-      "id": "speaker_5",
-      "name": "Mario Amado Zambrano Vera",
-      "party": null,
-      "province": null,
-      "total_time": 40.84,
-      "interventions": 1,
-      "word_count": 131
-    },
-    {
-      "id": "speaker_0",
-      "name": "Mireya Katerine Pazmiño Arregui",
-      "party": null,
-      "province": null,
-      "total_time": 22.77,
-      "interventions": 1,
-      "word_count": 57
+      "total_time": 182.83,
+      "interventions": 5,
+      "word_count": 485
     },
     {
       "id": "speaker_2",
@@ -315,15 +288,6 @@
       "total_time": 8.96,
       "interventions": 5,
       "word_count": 36
-    },
-    {
-      "id": "speaker_3",
-      "name": "Camila León Cueva",
-      "party": null,
-      "province": null,
-      "total_time": 6.43,
-      "interventions": 1,
-      "word_count": 17
     }
   ]
 }
