@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T12:21:22.277745",
-  "total_sessions": 1611,
+  "generated_at": "2026-12-20T09:51:48.166130",
+  "total_sessions": 1616,
   "sessions": [
     {
       "id": "ZanKdKZxfOw",
@@ -10083,6 +10083,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "7yfMP00n3Es",
+      "title": "Sesión No. 071-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2026-02-19T00:00:00Z",
+      "duration": 30562.03,
+      "url": "https://www.youtube.com/watch?v=7yfMP00n3Es",
+      "file_path": "data/sessions/7yfMP00n3Es.json",
+      "video_type": "full_session",
+      "speaker_count": 15,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "eS23k1Qpt4M",
       "title": "Asambleísta Alfredo Serrano - Sesión 071",
       "date": "2026-02-19T00:00:00Z",
@@ -16104,6 +16118,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "q-2ZTy7pPu0",
+      "title": "Sesión No. 046-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-10-02T00:00:00Z",
+      "duration": 30613.56,
+      "url": "https://www.youtube.com/watch?v=q-2ZTy7pPu0",
+      "file_path": "data/sessions/q-2ZTy7pPu0.json",
+      "video_type": "full_session",
+      "speaker_count": 24,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "jR2LiHN7RXQ",
       "title": "Sesión No. 045-AN-2025-2029 del pleno de la Asamblea Nacional",
       "date": "2025-10-02T00:00:00Z",
@@ -16230,6 +16258,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "kQsq3d985SY",
+      "title": "Sesión No. 040-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-22T00:00:00Z",
+      "duration": 28719.67,
+      "url": "https://www.youtube.com/watch?v=kQsq3d985SY",
+      "file_path": "data/sessions/kQsq3d985SY.json",
+      "video_type": "full_session",
+      "speaker_count": 23,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "rG-UzCC6p3Y",
       "title": "Asambleísta Ana Yela - Sesión 040",
       "date": "2025-09-22T00:00:00Z",
@@ -16328,6 +16370,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "QAb3fAUpRbQ",
+      "title": "Sesión No. 037-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-16T00:00:00Z",
+      "duration": 6016.57,
+      "url": "https://www.youtube.com/watch?v=QAb3fAUpRbQ",
+      "file_path": "data/sessions/QAb3fAUpRbQ.json",
+      "video_type": "full_session",
+      "speaker_count": 5,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "ylMbpmED-Dw",
       "title": "Asambleísta Juan Molina - Sesión 037",
       "date": "2025-09-16T00:00:00Z",
@@ -16336,6 +16392,20 @@
       "file_path": "data/sessions/ylMbpmED-Dw.json",
       "video_type": "clip",
       "speaker_count": 2,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "cyRLqCnCETQ",
+      "title": "Sesión No. 037-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-16T00:00:00Z",
+      "duration": 5104.4,
+      "url": "https://www.youtube.com/watch?v=cyRLqCnCETQ",
+      "file_path": "data/sessions/cyRLqCnCETQ.json",
+      "video_type": "full_session",
+      "speaker_count": 12,
       "topics": [],
       "keywords": [],
       "summary": "",
