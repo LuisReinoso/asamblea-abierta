@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T09:51:46.903848",
-  "total_sessions": 1616,
+  "generated_at": "2026-12-21T05:46:14.768833",
+  "total_sessions": 1621,
   "speaker_stats": [
     {
       "id": "AN-GIOVANNY-BRAVO",
@@ -9,9 +9,9 @@
       "role": "Asambleísta",
       "party": "Unknown",
       "province": "Unknown",
-      "total_time": 81629.59000000001,
-      "total_interventions": 1730,
-      "sessions_attended": 78,
+      "total_time": 87195.24000000002,
+      "total_interventions": 1881,
+      "sessions_attended": 83,
       "topics_discussed": 3
     },
     {
@@ -33,9 +33,9 @@
       "role": "Asambleísta",
       "party": "PSC",
       "province": "Nacional",
-      "total_time": 39210.28,
-      "total_interventions": 139,
-      "sessions_attended": 74,
+      "total_time": 40290.46,
+      "total_interventions": 146,
+      "sessions_attended": 77,
       "topics_discussed": 0
     },
     {
@@ -45,9 +45,21 @@
       "role": "Asambleísta",
       "party": "Ind.",
       "province": "Nacional",
-      "total_time": 36940.699999999975,
-      "total_interventions": 192,
-      "sessions_attended": 76,
+      "total_time": 37091.309999999976,
+      "total_interventions": 197,
+      "sessions_attended": 77,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-DIANA-ANGELICA-JACOME-SILVA",
+      "name": "Diana Angélica Jácome Silva",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Nacional",
+      "total_time": 31673.539999999994,
+      "total_interventions": 167,
+      "sessions_attended": 55,
       "topics_discussed": 0
     },
     {
@@ -57,22 +69,10 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Pichincha Centro-Norte",
-      "total_time": 31141.80000000001,
-      "total_interventions": 316,
-      "sessions_attended": 67,
+      "total_time": 31561.160000000007,
+      "total_interventions": 320,
+      "sessions_attended": 68,
       "topics_discussed": 3
-    },
-    {
-      "id": "AN-DIANA-ANGELICA-JACOME-SILVA",
-      "name": "Diana Angélica Jácome Silva",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Nacional",
-      "total_time": 31042.729999999996,
-      "total_interventions": 156,
-      "sessions_attended": 53,
-      "topics_discussed": 0
     },
     {
       "id": "AN-INES-MARGARITA-ALARCON-BUENO",
@@ -81,22 +81,10 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Pichincha Centro-Norte",
-      "total_time": 30509.48,
-      "total_interventions": 246,
-      "sessions_attended": 65,
+      "total_time": 30920.670000000002,
+      "total_interventions": 249,
+      "sessions_attended": 67,
       "topics_discussed": 0
-    },
-    {
-      "id": "AN-ANA-BELEN-TAPIA-VALLEJO",
-      "name": "Ana Belén Tapia Vallejo",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Napo",
-      "total_time": 29070.77,
-      "total_interventions": 173,
-      "sessions_attended": 63,
-      "topics_discussed": 3
     },
     {
       "id": "AN-ADRIAN-ERNESTO-CASTRO-PIEDRA",
@@ -105,10 +93,34 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Azuay",
-      "total_time": 28997.159999999996,
-      "total_interventions": 196,
-      "sessions_attended": 76,
+      "total_time": 29991.659999999996,
+      "total_interventions": 200,
+      "sessions_attended": 79,
       "topics_discussed": 3
+    },
+    {
+      "id": "AN-ANA-BELEN-TAPIA-VALLEJO",
+      "name": "Ana Belén Tapia Vallejo",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Napo",
+      "total_time": 29956.77,
+      "total_interventions": 178,
+      "sessions_attended": 65,
+      "topics_discussed": 3
+    },
+    {
+      "id": "AN-REBECA-VIVIANA-VELOZ-RAMIREZ",
+      "name": "Rebeca Viviana Veloz Ramírez",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Santo Domingo",
+      "total_time": 28236.57,
+      "total_interventions": 173,
+      "sessions_attended": 47,
+      "topics_discussed": 0
     },
     {
       "id": "AN-PABLO-ANIBAL-JURADO-MORENO",
@@ -117,9 +129,9 @@
       "role": "Asambleísta",
       "party": "Ind.",
       "province": "Imbabura",
-      "total_time": 28092.489999999998,
-      "total_interventions": 122,
-      "sessions_attended": 58,
+      "total_time": 28187.469999999998,
+      "total_interventions": 126,
+      "sessions_attended": 59,
       "topics_discussed": 0
     },
     {
@@ -135,28 +147,28 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-REBECA-VIVIANA-VELOZ-RAMIREZ",
-      "name": "Rebeca Viviana Veloz Ramírez",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Santo Domingo",
-      "total_time": 27802.26,
-      "total_interventions": 170,
-      "sessions_attended": 46,
-      "topics_discussed": 0
-    },
-    {
       "id": "AN-MARIO-AMADO-ZAMBRANO-VERA",
       "name": "Mario Amado Zambrano Vera",
       "type": "asambleísta",
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Manabí",
-      "total_time": 25334.62,
-      "total_interventions": 220,
-      "sessions_attended": 40,
+      "total_time": 25626.97,
+      "total_interventions": 221,
+      "sessions_attended": 41,
       "topics_discussed": 3
+    },
+    {
+      "id": "AN-NATHALY-ESTEFANIA-FARINANGO-DELGADO",
+      "name": "Nathaly Estefanía Farinango Delgado",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Pichincha Quito Rural",
+      "total_time": 25476.45,
+      "total_interventions": 202,
+      "sessions_attended": 53,
+      "topics_discussed": 0
     },
     {
       "id": "AN-KEEVIN-FERNANDO-GALLARDO-RUIZ",
@@ -169,18 +181,6 @@
       "total_interventions": 123,
       "sessions_attended": 46,
       "topics_discussed": 3
-    },
-    {
-      "id": "AN-NATHALY-ESTEFANIA-FARINANGO-DELGADO",
-      "name": "Nathaly Estefanía Farinango Delgado",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Pichincha Quito Rural",
-      "total_time": 24395.030000000002,
-      "total_interventions": 188,
-      "sessions_attended": 51,
-      "topics_discussed": 0
     },
     {
       "id": "AN-MAURICIO-JAVIER-ORDONEZ-FUENTES",
@@ -201,9 +201,9 @@
       "role": "Asambleísta",
       "party": "MUPP",
       "province": "Bolívar",
-      "total_time": 22903.750000000007,
-      "total_interventions": 62,
-      "sessions_attended": 41,
+      "total_time": 23044.99000000001,
+      "total_interventions": 63,
+      "sessions_attended": 42,
       "topics_discussed": 0
     },
     {
@@ -213,9 +213,9 @@
       "role": "Asambleísta",
       "party": "RC",
       "province": "Nacional",
-      "total_time": 22574.25999999999,
-      "total_interventions": 125,
-      "sessions_attended": 46,
+      "total_time": 22790.299999999992,
+      "total_interventions": 127,
+      "sessions_attended": 47,
       "topics_discussed": 0
     },
     {
@@ -237,9 +237,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Nacional",
-      "total_time": 19896.479999999992,
-      "total_interventions": 141,
-      "sessions_attended": 60,
+      "total_time": 20213.10999999999,
+      "total_interventions": 142,
+      "sessions_attended": 61,
       "topics_discussed": 0
     },
     {
@@ -249,9 +249,9 @@
       "role": "Asambleísta",
       "party": "Ind.",
       "province": "Pichincha Centro-Sur",
-      "total_time": 19812.55,
-      "total_interventions": 78,
-      "sessions_attended": 38,
+      "total_time": 19998.170000000002,
+      "total_interventions": 80,
+      "sessions_attended": 39,
       "topics_discussed": 0
     },
     {
@@ -297,9 +297,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Carchi",
-      "total_time": 15869.67,
-      "total_interventions": 87,
-      "sessions_attended": 31,
+      "total_time": 16210.779999999999,
+      "total_interventions": 88,
+      "sessions_attended": 32,
       "topics_discussed": 0
     },
     {
@@ -357,9 +357,33 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Guayas",
-      "total_time": 13435.78,
-      "total_interventions": 62,
-      "sessions_attended": 32,
+      "total_time": 13938.630000000001,
+      "total_interventions": 65,
+      "sessions_attended": 33,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-MISHEL-ANDREA-MANCHENO-DAVILA",
+      "name": "Mishel Andrea Mancheno Dávila",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Chimborazo",
+      "total_time": 13439.480000000003,
+      "total_interventions": 1036,
+      "sessions_attended": 65,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-LILIANA-ELIZABETH-DURAN-AGUILAR",
+      "name": "Liliana Elizabeth Durán Aguilar",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Nacional",
+      "total_time": 13328.63,
+      "total_interventions": 57,
+      "sessions_attended": 23,
       "topics_discussed": 0
     },
     {
@@ -372,30 +396,6 @@
       "total_time": 13049.279999999999,
       "total_interventions": 60,
       "sessions_attended": 20,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-MISHEL-ANDREA-MANCHENO-DAVILA",
-      "name": "Mishel Andrea Mancheno Dávila",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Chimborazo",
-      "total_time": 12947.240000000002,
-      "total_interventions": 1030,
-      "sessions_attended": 63,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-LILIANA-ELIZABETH-DURAN-AGUILAR",
-      "name": "Liliana Elizabeth Durán Aguilar",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Nacional",
-      "total_time": 12672.019999999999,
-      "total_interventions": 55,
-      "sessions_attended": 22,
       "topics_discussed": 0
     },
     {
@@ -465,9 +465,21 @@
       "role": "Asambleísta",
       "party": "RC",
       "province": "Pichincha Resto",
-      "total_time": 11493.169999999998,
-      "total_interventions": 47,
-      "sessions_attended": 26,
+      "total_time": 11688.409999999998,
+      "total_interventions": 48,
+      "sessions_attended": 27,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-RICARDO-ARMANDO-PATINO-AROCA",
+      "name": "Ricardo Armando Patiño Aroca",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Guayas",
+      "total_time": 11623.390000000001,
+      "total_interventions": 49,
+      "sessions_attended": 21,
       "topics_discussed": 0
     },
     {
@@ -483,18 +495,6 @@
       "topics_discussed": 3
     },
     {
-      "id": "AN-RICARDO-ARMANDO-PATINO-AROCA",
-      "name": "Ricardo Armando Patiño Aroca",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Guayas",
-      "total_time": 10984.410000000002,
-      "total_interventions": 47,
-      "sessions_attended": 20,
-      "topics_discussed": 0
-    },
-    {
       "id": "AN-SAMUEL-ELIAS-CELLERI-GOMEZ",
       "name": "Samuel Elías Celleri Gómez",
       "type": "asambleísta",
@@ -504,6 +504,18 @@
       "total_time": 10893.21,
       "total_interventions": 54,
       "sessions_attended": 17,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-OTTO-SANTIAGO-VERA-PALACIOS",
+      "name": "Otto Santiago Vera Palacios",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "Únete",
+      "province": "Santa Elena",
+      "total_time": 10875.420000000002,
+      "total_interventions": 37,
+      "sessions_attended": 21,
       "topics_discussed": 0
     },
     {
@@ -519,6 +531,30 @@
       "topics_discussed": 3
     },
     {
+      "id": "AN-ECKENNER-READER-RECALDE-ALAVA",
+      "name": "Eckenner Reader Recalde Álava",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Pichincha Centro-Sur",
+      "total_time": 10245.679999999998,
+      "total_interventions": 44,
+      "sessions_attended": 19,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-LENIN-ALEJANDRO-LARA-PEREZ",
+      "name": "Lenin Alejandro Lara Pérez",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Tungurahua",
+      "total_time": 10231.009999999998,
+      "total_interventions": 68,
+      "sessions_attended": 23,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-DIEGO-ENRIQUE-SALAS-BARRIGA",
       "name": "Diego Enrique Salas Barriga",
       "type": "asambleísta",
@@ -528,6 +564,18 @@
       "total_time": 10217.76,
       "total_interventions": 28,
       "sessions_attended": 23,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-NIELS-ANTHONEZ-OLSEN-PEET",
+      "name": "Niels Anthonez Olsen Peet",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Nacional",
+      "total_time": 10153.669999999996,
+      "total_interventions": 924,
+      "sessions_attended": 43,
       "topics_discussed": 0
     },
     {
@@ -603,51 +651,15 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-LENIN-ALEJANDRO-LARA-PEREZ",
-      "name": "Lenin Alejandro Lara Pérez",
+      "id": "AN-SILVIA-PATRICIA-NUNEZ-RAMOS",
+      "name": "Silvia Patricia Nuñez Ramos",
       "type": "asambleísta",
       "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Tungurahua",
-      "total_time": 9849.89,
-      "total_interventions": 67,
-      "sessions_attended": 22,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-OTTO-SANTIAGO-VERA-PALACIOS",
-      "name": "Otto Santiago Vera Palacios",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "Únete",
-      "province": "Santa Elena",
-      "total_time": 9725.600000000002,
-      "total_interventions": 32,
-      "sessions_attended": 19,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-NIELS-ANTHONEZ-OLSEN-PEET",
-      "name": "Niels Anthonez Olsen Peet",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Nacional",
-      "total_time": 9633.729999999998,
-      "total_interventions": 836,
-      "sessions_attended": 41,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-ECKENNER-READER-RECALDE-ALAVA",
-      "name": "Eckenner Reader Recalde Álava",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Pichincha Centro-Sur",
-      "total_time": 9600.599999999999,
-      "total_interventions": 43,
-      "sessions_attended": 18,
+      "party": "RC",
+      "province": "Chimborazo",
+      "total_time": 9565.57,
+      "total_interventions": 35,
+      "sessions_attended": 20,
       "topics_discussed": 0
     },
     {
@@ -663,15 +675,15 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-SILVIA-PATRICIA-NUNEZ-RAMOS",
-      "name": "Silvia Patricia Nuñez Ramos",
+      "id": "AN-JANINA-JADIRA-RIZZO-ALVEAR",
+      "name": "Janina Jadira Rizzo Alvear",
       "type": "asambleísta",
       "role": "Asambleísta",
-      "party": "RC",
-      "province": "Chimborazo",
-      "total_time": 9348.72,
-      "total_interventions": 33,
-      "sessions_attended": 19,
+      "party": "ADN",
+      "province": "Guayas",
+      "total_time": 9333.820000000002,
+      "total_interventions": 38,
+      "sessions_attended": 20,
       "topics_discussed": 0
     },
     {
@@ -684,18 +696,6 @@
       "total_time": 9184.72,
       "total_interventions": 36,
       "sessions_attended": 17,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-JANINA-JADIRA-RIZZO-ALVEAR",
-      "name": "Janina Jadira Rizzo Alvear",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Guayas",
-      "total_time": 9153.640000000001,
-      "total_interventions": 37,
-      "sessions_attended": 19,
       "topics_discussed": 0
     },
     {
@@ -717,9 +717,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Esmeraldas",
-      "total_time": 8740.550000000001,
-      "total_interventions": 42,
-      "sessions_attended": 20,
+      "total_time": 8961.570000000002,
+      "total_interventions": 43,
+      "sessions_attended": 21,
       "topics_discussed": 0
     },
     {
@@ -747,6 +747,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-JAHIREN-ELIZABETH-NORIEGA-DONOSO",
+      "name": "Jahiren Elizabeth Noriega Donoso",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Pichincha Quito Rural",
+      "total_time": 8686.390000000001,
+      "total_interventions": 38,
+      "sessions_attended": 21,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-JUAN-ANDRES-GONZALEZ-ALVEAR",
       "name": "Juan Andrés González Alvear",
       "type": "asambleísta",
@@ -756,18 +768,6 @@
       "total_time": 8579.649999999998,
       "total_interventions": 70,
       "sessions_attended": 16,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-JAHIREN-ELIZABETH-NORIEGA-DONOSO",
-      "name": "Jahiren Elizabeth Noriega Donoso",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Pichincha Quito Rural",
-      "total_time": 8353.44,
-      "total_interventions": 37,
-      "sessions_attended": 20,
       "topics_discussed": 0
     },
     {
@@ -813,9 +813,9 @@
       "role": "Asambleísta",
       "party": "ADN",
       "province": "Manabí",
-      "total_time": 7682.23,
-      "total_interventions": 54,
-      "sessions_attended": 15,
+      "total_time": 7779.65,
+      "total_interventions": 60,
+      "sessions_attended": 16,
       "topics_discussed": 0
     },
     {
@@ -831,6 +831,30 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-HECTOR-EDUARDO-RODRIGUEZ-CHAVEZ",
+      "name": "Héctor Eduardo Rodríguez Chávez",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Pichincha Centro-Norte",
+      "total_time": 7423.720000000001,
+      "total_interventions": 52,
+      "sessions_attended": 17,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-MILENA-CRISTINA-JACOME-BENITEZ",
+      "name": "Milena Cristina Jácome Benítez",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Guayas",
+      "total_time": 7375.88,
+      "total_interventions": 19,
+      "sessions_attended": 16,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-CHRISTOPHER-MANUEL-JARAMILLO-GOMEZ",
       "name": "Christopher Manuel Jaramillo Gómez",
       "type": "asambleísta",
@@ -840,6 +864,30 @@
       "total_time": 7133.12,
       "total_interventions": 84,
       "sessions_attended": 29,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-JOSE-LUIS-VALLEJO-AYALA",
+      "name": "José Luis Vallejo Ayala",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Carchi",
+      "total_time": 7079.94,
+      "total_interventions": 23,
+      "sessions_attended": 17,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-MONICA-ROCIO-ALEMAN-MARMOL",
+      "name": "Mónica Rocío Alemán Mármol",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Pichincha Resto",
+      "total_time": 7053.8099999999995,
+      "total_interventions": 23,
+      "sessions_attended": 15,
       "topics_discussed": 0
     },
     {
@@ -855,15 +903,27 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-MILENA-CRISTINA-JACOME-BENITEZ",
-      "name": "Milena Cristina Jácome Benítez",
+      "id": "AN-ANA-CECILIA-HERRERA-GOMEZ",
+      "name": "Ana Cecilia Herrera Gómez",
       "type": "asambleísta",
       "role": "Asambleísta",
       "party": "RC",
-      "province": "Guayas",
-      "total_time": 6937.18,
-      "total_interventions": 18,
+      "province": "Cotopaxi",
+      "total_time": 6847.74,
+      "total_interventions": 34,
       "sessions_attended": 15,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-ALEX-MORAN-GALARZA",
+      "name": "Alex Moran Galarza",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Guayas",
+      "total_time": 6780.97,
+      "total_interventions": 70,
+      "sessions_attended": 31,
       "topics_discussed": 0
     },
     {
@@ -875,66 +935,6 @@
       "province": "Santa Elena",
       "total_time": 6565.72,
       "total_interventions": 31,
-      "sessions_attended": 14,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-ALEX-MORAN-GALARZA",
-      "name": "Alex Moran Galarza",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Guayas",
-      "total_time": 6557.46,
-      "total_interventions": 68,
-      "sessions_attended": 30,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-JOSE-LUIS-VALLEJO-AYALA",
-      "name": "José Luis Vallejo Ayala",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Carchi",
-      "total_time": 6551.38,
-      "total_interventions": 22,
-      "sessions_attended": 16,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-MONICA-ROCIO-ALEMAN-MARMOL",
-      "name": "Mónica Rocío Alemán Mármol",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Pichincha Resto",
-      "total_time": 6476.860000000001,
-      "total_interventions": 20,
-      "sessions_attended": 14,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-ANA-CECILIA-HERRERA-GOMEZ",
-      "name": "Ana Cecilia Herrera Gómez",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Cotopaxi",
-      "total_time": 6208.18,
-      "total_interventions": 32,
-      "sessions_attended": 14,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-HECTOR-EDUARDO-RODRIGUEZ-CHAVEZ",
-      "name": "Héctor Eduardo Rodríguez Chávez",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Pichincha Centro-Norte",
-      "total_time": 6197.980000000001,
-      "total_interventions": 46,
       "sessions_attended": 14,
       "topics_discussed": 0
     },
@@ -987,6 +987,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-HERNAN-PATRICIO-ZAPATA-ROJAS",
+      "name": "Hernán Patricio Zapata Rojas",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Pichincha Resto",
+      "total_time": 5708.02,
+      "total_interventions": 36,
+      "sessions_attended": 16,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-ROQUE-MARTIN-ORDONEZ-QUEZADA",
       "name": "Roque Martín Ordóñez Quezada",
       "type": "asambleísta",
@@ -1020,6 +1032,18 @@
       "total_time": 5476.11,
       "total_interventions": 165,
       "sessions_attended": 29,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-NUVIA-ROCIO-VEGA-MORILLO",
+      "name": "Nuvia Rocío Vega Morillo",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Orellana",
+      "total_time": 5368.16,
+      "total_interventions": 26,
+      "sessions_attended": 13,
       "topics_discussed": 0
     },
     {
@@ -1059,18 +1083,6 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-HERNAN-PATRICIO-ZAPATA-ROJAS",
-      "name": "Hernán Patricio Zapata Rojas",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Pichincha Resto",
-      "total_time": 4941.130000000001,
-      "total_interventions": 31,
-      "sessions_attended": 15,
-      "topics_discussed": 0
-    },
-    {
       "id": "AN-ELIANA-KATHERINE-CORREA-GONZALEZ",
       "name": "Eliana Katherine Correa González",
       "type": "asambleísta",
@@ -1083,18 +1095,6 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-NUVIA-ROCIO-VEGA-MORILLO",
-      "name": "Nuvia Rocío Vega Morillo",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Orellana",
-      "total_time": 4741.920000000001,
-      "total_interventions": 24,
-      "sessions_attended": 12,
-      "topics_discussed": 0
-    },
-    {
       "id": "AN-DOMENICA-CAROLINA-ESCOBAR-GALARZA",
       "name": "Doménica Carolina Escobar Galarza",
       "type": "asambleísta",
@@ -1104,6 +1104,18 @@
       "total_time": 4634.299999999999,
       "total_interventions": 38,
       "sessions_attended": 18,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-LIZARDO-MANUEL-CASANOVA-MONTESINO",
+      "name": "Lizardo Manuel Casanova Montesino",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Esmeraldas",
+      "total_time": 4576.219999999999,
+      "total_interventions": 10,
+      "sessions_attended": 9,
       "topics_discussed": 0
     },
     {
@@ -1131,6 +1143,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-ANNIE-CHRISTINA-MUNOZ-AROCA",
+      "name": "Annie Christina Muñoz Aroca",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "Ind.",
+      "province": "Nacional",
+      "total_time": 4514.47,
+      "total_interventions": 16,
+      "sessions_attended": 10,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-NAILA-VICTORIA-QUINTANA-TAPIA",
       "name": "Naila Victoria Quintana Tapia",
       "type": "asambleísta",
@@ -1155,18 +1179,6 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-LIZARDO-MANUEL-CASANOVA-MONTESINO",
-      "name": "Lizardo Manuel Casanova Montesino",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Esmeraldas",
-      "total_time": 4335.88,
-      "total_interventions": 9,
-      "sessions_attended": 8,
-      "topics_discussed": 0
-    },
-    {
       "id": "AN-DINA-MARIBEL-FARINANGO-QUILUMBAQUIN",
       "name": "Dina Maribel Farinango Quilumbaquín",
       "type": "asambleísta",
@@ -1176,18 +1188,6 @@
       "total_time": 4283.75,
       "total_interventions": 15,
       "sessions_attended": 10,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-ANNIE-CHRISTINA-MUNOZ-AROCA",
-      "name": "Annie Christina Muñoz Aroca",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "Ind.",
-      "province": "Nacional",
-      "total_time": 4251.790000000001,
-      "total_interventions": 15,
-      "sessions_attended": 9,
       "topics_discussed": 0
     },
     {
@@ -1239,6 +1239,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-JADIRA-DEL-ROSARIO-BAYAS-URIARTE",
+      "name": "Jadira del Rosario Bayas Uriarte",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Santo Domingo",
+      "total_time": 3972.75,
+      "total_interventions": 23,
+      "sessions_attended": 13,
+      "topics_discussed": 0
+    },
+    {
       "id": "AN-SEGUNDO-EUSTAQUIO-TUALA-MUNTZA",
       "name": "Segundo Eustaquio Tuala Muntza",
       "type": "asambleísta",
@@ -1248,6 +1260,18 @@
       "total_time": 3823.45,
       "total_interventions": 17,
       "sessions_attended": 9,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-ANTHONY-SEBASTIAN-BECERRA-CONTRERAS",
+      "name": "Anthony Sebastián Becerra Contreras",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Azuay",
+      "total_time": 3800.59,
+      "total_interventions": 52,
+      "sessions_attended": 16,
       "topics_discussed": 0
     },
     {
@@ -1311,15 +1335,15 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-ANTHONY-SEBASTIAN-BECERRA-CONTRERAS",
-      "name": "Anthony Sebastián Becerra Contreras",
+      "id": "AN-JUAN-PABLO-MOLINA-SALDANA",
+      "name": "Juan Pablo Molina Saldaña",
       "type": "asambleísta",
       "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Azuay",
-      "total_time": 3473.54,
-      "total_interventions": 50,
-      "sessions_attended": 15,
+      "party": "RC",
+      "province": "Guayas",
+      "total_time": 3411.7100000000005,
+      "total_interventions": 28,
+      "sessions_attended": 12,
       "topics_discussed": 0
     },
     {
@@ -1332,18 +1356,6 @@
       "total_time": 3409.33,
       "total_interventions": 20,
       "sessions_attended": 13,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-JADIRA-DEL-ROSARIO-BAYAS-URIARTE",
-      "name": "Jadira del Rosario Bayas Uriarte",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Santo Domingo",
-      "total_time": 3391.51,
-      "total_interventions": 20,
-      "sessions_attended": 11,
       "topics_discussed": 0
     },
     {
@@ -1371,15 +1383,15 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-JUAN-PABLO-MOLINA-SALDANA",
-      "name": "Juan Pablo Molina Saldaña",
+      "id": "AN-FERNANDO-ENRIQUE-CEDENO-RIVADENEIRA",
+      "name": "Fernando Enrique Cedeño Rivadeneira",
       "type": "asambleísta",
       "role": "Asambleísta",
       "party": "RC",
-      "province": "Guayas",
-      "total_time": 2941.78,
-      "total_interventions": 27,
-      "sessions_attended": 11,
+      "province": "Manabí",
+      "total_time": 2947.4100000000003,
+      "total_interventions": 14,
+      "sessions_attended": 8,
       "topics_discussed": 0
     },
     {
@@ -1419,15 +1431,15 @@
       "topics_discussed": 3
     },
     {
-      "id": "AN-FERNANDO-ENRIQUE-CEDENO-RIVADENEIRA",
-      "name": "Fernando Enrique Cedeño Rivadeneira",
+      "id": "AN-MARIA-CRISTINA-ACUNA-VACA",
+      "name": "María Cristina Acuña Vaca",
       "type": "asambleísta",
       "role": "Asambleísta",
-      "party": "RC",
-      "province": "Manabí",
-      "total_time": 2686.6800000000003,
-      "total_interventions": 11,
-      "sessions_attended": 7,
+      "party": "Semilla",
+      "province": "Pastaza",
+      "total_time": 2496.4999999999995,
+      "total_interventions": 17,
+      "sessions_attended": 9,
       "topics_discussed": 0
     },
     {
@@ -1479,18 +1491,6 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-MARIA-CRISTINA-ACUNA-VACA",
-      "name": "María Cristina Acuña Vaca",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "Semilla",
-      "province": "Pastaza",
-      "total_time": 2171.8799999999997,
-      "total_interventions": 16,
-      "sessions_attended": 8,
-      "topics_discussed": 0
-    },
-    {
       "id": "FASAMBLEANACIONAL-X-ASAMBLEAECUADOR",
       "name": "Fasambleanacional X:@Asambleaecuador",
       "type": "desconocido",
@@ -1500,6 +1500,30 @@
       "total_time": 2130.89,
       "total_interventions": 53,
       "sessions_attended": 3,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-CARLOS-ENRIQUE-VARGAS-QUIJANO",
+      "name": "Carlos Enrique Vargas Quijano",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "Ind.",
+      "province": "Guayas",
+      "total_time": 2090.75,
+      "total_interventions": 12,
+      "sessions_attended": 6,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-CARLOS-STEVE-VILLACRES-SALAZAR",
+      "name": "Carlos Steve Villacres Salazar",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Sucumbíos",
+      "total_time": 2074.5899999999997,
+      "total_interventions": 16,
+      "sessions_attended": 9,
       "topics_discussed": 0
     },
     {
@@ -1524,18 +1548,6 @@
       "total_time": 1958.9900000000002,
       "total_interventions": 9,
       "sessions_attended": 5,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-CARLOS-STEVE-VILLACRES-SALAZAR",
-      "name": "Carlos Steve Villacres Salazar",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Sucumbíos",
-      "total_time": 1946.27,
-      "total_interventions": 14,
-      "sessions_attended": 8,
       "topics_discussed": 0
     },
     {
@@ -1587,18 +1599,6 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-CARLOS-ENRIQUE-VARGAS-QUIJANO",
-      "name": "Carlos Enrique Vargas Quijano",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "Ind.",
-      "province": "Guayas",
-      "total_time": 1667.2299999999998,
-      "total_interventions": 10,
-      "sessions_attended": 5,
-      "topics_discussed": 0
-    },
-    {
       "id": "AN-FRANCISCO-ANDRES-CEVALLOS-MACIAS",
       "name": "Francisco Andrés Cevallos Macías",
       "type": "asambleísta",
@@ -1620,6 +1620,18 @@
       "total_time": 1630.0800000000002,
       "total_interventions": 109,
       "sessions_attended": 15,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-EDUARDO-ERWIN-MENDOZA-PALMA",
+      "name": "Eduardo Erwin Mendoza Palma",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "ADN",
+      "province": "Los Ríos",
+      "total_time": 1608.05,
+      "total_interventions": 9,
+      "sessions_attended": 6,
       "topics_discussed": 0
     },
     {
@@ -1656,18 +1668,6 @@
       "total_time": 1491.02,
       "total_interventions": 37,
       "sessions_attended": 9,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-EDUARDO-ERWIN-MENDOZA-PALMA",
-      "name": "Eduardo Erwin Mendoza Palma",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "ADN",
-      "province": "Los Ríos",
-      "total_time": 1464.34,
-      "total_interventions": 8,
-      "sessions_attended": 5,
       "topics_discussed": 0
     },
     {
@@ -1716,6 +1716,18 @@
       "total_time": 1330.08,
       "total_interventions": 9,
       "sessions_attended": 3,
+      "topics_discussed": 0
+    },
+    {
+      "id": "AN-HECTOR-GUILLERMO-VALLADAREZ-GONZALEZ",
+      "name": "Héctor Guillermo Valladarez González",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Zamora Chinchipe",
+      "total_time": 1308.4099999999999,
+      "total_interventions": 11,
+      "sessions_attended": 5,
       "topics_discussed": 0
     },
     {
@@ -2019,6 +2031,18 @@
       "topics_discussed": 0
     },
     {
+      "id": "AN-MARIUXI-CLEOPATRA-SANCHEZ-SARANGO",
+      "name": "Mariuxi Cleopatra Sánchez Sarango",
+      "type": "asambleísta",
+      "role": "Asambleísta",
+      "party": "RC",
+      "province": "Orellana",
+      "total_time": 532.74,
+      "total_interventions": 2,
+      "sessions_attended": 2,
+      "topics_discussed": 0
+    },
+    {
       "id": "PERIODISTA-MEDIOS-LEGISLATIVOS",
       "name": "Periodista Medios Legislativos",
       "type": "desconocido",
@@ -2175,18 +2199,6 @@
       "topics_discussed": 0
     },
     {
-      "id": "AN-HECTOR-GUILLERMO-VALLADAREZ-GONZALEZ",
-      "name": "Héctor Guillermo Valladarez González",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Zamora Chinchipe",
-      "total_time": 373.83000000000004,
-      "total_interventions": 7,
-      "sessions_attended": 3,
-      "topics_discussed": 0
-    },
-    {
       "id": "RAMIRO-VELA",
       "name": "Ramiro Vela",
       "type": "desconocido",
@@ -2315,18 +2327,6 @@
       "province": null,
       "total_time": 272.24,
       "total_interventions": 3,
-      "sessions_attended": 1,
-      "topics_discussed": 0
-    },
-    {
-      "id": "AN-MARIUXI-CLEOPATRA-SANCHEZ-SARANGO",
-      "name": "Mariuxi Cleopatra Sánchez Sarango",
-      "type": "asambleísta",
-      "role": "Asambleísta",
-      "party": "RC",
-      "province": "Orellana",
-      "total_time": 268.38,
-      "total_interventions": 1,
       "sessions_attended": 1,
       "topics_discussed": 0
     },
@@ -2945,8 +2945,8 @@
     },
     {
       "month": "2025-09",
-      "sessions_count": 28,
-      "total_duration": 93844.39000000001,
+      "sessions_count": 33,
+      "total_duration": 140886.03999999995,
       "unique_speakers": 35,
       "unique_topics": 0
     },

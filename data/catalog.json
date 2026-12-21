@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T09:51:48.166130",
-  "total_sessions": 1616,
+  "generated_at": "2026-12-21T05:46:15.980743",
+  "total_sessions": 1621,
   "sessions": [
     {
       "id": "ZanKdKZxfOw",
@@ -16356,6 +16356,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "Cw6PSM47A2I",
+      "title": "Sesión No. 037-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-16T00:00:00Z",
+      "duration": 12888.98,
+      "url": "https://www.youtube.com/watch?v=Cw6PSM47A2I",
+      "file_path": "data/sessions/Cw6PSM47A2I.json",
+      "video_type": "full_session",
+      "speaker_count": 20,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "wgq2EIrzf9s",
       "title": "Asambleísta Diego Salas - Sesión 037",
       "date": "2025-09-16T00:00:00Z",
@@ -16412,6 +16426,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "CEKxhHgUE2s",
+      "title": "Sesión Solemne en homenaje a la conmemoración del 11 de septiembre de 1830",
+      "date": "2025-09-12T00:00:00Z",
+      "duration": 4685.32,
+      "url": "https://www.youtube.com/watch?v=CEKxhHgUE2s",
+      "file_path": "data/sessions/CEKxhHgUE2s.json",
+      "video_type": "full_session",
+      "speaker_count": 2,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "-KVHE81ptZM",
       "title": "Presidente de la Asamblea Nacional Niels Olsen - Sesión 036",
       "date": "2025-09-10T00:00:00Z",
@@ -16448,6 +16476,34 @@
       "file_path": "data/sessions/6fOtpHFbkZQ.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "51W3g_DabRA",
+      "title": "Sesión No. 036 -AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-10T00:00:00Z",
+      "duration": 10443.8,
+      "url": "https://www.youtube.com/watch?v=51W3g_DabRA",
+      "file_path": "data/sessions/51W3g_DabRA.json",
+      "video_type": "full_session",
+      "speaker_count": 15,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "rtz1ihgg9rQ",
+      "title": "Sesión No. 035 -AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-10T00:00:00Z",
+      "duration": 3759.29,
+      "url": "https://www.youtube.com/watch?v=rtz1ihgg9rQ",
+      "file_path": "data/sessions/rtz1ihgg9rQ.json",
+      "video_type": "full_session",
+      "speaker_count": 8,
       "topics": [],
       "keywords": [],
       "summary": "",
@@ -16504,6 +16560,20 @@
       "file_path": "data/sessions/JaoK6_-D8Yw.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "wr-KiNlZHyc",
+      "title": "Sesión No. 034 -AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-09-05T00:00:00Z",
+      "duration": 15264.26,
+      "url": "https://www.youtube.com/watch?v=wr-KiNlZHyc",
+      "file_path": "data/sessions/wr-KiNlZHyc.json",
+      "video_type": "full_session",
+      "speaker_count": 25,
       "topics": [],
       "keywords": [],
       "summary": "",
