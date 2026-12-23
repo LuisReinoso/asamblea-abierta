@@ -21152,7 +21152,18 @@
       "channel_title": "Asamblea Nacional del Ecuador",
       "url": "https://www.youtube.com/watch?v=mrfgOnrzZjY",
       "discovered_at": "2026-07-09T22:44:01.692663"
+    },
+    {
+      "video_id": "n36eoeTZErE",
+      "title": "Continuación de la Sesión No. 113-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "description": "",
+      "published_at": null,
+      "channel_title": "Asamblea Nacional del Ecuador",
+      "duration": 5772.0,
+      "url": "https://www.youtube.com/watch?v=n36eoeTZErE",
+      "discovered_at": "2026-12-23T04:20:23.321332",
+      "video_type": "full_session"
     }
   ],
-  "last_updated": "2026-12-22T04:20:11.952875Z"
+  "last_updated": "2026-12-23T04:20:23.321687Z"
 }

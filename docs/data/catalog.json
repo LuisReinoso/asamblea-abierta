@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T05:56:32.912454",
-  "total_sessions": 1625,
+  "generated_at": "2026-12-23T10:05:59.036654",
+  "total_sessions": 1630,
   "sessions": [
     {
       "id": "CJu1RU_cegk",
@@ -16678,6 +16678,48 @@
       "bills_mentioned": 0
     },
     {
+      "id": "Q26yYV6o9JY",
+      "title": "Sesión No. 030-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-08-26T00:00:00Z",
+      "duration": 12600.68,
+      "url": "https://www.youtube.com/watch?v=Q26yYV6o9JY",
+      "file_path": "data/sessions/Q26yYV6o9JY.json",
+      "video_type": "full_session",
+      "speaker_count": 20,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "lsI5lQtVWJs",
+      "title": "Continuación de la Sesión No. 025-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-08-21T00:00:00Z",
+      "duration": 9120.22,
+      "url": "https://www.youtube.com/watch?v=lsI5lQtVWJs",
+      "file_path": "data/sessions/lsI5lQtVWJs.json",
+      "video_type": "full_session",
+      "speaker_count": 16,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "sDzguXCTi5E",
+      "title": "Sesión No. 028-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-08-20T00:00:00Z",
+      "duration": 10260.32,
+      "url": "https://www.youtube.com/watch?v=sDzguXCTi5E",
+      "file_path": "data/sessions/sDzguXCTi5E.json",
+      "video_type": "full_session",
+      "speaker_count": 9,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "Rneb-7SWRZg",
       "title": "Asambleísta Gustavo Mateus - Sesión 027 - #LeyTransparenciaSocial",
       "date": "2025-08-19T00:00:00Z",
@@ -16734,6 +16776,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "AEcLXMkKhto",
+      "title": "Continuación de la Sesión No. 025-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-08-19T00:00:00Z",
+      "duration": 18110.52,
+      "url": "https://www.youtube.com/watch?v=AEcLXMkKhto",
+      "file_path": "data/sessions/AEcLXMkKhto.json",
+      "video_type": "full_session",
+      "speaker_count": 36,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "tcbISpiHAKk",
       "title": "Asambleísta Fricson George - Sesión 027",
       "date": "2025-08-19T00:00:00Z",
@@ -16742,6 +16798,20 @@
       "file_path": "data/sessions/tcbISpiHAKk.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "469fI_NSLaE",
+      "title": "Sesión No. 026-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-08-13T00:00:00Z",
+      "duration": 30903.39,
+      "url": "https://www.youtube.com/watch?v=469fI_NSLaE",
+      "file_path": "data/sessions/469fI_NSLaE.json",
+      "video_type": "full_session",
+      "speaker_count": 10,
       "topics": [],
       "keywords": [],
       "summary": "",
