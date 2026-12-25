@@ -1,6 +1,28 @@
 {
   "sessions": [
     {
+      "video_id": "0J7CSgBTZX8",
+      "title": "Sesión No. 147-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "description": "",
+      "published_at": "2026-12-24T00:00:00Z",
+      "channel_title": "Asamblea Nacional del Ecuador",
+      "duration": 8602.0,
+      "url": "https://www.youtube.com/watch?v=0J7CSgBTZX8",
+      "discovered_at": "2026-12-25T04:20:11.729892",
+      "video_type": "full_session"
+    },
+    {
+      "video_id": "c8fnt43Iaps",
+      "title": "Sesión No. 146-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "description": "",
+      "published_at": "2026-12-23T00:00:00Z",
+      "channel_title": "Asamblea Nacional del Ecuador",
+      "duration": 7909.0,
+      "url": "https://www.youtube.com/watch?v=c8fnt43Iaps",
+      "discovered_at": "2026-12-25T04:20:15.471109",
+      "video_type": "full_session"
+    },
+    {
       "video_id": "CJu1RU_cegk",
       "title": "Sesión No. 145-AN-2025-2029 del pleno de la Asamblea Nacional",
       "description": "",
@@ -21165,5 +21187,5 @@
       "video_type": "full_session"
     }
   ],
-  "last_updated": "2026-12-23T04:20:23.321687Z"
+  "last_updated": "2026-12-25T04:20:15.471309Z"
 }
