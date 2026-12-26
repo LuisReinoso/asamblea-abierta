@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T05:52:14.204058",
-  "total_sessions": 1635,
+  "generated_at": "2026-12-26T05:55:27.812704",
+  "total_sessions": 1640,
   "sessions": [
     {
       "id": "0J7CSgBTZX8",
@@ -16986,6 +16986,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "B5EnSQMPmQg",
+      "title": "Sesión No. 023-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-07-30T00:00:00Z",
+      "duration": 8899.4,
+      "url": "https://www.youtube.com/watch?v=B5EnSQMPmQg",
+      "file_path": "data/sessions/B5EnSQMPmQg.json",
+      "video_type": "full_session",
+      "speaker_count": 12,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "m2HQMImrTtQ",
       "title": "Asambleísta Ledy Zuñiga - Sesión 022 - Cambio del orden del día",
       "date": "2025-07-29T00:00:00Z",
@@ -16994,6 +17008,20 @@
       "file_path": "data/sessions/m2HQMImrTtQ.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "vz8mAH9Onlk",
+      "title": "Sesión No. 022-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-07-29T00:00:00Z",
+      "duration": 8246.13,
+      "url": "https://www.youtube.com/watch?v=vz8mAH9Onlk",
+      "file_path": "data/sessions/vz8mAH9Onlk.json",
+      "video_type": "full_session",
+      "speaker_count": 11,
       "topics": [],
       "keywords": [],
       "summary": "",
@@ -17014,6 +17042,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "3e4GjeqeMaE",
+      "title": "#SesiónSolemne por los 490 años de la fundación de Guayaquil",
+      "date": "2025-07-25T00:00:00Z",
+      "duration": 6131.48,
+      "url": "https://www.youtube.com/watch?v=3e4GjeqeMaE",
+      "file_path": "data/sessions/3e4GjeqeMaE.json",
+      "video_type": "full_session",
+      "speaker_count": 4,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "eQN8JXCNpwo",
       "title": "Intervención señor Asambleísta Niels Olsen Peet, Presidente de la Asamblea Nacional - #SesiónSolemne",
       "date": "2025-07-24T00:00:00Z",
@@ -17022,6 +17064,34 @@
       "file_path": "data/sessions/eQN8JXCNpwo.json",
       "video_type": "clip",
       "speaker_count": 2,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "MOJFiubQT64",
+      "title": "Siga en vivo la Sesión No. 021-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-07-23T00:00:00Z",
+      "duration": 11610.88,
+      "url": "https://www.youtube.com/watch?v=MOJFiubQT64",
+      "file_path": "data/sessions/MOJFiubQT64.json",
+      "video_type": "full_session",
+      "speaker_count": 13,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "tudTNorKs5E",
+      "title": "Siga en vivo la Sesión No. 020-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-07-21T00:00:00Z",
+      "duration": 9117.2,
+      "url": "https://www.youtube.com/watch?v=tudTNorKs5E",
+      "file_path": "data/sessions/tudTNorKs5E.json",
+      "video_type": "full_session",
+      "speaker_count": 12,
       "topics": [],
       "keywords": [],
       "summary": "",
