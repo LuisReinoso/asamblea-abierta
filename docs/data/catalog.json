@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T05:55:27.812704",
-  "total_sessions": 1640,
+  "generated_at": "2026-12-27T05:26:01.466559",
+  "total_sessions": 1645,
   "sessions": [
     {
       "id": "0J7CSgBTZX8",
@@ -17112,6 +17112,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "XCTS9mudc2E",
+      "title": "Siga en vivo la Sesión No. 017-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-07-17T00:00:00Z",
+      "duration": 12647.75,
+      "url": "https://www.youtube.com/watch?v=XCTS9mudc2E",
+      "file_path": "data/sessions/XCTS9mudc2E.json",
+      "video_type": "full_session",
+      "speaker_count": 20,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "fUy7-_82rBA",
       "title": "Asambleísta José Vallejo - Sesión 019",
       "date": "2025-07-17T00:00:00Z",
@@ -17154,6 +17168,48 @@
       "bills_mentioned": 0
     },
     {
+      "id": "z-mcdkXbnNs",
+      "title": "Siga en vivo la Sesión No. 018-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-07-15T00:00:00Z",
+      "duration": 8080.96,
+      "url": "https://www.youtube.com/watch?v=z-mcdkXbnNs",
+      "file_path": "data/sessions/z-mcdkXbnNs.json",
+      "video_type": "full_session",
+      "speaker_count": 12,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "TP05OjxaQTM",
+      "title": "Siga en vivo el Informe de Rendición de Cuentas 2024",
+      "date": "2025-07-11T00:00:00Z",
+      "duration": 2189.69,
+      "url": "https://www.youtube.com/watch?v=TP05OjxaQTM",
+      "file_path": "data/sessions/TP05OjxaQTM.json",
+      "video_type": "full_session",
+      "speaker_count": 0,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "tMqWQszcljU",
+      "title": "Siga en vivo la Sesión No. 017-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-07-10T00:00:00Z",
+      "duration": 10643.19,
+      "url": "https://www.youtube.com/watch?v=tMqWQszcljU",
+      "file_path": "data/sessions/tMqWQszcljU.json",
+      "video_type": "full_session",
+      "speaker_count": 17,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "QepbPV8qwVU",
       "title": "Asambleísta José Luis Nango - Sesión 017 - #LeyÁreasProtegidas",
       "date": "2025-07-10T00:00:00Z",
@@ -17176,6 +17232,20 @@
       "file_path": "data/sessions/SyV7aEYcFDM.json",
       "video_type": "clip",
       "speaker_count": 3,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "W4sWNK2f9K4",
+      "title": "Sesión No. 016-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-07-08T00:00:00Z",
+      "duration": 4190.39,
+      "url": "https://www.youtube.com/watch?v=W4sWNK2f9K4",
+      "file_path": "data/sessions/W4sWNK2f9K4.json",
+      "video_type": "full_session",
+      "speaker_count": 6,
       "topics": [],
       "keywords": [],
       "summary": "",
