@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T05:26:01.466559",
-  "total_sessions": 1645,
+  "generated_at": "2026-12-28T05:29:32.202851",
+  "total_sessions": 1650,
   "sessions": [
     {
       "id": "0J7CSgBTZX8",
@@ -17266,6 +17266,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "xlSb_xwo1yM",
+      "title": "Siga en vivo la continuación de la Sesión 1023 del pleno de la Asamblea Nacional",
+      "date": "2025-07-02T00:00:00Z",
+      "duration": 11241.89,
+      "url": "https://www.youtube.com/watch?v=xlSb_xwo1yM",
+      "file_path": "data/sessions/xlSb_xwo1yM.json",
+      "video_type": "full_session",
+      "speaker_count": 15,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "1HeztUAmvho",
       "title": "Asambleísta Ana Belén Tapia - Sesión 015 - #LeyÁreasProtegidas",
       "date": "2025-07-02T00:00:00Z",
@@ -17274,6 +17288,20 @@
       "file_path": "data/sessions/1HeztUAmvho.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "OpyDWKZNvyQ",
+      "title": "Siga en vivo la Sesión No. 015-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-07-02T00:00:00Z",
+      "duration": 7471.95,
+      "url": "https://www.youtube.com/watch?v=OpyDWKZNvyQ",
+      "file_path": "data/sessions/OpyDWKZNvyQ.json",
+      "video_type": "full_session",
+      "speaker_count": 14,
       "topics": [],
       "keywords": [],
       "summary": "",
@@ -17294,6 +17322,34 @@
       "bills_mentioned": 0
     },
     {
+      "id": "Y16B2mFiJr4",
+      "title": "Siga en vivo la Sesión No. 013-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-06-26T00:00:00Z",
+      "duration": 12074.96,
+      "url": "https://www.youtube.com/watch?v=Y16B2mFiJr4",
+      "file_path": "data/sessions/Y16B2mFiJr4.json",
+      "video_type": "full_session",
+      "speaker_count": 12,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "1WAuEeRSfHg",
+      "title": "Siga en vivo la Sesión No. 013-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-06-25T00:00:00Z",
+      "duration": 10492.89,
+      "url": "https://www.youtube.com/watch?v=1WAuEeRSfHg",
+      "file_path": "data/sessions/1WAuEeRSfHg.json",
+      "video_type": "full_session",
+      "speaker_count": 14,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "47cqYNZD3Ew",
       "title": "Presidente de la Asamblea Nacional Niels Olsen - Sesión 013 - Apelación a la presidencia",
       "date": "2025-06-24T00:00:00Z",
@@ -17302,6 +17358,20 @@
       "file_path": "data/sessions/47cqYNZD3Ew.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "XiMT0iaCaXo",
+      "title": "Siga en vivo la Continuación de la Sesión 1024  del pleno de la Asamblea Nacional",
+      "date": "2025-06-20T00:00:00Z",
+      "duration": 2690.26,
+      "url": "https://www.youtube.com/watch?v=XiMT0iaCaXo",
+      "file_path": "data/sessions/XiMT0iaCaXo.json",
+      "video_type": "full_session",
+      "speaker_count": 3,
       "topics": [],
       "keywords": [],
       "summary": "",
