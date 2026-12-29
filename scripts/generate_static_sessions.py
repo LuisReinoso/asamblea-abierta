@@ -286,6 +286,7 @@ def render(sesion: dict, roster: dict[str, dict], relacionadas: dict) -> str:
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="{e(descripcion(sesion))}">
     <title>{e(titulo)} - Asamblea Abierta</title>
+    <meta name="robots" content="noindex, follow">
     <link rel="canonical" href="{BASE}/sessions/{e(sid)}.html">
     <link rel="stylesheet" href="../assets/css/main.css?v=6">
 </head>
