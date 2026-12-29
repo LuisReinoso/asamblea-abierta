@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T05:29:32.202851",
-  "total_sessions": 1650,
+  "generated_at": "2026-12-29T05:26:21.079726",
+  "total_sessions": 1654,
   "sessions": [
     {
       "id": "0J7CSgBTZX8",
@@ -17364,6 +17364,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "sVYDISYHfDc",
+      "title": "Siga en vivo la Continuación de la Sesión 1024  del pleno de la Asamblea Nacional",
+      "date": "2025-06-20T00:00:00Z",
+      "duration": 4859.15,
+      "url": "https://www.youtube.com/watch?v=sVYDISYHfDc",
+      "file_path": "data/sessions/sVYDISYHfDc.json",
+      "video_type": "full_session",
+      "speaker_count": 6,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "XiMT0iaCaXo",
       "title": "Siga en vivo la Continuación de la Sesión 1024  del pleno de la Asamblea Nacional",
       "date": "2025-06-20T00:00:00Z",
@@ -17386,6 +17400,20 @@
       "file_path": "data/sessions/UlHnFiJcZdE.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "ehwf_qHnwGA",
+      "title": "Siga en vivo la Sesión No. 010-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-06-18T00:00:00Z",
+      "duration": 12151.82,
+      "url": "https://www.youtube.com/watch?v=ehwf_qHnwGA",
+      "file_path": "data/sessions/ehwf_qHnwGA.json",
+      "video_type": "full_session",
+      "speaker_count": 15,
       "topics": [],
       "keywords": [],
       "summary": "",
@@ -17434,6 +17462,20 @@
       "bills_mentioned": 0
     },
     {
+      "id": "BjHUs16-K8c",
+      "title": "Siga en vivo la Sesión No. 011-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-06-17T00:00:00Z",
+      "duration": 14067.39,
+      "url": "https://www.youtube.com/watch?v=BjHUs16-K8c",
+      "file_path": "data/sessions/BjHUs16-K8c.json",
+      "video_type": "full_session",
+      "speaker_count": 23,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "8GEM-BveLYM",
       "title": "Votación de la moción del asambleísta Jaime Estrada - Sesión 010",
       "date": "2025-06-11T00:00:00Z",
@@ -17442,6 +17484,20 @@
       "file_path": "data/sessions/8GEM-BveLYM.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "576UIMkY5Uk",
+      "title": "Siga en vivo la Sesión No. 010-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-06-11T00:00:00Z",
+      "duration": 8534.52,
+      "url": "https://www.youtube.com/watch?v=576UIMkY5Uk",
+      "file_path": "data/sessions/576UIMkY5Uk.json",
+      "video_type": "full_session",
+      "speaker_count": 6,
       "topics": [],
       "keywords": [],
       "summary": "",
