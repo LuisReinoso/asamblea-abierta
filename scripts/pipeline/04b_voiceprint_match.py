@@ -37,6 +37,9 @@ import sys
 import unicodedata
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "utils"))
+from enmascarar_cedulas import enmascarar_archivo  # noqa: E402
+
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 # voice-detect.cpp CLI + WeSpeaker model; machine-local paths come from the
 # environment (set in internal/local.sh, which the cron script sources).
@@ -197,6 +200,10 @@ def main() -> int:
     parser.add_argument("--voice-only", action="store_true",
                         help="Full sessions: ignore OCR names, identify every cluster by voice, enroll nothing")
     args = parser.parse_args()
+
+    # Antes de cualquier salida temprana: el JSON ya está en data/ y el batch
+    # lo publica aunque esta etapa falle.
+    enmascarar_archivo(Path(args.session_file))
     if args.threshold is None:
         args.threshold = VOICE_ONLY_THRESHOLD if args.voice_only else CLIP_THRESHOLD
 

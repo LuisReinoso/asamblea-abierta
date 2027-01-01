@@ -32,6 +32,9 @@ import numpy as np
 from PIL import Image
 from paddleocr import PaddleOCR
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "utils"))
+from enmascarar_cedulas import enmascarar_archivo  # noqa: E402
+
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 SPEAKERS_DB = PROJECT_ROOT / "data" / "speakers" / "asambleistas.json"
 
@@ -578,6 +581,10 @@ def main():
     parser.add_argument("--title", default=None, help="Video title, used as a name-detection fallback for the dominant speaker (e.g. 'Asambleísta X - Sesión N')")
     parser.add_argument("--threshold", type=float, default=0.60, help="Min agreement ratio to accept a name")
     args = parser.parse_args()
+
+    # Antes de cualquier salida temprana: el JSON ya está en data/ y el batch
+    # lo publica aunque esta etapa falle.
+    enmascarar_archivo(Path(args.session_file))
 
     video_path = Path(args.video_file) if args.video_file else PROJECT_ROOT / "data" / "video" / f"{args.video_id}.mp4"
     if not video_path.exists():
