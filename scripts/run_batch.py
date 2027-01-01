@@ -254,7 +254,10 @@ def process_video(session_meta: dict, keep_video: bool) -> dict:
     # Stage 2: transcribe (diarize + ASR). Full plenary sessions run hours
     # long — give those runs a lot more headroom than the 2h default (which
     # is already generous for a short per-speaker clip).
-    stage_timeout = 21600 if is_full_session else 7200  # 6h vs 2h
+    # The diarize request alone may take 0.6x the audio length (see
+    # 03_transcribe_local.diarize_timeout), so long sessions get 1x.
+    duration = session_meta.get("duration") or 0
+    stage_timeout = max(21600, int(duration)) if is_full_session else 7200
     t0 = time.time()
     ok = run_script(
         "03_transcribe_local.py",

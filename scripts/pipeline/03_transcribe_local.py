@@ -49,12 +49,23 @@ def get_duration(wav_path: Path) -> float:
     return float(out.stdout.strip())
 
 
-def diarize(wav_path: Path) -> dict:
+def diarize_timeout(duration: float) -> float:
+    """Read timeout for the diarization request.
+
+    A fixed 3600s timed out every night on the ~8.5h plenary sessions
+    (071, 046, 040 from 2026-12-10 to 2026-12-19) while a 3.2h one finished
+    in 57 min end to end, so the limit scales with the audio length.
+    """
+    return max(3600.0, duration * 0.6)
+
+
+def diarize(wav_path: Path, duration: float) -> dict:
     """Call diarization server, return parsed response."""
-    print(f"→ Diarizing {wav_path.name} via {DIARIZE_URL} …")
+    timeout = diarize_timeout(duration)
+    print(f"→ Diarizing {wav_path.name} via {DIARIZE_URL} (timeout {timeout:.0f}s) …")
     t0 = time.time()
     with open(wav_path, "rb") as f:
-        r = requests.post(DIARIZE_URL, files={"file": (wav_path.name, f, "audio/wav")}, timeout=3600)
+        r = requests.post(DIARIZE_URL, files={"file": (wav_path.name, f, "audio/wav")}, timeout=timeout)
     r.raise_for_status()
     data = r.json()
     print(f"  ✓ {data['num_speakers']} speakers, {len(data['segments'])} segments ({time.time()-t0:.1f}s)")
@@ -182,7 +193,7 @@ def main():
     print(f"  Duration: {duration:.1f}s ({duration/60:.1f} min)")
 
     # Diarize
-    diar = diarize(wav_path)
+    diar = diarize(wav_path, duration)
     raw_segments = merge_short_segments(diar["segments"], min_duration=0.5)
     print(f"After merge/filter: {len(raw_segments)} segments")
 
