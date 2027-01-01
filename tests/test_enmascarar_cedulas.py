@@ -30,6 +30,7 @@ class EnmascararTest(unittest.TestCase):
         self.assertEqual(ec.enmascarar("cédula 20 000 00000, X"), "cédula 20 *** ***00, X")
         self.assertEqual(ec.enmascarar("cédula 09000-00000, X"), "cédula 09***-***00, X")
         self.assertEqual(ec.enmascarar("Cédula 090000000. X"), "Cédula 09*****00. X")
+        self.assertEqual(ec.enmascarar("cédula 09-00-00 y 0-0-00 de"), "cédula 09-**-** y *-*-00 de")
 
     def test_no_toca_otros_numeros(self):
         for t in ("oficio CNE-SG-2025-000264-OF", "Votos 3.948.532", "período 2025-2029",

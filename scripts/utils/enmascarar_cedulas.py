@@ -10,7 +10,7 @@ ninguna transcripción llega a data/ publicada con la cédula completa.
 Tapa dos cosas:
   - cualquier número de 10 dígitos seguidos que sea una cédula válida;
   - el número de 8 a 10 dígitos que sigue a la palabra "cédula", aunque
-    whisper lo haya partido ("20.123456", "09123-45678") o le falten dígitos.
+    whisper lo haya partido ("20.123456", "09123-45678", "09-12-34 y 5-6-78") o le falten dígitos.
 
 Uso:
     python scripts/utils/enmascarar_cedulas.py data/sessions/<id>.json [...]
@@ -23,7 +23,7 @@ from pathlib import Path
 
 DIEZ_DIGITOS = re.compile(r"(?<!\d)\d{10}(?!\d)")
 TRAS_CEDULA = re.compile(
-    r"c[ée]dulas?\b(?!\s+catastral)[^\d*]{0,60}(\d(?:[\s.,-]{0,3}\d){7,9})", re.IGNORECASE)
+    r"c[ée]dulas?\b(?!\s+catastral)[^\d*]{0,60}(\d(?:(?:[\s.,-]{0,3}|\s+y\s+)\d){7,9})", re.IGNORECASE)
 
 
 def cedula_valida(numero: str) -> bool:
