@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T05:26:37.364713",
-  "total_sessions": 1664,
+  "generated_at": "2027-01-01T05:25:00.586312",
+  "total_sessions": 1669,
   "sessions": [
     {
       "id": "0J7CSgBTZX8",
@@ -17784,6 +17784,34 @@
       "bills_mentioned": 0
     },
     {
+      "id": "Q76OMsmr2-0",
+      "title": "Sesión No. 002-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-05-19T00:00:00Z",
+      "duration": 8666.13,
+      "url": "https://www.youtube.com/watch?v=Q76OMsmr2-0",
+      "file_path": "data/sessions/Q76OMsmr2-0.json",
+      "video_type": "full_session",
+      "speaker_count": 8,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "m_SqC50JWTs",
+      "title": "Sesión No. 001-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "2025-05-16T00:00:00Z",
+      "duration": 10259.9,
+      "url": "https://www.youtube.com/watch?v=m_SqC50JWTs",
+      "file_path": "data/sessions/m_SqC50JWTs.json",
+      "video_type": "full_session",
+      "speaker_count": 9,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "xHJSsTs5rW8",
       "title": "Siga en vivo la rueda de prensa del Presidente de la Asamblea Nacional, Niels Olsen",
       "date": "2025-05-15T00:00:00Z",
@@ -17798,6 +17826,34 @@
       "bills_mentioned": 0
     },
     {
+      "id": "CAAjvcmOAl4",
+      "title": "Siga en vivo la Continuación de la Sesión de Instalación de la Asamblea Nacional",
+      "date": "2025-05-15T00:00:00Z",
+      "duration": 6284.74,
+      "url": "https://www.youtube.com/watch?v=CAAjvcmOAl4",
+      "file_path": "data/sessions/CAAjvcmOAl4.json",
+      "video_type": "full_session",
+      "speaker_count": 5,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "fJrUVj4ka2E",
+      "title": "Siga en vivo la Sesión de Instalación de la Asamblea Nacional - 2025 - #SesiónDeInstalación",
+      "date": "2025-05-14T00:00:00Z",
+      "duration": 11006.37,
+      "url": "https://www.youtube.com/watch?v=fJrUVj4ka2E",
+      "file_path": "data/sessions/fJrUVj4ka2E.json",
+      "video_type": "full_session",
+      "speaker_count": 8,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
       "id": "cuDiU8cnTjw",
       "title": "Posesión y juramento del presidente de la Asamblea Nacional Niels  Olsen - Sesión de Instalación",
       "date": "2025-05-14T00:00:00Z",
@@ -17806,6 +17862,20 @@
       "file_path": "data/sessions/cuDiU8cnTjw.json",
       "video_type": "clip",
       "speaker_count": 2,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "xILtCh1w-uU",
+      "title": "Continuación de la Sesión de Instalación de la Asamblea Nacional",
+      "date": "2025-05-14T00:00:00Z",
+      "duration": 6676.92,
+      "url": "https://www.youtube.com/watch?v=xILtCh1w-uU",
+      "file_path": "data/sessions/xILtCh1w-uU.json",
+      "video_type": "full_session",
+      "speaker_count": 7,
       "topics": [],
       "keywords": [],
       "summary": "",
