@@ -22,6 +22,15 @@ SESSION_SINCE=2025-05-14
 
 mkdir -p "$REPO_DIR/logs"
 
+# Long plenary sessions can keep a run going for many hours. If the next
+# cron run starts while one is still going, skip it instead of fighting
+# over the GPU and the diarization server.
+exec 9>"$REPO_DIR/temp/daily_clip_batch.lock"
+if ! flock -n 9; then
+    echo "[$(date '+%Y-%m-%d %H:%M:%S')] previous batch still running, skipped" >> "$LOG_FILE"
+    exit 0
+fi
+
 log() {
     echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" >> "$LOG_FILE"
 }
@@ -102,11 +111,13 @@ SUMMARY=""
 ANY_ERROR=0
 run_pass() {  # run_pass LABEL run_batch-args...
     local label="$1"; shift
-    local out status done_line reasons
+    local out status done_line reasons failed bot_failed ok tried
     out=$(python3 scripts/run_batch.py "$@" 2>&1)
     status=$?
     echo "$out" >> "$LOG_FILE"
     done_line=$(echo "$out" | grep "BATCH DONE" | tail -1 | sed 's/^.*BATCH DONE — //')
+    failed=$(echo "$out" | grep -cP '^\[[0-9:]+\]\s+✗ ')
+    bot_failed=$(echo "$out" | grep -cP '^\[[0-9:]+\]\s+✗ .*\[youtube bot-check\]$')
     if echo "$out" | grep -q "YouTube pausado hasta"; then
         log "$label: skipped, YouTube bot-check pause in effect"
         SUMMARY+="$label: en pausa por verificación anti-bot de YouTube. "
@@ -117,6 +128,14 @@ run_pass() {  # run_pass LABEL run_batch-args...
         log "$label: run_batch.py crashed with status $status"
         SUMMARY+="$label: falló (exit $status). "
         ANY_ERROR=1
+    elif [ $status -ne 0 ] && [ "$failed" -gt 0 ] && [ "$failed" -eq "$bot_failed" ]; then
+        # The only failure is YouTube's bot check: run_batch already stopped,
+        # the pause lifts before the next cron run and the blocked video goes
+        # first then. Nothing to look at, so it is not reported as an error.
+        ok=$(echo "$done_line" | grep -oP '^[0-9]+')
+        tried=$(echo "$done_line" | grep -oP '^[0-9]+/\K[0-9]+')
+        log "$label: stopped by YouTube bot check after $ok downloads"
+        SUMMARY+="$label: ${ok:-?} hechas, YouTube cortó en la ${tried:-?}ª (verificación anti-bot), sigue mañana. "
     elif [ $status -ne 0 ]; then
         # Some videos failed. This used to send the same "fin" message as a
         # clean run, which hid 0/20 nights from 2026-08-13 to 2026-10-10.
