@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T05:25:00.586312",
-  "total_sessions": 1669,
+  "generated_at": "2027-01-02T04:27:19.200033",
+  "total_sessions": 1670,
   "sessions": [
     {
       "id": "0J7CSgBTZX8",
@@ -18884,6 +18884,20 @@
       "file_path": "data/sessions/ez7W6BMTDug.json",
       "video_type": "clip",
       "speaker_count": 1,
+      "topics": [],
+      "keywords": [],
+      "summary": "",
+      "bills_mentioned": 0
+    },
+    {
+      "id": "n36eoeTZErE",
+      "title": "Continuación de la Sesión No. 113-AN-2025-2029 del pleno de la Asamblea Nacional",
+      "date": "",
+      "duration": 5766.65,
+      "url": "https://www.youtube.com/watch?v=n36eoeTZErE",
+      "file_path": "data/sessions/n36eoeTZErE.json",
+      "video_type": "full_session",
+      "speaker_count": 7,
       "topics": [],
       "keywords": [],
       "summary": "",
